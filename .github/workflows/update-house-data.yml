@@ -1,40 +1,72 @@
 name: Update house dashboard data
 
+# Rebuilds assets/data/houses.json from the House Research sheet, commits it if
+# it changed, then asks "Publish site" to redeploy. Needs two repository
+# secrets: HOUSE_SHEET_SA_JSON (Google service account key, the whole JSON) and
+# HOUSE_SHEET_ID (the spreadsheet ID). Until both exist the job does nothing.
+
 on:
   schedule:
-    # Twice a day — adjust to taste. Times are UTC.
+    # 11:00 and 23:00 UTC = 6 am and 6 pm Eastern (standard time).
     - cron: "0 11,23 * * *"
   workflow_dispatch: {}
-  push:
-    branches: [main]
-    paths:
-      - "scripts/update_dashboard_data.py"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: house-data
+  cancel-in-progress: false
 
 jobs:
   update-data:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    env:
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.HOUSE_SHEET_SA_JSON }}
+      SHEET_ID: ${{ secrets.HOUSE_SHEET_ID }}
     steps:
+      - name: Check that the sheet secrets exist
+        id: secrets
+        run: |
+          if [ -n "$GOOGLE_SERVICE_ACCOUNT_JSON" ] && [ -n "$SHEET_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::HOUSE_SHEET_SA_JSON / HOUSE_SHEET_ID are not set; skipping the refresh."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ready == 'true'
 
       - uses: actions/setup-python@v5
+        if: steps.secrets.outputs.ready == 'true'
         with:
           python-version: "3.12"
 
       - name: Install dependencies
+        if: steps.secrets.outputs.ready == 'true'
         run: pip install google-auth google-api-python-client
 
-      - name: Fetch shortlist + geocode + build data/houses.json
-        env:
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.HOUSE_SHEET_SA_JSON }}
-          SHEET_ID: ${{ secrets.HOUSE_SHEET_ID }}
+      - name: Build assets/data/houses.json from the sheet
+        if: steps.secrets.outputs.ready == 'true'
         run: python scripts/update_dashboard_data.py
 
-      - name: Commit updated data if changed
+      - name: Commit the data if it changed, then redeploy
+        if: steps.secrets.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "house-dashboard-bot"
           git config user.email "actions@users.noreply.github.com"
           git add assets/data/houses.json assets/data/geocode-cache.json
-          git diff --cached --quiet || git commit -m "Update house dashboard data"
+          # generated_at changes on every run, so compare everything except it.
+          if git diff --cached --quiet -I '"generated_at"'; then
+            echo "No change in the sheet data."
+            exit 0
+          fi
+          git commit -m "Update house dashboard data"
           git push
+          # A push made with the workflow token does not start other workflows,
+          # so start the site build explicitly.
+          gh workflow run publish.yml --ref main

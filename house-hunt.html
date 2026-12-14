@@ -15,7 +15,7 @@
 :root {
   --paper: #f5f7f4; --surface: #ffffff; --ink: #18241e; --muted: #5b6a62; --line: #d5dcd6; --line-strong: #9aa8a0;
   --brand: #0b5a43; --brand-soft: #dcebe4;
-  --active: #0b5a43; --pending: #8a6400; --pending-soft: #fbf1d2; --sold: #5b6a62; --other: #2b6cb0;
+  --active: #0b5a43; --pending: #8a6400; --sold: #5b6a62; --other: #2b6cb0; --on-status: #ffffff;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --font-node: "IBM Plex Sans Condensed", "IBM Plex Sans", "Arial Narrow", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -25,14 +25,14 @@
     color-scheme: dark;
     --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
     --brand: #6fd0ac; --brand-soft: #1f3a30;
-    --active: #6fd0ac; --pending: #e6bd45; --pending-soft: #362c10; --sold: #9db0a6; --other: #6fa8e6;
+    --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
   --brand: #6fd0ac; --brand-soft: #1f3a30;
-  --active: #6fd0ac; --pending: #e6bd45; --pending-soft: #362c10; --sold: #9db0a6; --other: #6fa8e6;
+  --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -73,7 +73,7 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 #list .addr { font-weight: 600; font-size: 13.5px; }
 #list .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
-.badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; color: #fff; font-family: var(--font-mono); }
+.badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; color: var(--on-status); font-family: var(--font-mono); }
 .panel-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .panel-table td { padding: 3px 4px; vertical-align: top; }
 .panel-table td.k { color: var(--muted); width: 46%; font-family: var(--font-mono); font-size: 11.5px; }
@@ -82,7 +82,11 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 .leaflet-popup-tip { background: var(--surface); }
 .listing-link { display: inline-block; margin-top: 6px; font-weight: 600; color: var(--brand); }
 
-#updated { font-size: 11.5px; color: var(--muted); margin-top: 10px; font-family: var(--font-mono); }
+@media (max-width: 760px) {
+  .board { grid-template-columns: 1fr; grid-template-rows: 46vh auto; height: auto; }
+  #map { grid-row: 1; height: 46vh; }
+  .sidebar { grid-row: 2; border-right: 0; border-top: 1px solid var(--line); max-height: 70vh; }
+}
 </style>
 </head>
 <body>
@@ -96,8 +100,8 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
   <div class="board">
     <aside class="sidebar">
       <div class="filters">
-        <label for="f-search">Search address / town / municipality</label>
-        <input id="f-search" type="text" placeholder="e.g. Chili, Fairview Dr">
+        <label for="f-search">Search address, town, zip, school district</label>
+        <input id="f-search" type="text" placeholder="e.g. Chili, 14420, Fairview Dr">
 
         <div class="row">
           <div>
@@ -122,11 +126,18 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
             </select>
           </div>
         </div>
+
+        <label for="f-sort">Sort by</label>
+        <select id="f-sort">
+          <option value="sheet">Shortlist order</option>
+          <option value="commute">Shortest combined commute</option>
+          <option value="price">Lowest price</option>
+          <option value="newest">Newest on market</option>
+        </select>
       </div>
 
       <div id="status">Loading listings…</div>
       <ul id="list"></ul>
-      <div id="updated"></div>
     </aside>
     <div id="map"></div>
   </div>
@@ -148,43 +159,58 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
   const markerLayer = L.layerGroup().addTo(map);
   let ALL = [];
   let markerByIdx = {};
+  let fitted = false;
+
+  // Everything shown comes from the sheet, so escape it before it goes into markup.
+  function esc(v) {
+    return String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  function val(v, suffix) { return v == null || v === "" ? "—" : esc(v) + (suffix || ""); }
+  function money(n) { return n == null ? "—" : "$" + Number(n).toLocaleString(); }
 
   function statusVar(s) {
     s = (s || "").toLowerCase();
-    if (s.includes("active")) return "var(--active)";
-    if (s.includes("pending") || s.includes("contract")) return "var(--pending)";
-    if (s.includes("sold")) return "var(--sold)";
-    return "var(--other)";
+    if (s.includes("contract") || s.includes("pending")) return "--pending";
+    if (s.includes("active")) return "--active";
+    if (s.includes("closed") || s.includes("sold")) return "--sold";
+    return "--other";
   }
-  function statusHex(s) {
-    // circleMarker fill needs a resolved color, not a CSS var
-    const probe = document.createElement("span");
-    probe.style.color = statusVar(s);
-    document.body.appendChild(probe);
-    const resolved = getComputedStyle(probe).color;
-    probe.remove();
-    return resolved;
+  const colorCache = {};
+  function statusColor(s) {
+    const name = statusVar(s);
+    if (!colorCache[name]) colorCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    return colorCache[name];
   }
 
-  function money(n) { return n == null ? "—" : "$" + n.toLocaleString(); }
+  function row(k, v) { return `<tr><td class="k">${k}</td><td>${v}</td></tr>`; }
 
   function popupHtml(h) {
+    const links = [];
+    if (h.url) links.push(`<a class="listing-link" href="${esc(h.url)}" target="_blank" rel="noopener">Full listing →</a>`);
+    if (h.county_report_url) links.push(`<a class="listing-link" href="${esc(h.county_report_url)}" target="_blank" rel="noopener">County record →</a>`);
     return `
-      <strong>${h.address}</strong>${h.town ? ", " + h.town : ""}<br>
+      <strong>${esc(h.address)}</strong>${h.town ? ", " + esc(h.town) : ""} ${esc(h.zip)}
       <table class="panel-table">
-        <tr><td class="k">Price</td><td>${money(h.price)}</td></tr>
-        <tr><td class="k">On market since</td><td>${h.on_market_date || h.first_seen || "—"}</td></tr>
-        <tr><td class="k">MLS status</td><td>${h.mls_status || "—"}</td></tr>
-        <tr><td class="k">Beds / baths / sqft</td><td>${h.beds ?? "—"} / ${h.baths ?? "—"} / ${h.sqft ?? "—"}</td></tr>
-        <tr><td class="k">Garage / HOA</td><td>${h.garage || "—"} / ${h.hoa || "—"}</td></tr>
-        <tr><td class="k">Commute (Ipek / Eli / total)</td><td>${h.commute_ipek_min ?? "—"} / ${h.commute_eli_min ?? "—"} / ${h.commute_total_min ?? "—"} min</td></tr>
-        <tr><td class="k">South-facing</td><td>${h.south_facing || "—"}</td></tr>
-        <tr><td class="k">Municipality</td><td>${h.municipality || "—"}</td></tr>
-        <tr><td class="k">Crime rate /1,000</td><td>${h.crime_rate_per_1000 ?? "—"}</td></tr>
-        <tr><td class="k">Env. risk score</td><td>${h.env_risk_score ?? "—"}</td></tr>
-        <tr><td class="k">Source</td><td>${h.source || "—"}</td></tr>
+        ${row("Price", money(h.price))}
+        ${row("On market since", val(h.on_market_date || h.first_seen))}
+        ${row("MLS status", val(h.mls_status))}
+        ${row("Sources", h.sources && h.sources.length ? h.sources.map(esc).join(", ") : "—")}
+        ${row("Beds / baths", val(h.beds) + " / " + val(h.baths))}
+        ${row("Sq ft / lot", val(h.sqft) + " / " + val(h.lot_acres, " ac"))}
+        ${row("Built / style", val(h.year_built) + " / " + val(h.style))}
+        ${row("Garage / HOA", val(h.garage) + " / " + val(h.hoa))}
+        ${row("Basement", val(h.basement))}
+        ${row("Central air / heat", val(h.central_air) + " / " + val(h.heat))}
+        ${row("Commute Ipek", val(h.commute_ipek_min, " min"))}
+        ${row("Commute Eli", val(h.commute_eli_min, " min"))}
+        ${row("Commute total", val(h.commute_total_min, " min"))}
+        ${row("South-facing", val(h.south_facing))}
+        ${row("Municipality", val(h.municipality))}
+        ${row("School district", val(h.school_district))}
+        ${row("Crime rate /1,000", val(h.crime_rate_per_1000))}
+        ${row("Env. risk score", val(h.env_risk_score))}
       </table>
-      ${h.url ? `<a class="listing-link" href="${h.url}" target="_blank" rel="noopener">Full listing →</a>` : ""}
+      ${links.join(" &nbsp; ")}
     `;
   }
 
@@ -194,20 +220,17 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
     items.forEach((h) => {
       const li = document.createElement("li");
       li.innerHTML = `
-        <div class="addr">${h.address}</div>
+        <div class="addr">${esc(h.address)}</div>
         <div class="sub">
           ${money(h.price)} &middot;
-          <span class="badge" style="background:${statusHex(h.mls_status)}">${h.mls_status || "?"}</span>
-          &middot; ${h.commute_total_min ?? "—"} min combined
+          <span class="badge" style="background:${statusColor(h.mls_status)}">${esc(h.mls_status || "?")}</span>
+          &middot; ${val(h.commute_total_min)} min combined
         </div>`;
       li.addEventListener("click", () => {
         document.querySelectorAll("#list li").forEach((el) => el.classList.remove("active"));
         li.classList.add("active");
-        if (h.lat != null && h.lon != null) {
-          map.setView([h.lat, h.lon], 14);
-          const m = markerByIdx[h._idx];
-          if (m) m.openPopup();
-        }
+        const m = markerByIdx[h._idx];
+        if (m) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 14)); m.openPopup(); }
       });
       list.appendChild(li);
     });
@@ -217,16 +240,26 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
   function renderMarkers(items) {
     markerLayer.clearLayers();
     markerByIdx = {};
+    const pts = [];
     items.forEach((h) => {
       if (h.lat == null || h.lon == null) return;
       const marker = L.circleMarker([h.lat, h.lon], {
         radius: 7, color: "#fff", weight: 1.5,
-        fillColor: statusHex(h.mls_status), fillOpacity: 0.92,
-      }).bindPopup(popupHtml(h));
+        fillColor: statusColor(h.mls_status), fillOpacity: 0.92,
+      }).bindPopup(popupHtml(h), { maxHeight: 360 });
       marker.addTo(markerLayer);
       markerByIdx[h._idx] = marker;
+      pts.push([h.lat, h.lon]);
     });
+    if (!fitted && pts.length) { map.fitBounds(pts, { padding: [24, 24] }); fitted = true; }
   }
+
+  const SORTS = {
+    sheet: () => 0,
+    commute: (a, b) => (a.commute_total_min ?? 1e9) - (b.commute_total_min ?? 1e9),
+    price: (a, b) => (a.price ?? 1e12) - (b.price ?? 1e12),
+    newest: (a, b) => String(b.on_market_date || b.first_seen || "").localeCompare(String(a.on_market_date || a.first_seen || "")),
+  };
 
   function applyFilters() {
     const q = document.getElementById("f-search").value.trim().toLowerCase();
@@ -234,27 +267,28 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
     const minBeds = parseFloat(document.getElementById("f-beds").value);
     const maxCommute = parseFloat(document.getElementById("f-commute").value);
     const status = document.getElementById("f-status").value;
+    const sort = document.getElementById("f-sort").value;
 
     const filtered = ALL.filter((h) => {
       if (q) {
-        const hay = `${h.address} ${h.town} ${h.municipality}`.toLowerCase();
+        const hay = `${h.address} ${h.town} ${h.zip} ${h.municipality} ${h.school_district}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
-      if (!isNaN(maxPrice) && h.price != null && h.price > maxPrice) return false;
-      if (!isNaN(minBeds) && h.beds != null && h.beds < minBeds) return false;
-      if (!isNaN(maxCommute) && h.commute_total_min != null && h.commute_total_min > maxCommute) return false;
+      if (!isNaN(maxPrice) && (h.price == null || h.price > maxPrice)) return false;
+      if (!isNaN(minBeds) && (h.beds == null || h.beds < minBeds)) return false;
+      if (!isNaN(maxCommute) && (h.commute_total_min == null || h.commute_total_min > maxCommute)) return false;
       if (status && h.mls_status !== status) return false;
       return true;
-    });
+    }).sort(SORTS[sort] || SORTS.sheet);
     renderList(filtered);
     renderMarkers(filtered);
   }
 
-  ["f-search", "f-price", "f-beds", "f-commute", "f-status"].forEach((id) =>
+  ["f-search", "f-price", "f-beds", "f-commute", "f-status", "f-sort"].forEach((id) =>
     document.getElementById(id).addEventListener("input", applyFilters)
   );
 
-  fetch(DATA_URL)
+  fetch(DATA_URL, { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then((payload) => {
       ALL = payload.houses.map((h, i) => ({ ...h, _idx: i }));
@@ -267,8 +301,6 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
       });
       document.getElementById("header-meta").textContent =
         `${payload.count} shortlisted · data refreshed ${new Date(payload.generated_at).toLocaleString()}`;
-      document.getElementById("updated").textContent =
-        "Data last refreshed: " + new Date(payload.generated_at).toLocaleString();
       applyFilters();
     })
     .catch((err) => {

@@ -1,45 +1,42 @@
 #!/usr/bin/env python3
 """
-Pulls the 'Shortlist' tab of Ipek's House Research Google Sheet, geocodes each
-address (with a committed cache so repeat runs are fast and don't hammer the
-geocoder), derives a human-readable source site from each listing URL, and
-writes a static JSON file the dashboard page fetches at runtime.
+Builds assets/data/houses.json for house-hunt.html from the House Research
+Google Sheet.
+
+The Shortlist tab decides which houses appear. Each shortlisted row is joined
+to the Listings tab (by address + zip) to pick up what the Shortlist does not
+carry: coordinates (from the Map column), every source that reported the
+listing, lot size, year built, style, basement, central air, heat, school
+district and the county report link.
+
+Coordinates come from the sheet. The Census geocoder is only a fallback for a
+shortlisted row with no match or no coordinates in Listings, and its answers
+are cached in assets/data/geocode-cache.json.
 
 Auth: a Google service account, read-only, shared as a Viewer on the sheet.
-Credentials come from the GOOGLE_SERVICE_ACCOUNT_JSON environment variable
-(the raw JSON key contents) so nothing is written to disk in CI beyond what
-google-auth needs internally.
 
 Env vars:
   GOOGLE_SERVICE_ACCOUNT_JSON  - required. Service account key JSON (as text).
   SHEET_ID                     - required. Spreadsheet ID.
-  SHEET_RANGE                  - optional. Defaults to "Shortlist!A1:T700".
-  OUTPUT_PATH                  - optional. Defaults to "assets/data/houses.json".
-  GEOCODE_CACHE_PATH           - optional. Defaults to "assets/data/geocode-cache.json".
+  SHORTLIST_RANGE              - optional. Default "Shortlist!A1:T".
+  LISTINGS_RANGE               - optional. Default "Listings!A1:AZ".
+  OUTPUT_PATH                  - optional. Default "assets/data/houses.json".
+  GEOCODE_CACHE_PATH           - optional. Default "assets/data/geocode-cache.json".
 """
 from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-try:
-    from google.oauth2 import service_account
-    from googleapiclient.discovery import build
-except ImportError:
-    print(
-        "Missing deps. pip install google-auth google-api-python-client",
-        file=sys.stderr,
-    )
-    raise
-
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets.readonly"]
 
-# Domain -> friendly source name. Fallback is the bare domain.
+# Domain -> friendly name, used only when Listings has no Source for a row.
 SOURCE_NAMES = {
     "zillow.com": "Zillow",
     "redfin.com": "Redfin",
@@ -47,193 +44,206 @@ SOURCE_NAMES = {
     "homes.com": "Homes.com",
     "rockethomes.com": "Rocket Homes",
     "howardhanna.com": "Howard Hanna",
-    "huntrealestate.com": "HUNT Real Estate ERA",
+    "huntrealestate.com": "HUNT",
     "remax.com": "RE/MAX",
     "remax.net": "RE/MAX",
     "kw.com": "Keller Williams",
     "coldwellbanker.com": "Coldwell Banker",
     "coldwellbankerhomes.com": "Coldwell Banker",
-    "homesearchupdate.com": "Listing alert (portal link)",
-    "mail.zillow.com": "Zillow",
-    "click.mail.zillow.com": "Zillow",
 }
 
-HEADER_ROW = [
-    "address", "town", "zip", "price", "beds", "baths", "sqft", "garage",
-    "hoa", "commute_ipek", "commute_eli", "commute_total", "south_facing",
-    "env_risk", "municipality", "crime_rate", "first_seen", "url",
-    "mls_status", "on_market_date",
-]
+# Shortlist header -> output key
+SHORTLIST_FIELDS = {
+    "Address": "address",
+    "Town": "town",
+    "Zip": "zip",
+    "Price": "price",
+    "Beds": "beds",
+    "Baths": "baths",
+    "Sq ft": "sqft",
+    "Garage": "garage",
+    "HOA": "hoa",
+    "Commute Ipek (min)": "commute_ipek_min",
+    "Commute Eli (min)": "commute_eli_min",
+    "Commute total (min)": "commute_total_min",
+    "South-facing": "south_facing",
+    "Env risk score": "env_risk_score",
+    "Municipality": "municipality",
+    "Crime rate /1,000": "crime_rate_per_1000",
+    "First seen": "first_seen",
+    "URL": "url",
+    "MLS status": "mls_status",
+    "On market date (MLS)": "on_market_date",
+}
+
+# Listings header -> output key (only what the Shortlist lacks)
+LISTINGS_FIELDS = {
+    "Source": "sources",
+    "Lot (ac)": "lot_acres",
+    "Year built": "year_built",
+    "Style": "style",
+    "Basement": "basement",
+    "Central air": "central_air",
+    "Heat": "heat",
+    "School district": "school_district",
+    "County report (sales history)": "county_report_url",
+    "Map": "_map",
+    "URL": "_url",
+}
+
+NUMERIC = {
+    "price", "beds", "baths", "sqft", "commute_ipek_min", "commute_eli_min",
+    "commute_total_min", "env_risk_score", "crime_rate_per_1000", "lot_acres",
+    "year_built",
+}
+
+MAP_COORDS = re.compile(r"query=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)")
 
 
-def load_env_or_die(name: str) -> str:
-    val = os.environ.get(name)
-    if not val:
-        print(f"Missing required env var: {name}", file=sys.stderr)
-        sys.exit(1)
-    return val
+def norm(s: str) -> str:
+    return re.sub(r"\s+", " ", (s or "").strip().lower())
 
 
-def fetch_sheet_rows(sheet_id: str, sheet_range: str) -> list[list[str]]:
-    sa_json = load_env_or_die("GOOGLE_SERVICE_ACCOUNT_JSON")
-    info = json.loads(sa_json)
-    creds = service_account.Credentials.from_service_account_info(info, scopes=SCOPES)
-    service = build("sheets", "v4", credentials=creds)
-    result = (
-        service.spreadsheets()
-        .values()
-        .get(spreadsheetId=sheet_id, range=sheet_range)
-        .execute()
-    )
-    return result.get("values", [])
+def to_number(s):
+    s = (s or "").strip().replace(",", "").replace("$", "")
+    if not s:
+        return None
+    try:
+        f = float(s)
+    except ValueError:
+        return None
+    return int(f) if f.is_integer() else f
 
 
-def rows_to_records(rows: list[list[str]]) -> list[dict]:
+def table(rows: list[list[str]], fields: dict[str, str]) -> list[dict]:
+    """Rows -> dicts, picking columns by header name so that reordering or
+    adding columns in the sheet does not break the join."""
     if not rows:
         return []
-    records = []
-    for row in rows[1:]:  # skip header
-        if not row or not row[0].strip():
+    header = [h.strip() for h in rows[0]]
+    cols = {h: i for i, h in enumerate(header)}
+    missing = [h for h in fields if h not in cols]
+    if missing:
+        print(f"  warning: sheet has no column(s) {missing}", file=sys.stderr)
+    out = []
+    for row in rows[1:]:
+        rec = {}
+        for h, key in fields.items():
+            i = cols.get(h)
+            rec[key] = row[i].strip() if i is not None and i < len(row) else ""
+        out.append(rec)
+    return out
+
+
+def index_listings(rows: list[list[str]]) -> tuple[dict, dict]:
+    """Two lookups into Listings: (address, zip) and address alone."""
+    fields = dict(LISTINGS_FIELDS, **{"Address": "address", "Zip": "zip"})
+    by_addr_zip, by_addr = {}, {}
+    for rec in table(rows, fields):
+        a = norm(rec["address"])
+        if not a:
             continue
-        padded = row + [""] * (len(HEADER_ROW) - len(row))
-        rec = dict(zip(HEADER_ROW, padded))
-        records.append(rec)
-    return records
+        for index, key in ((by_addr_zip, (a, rec["zip"].strip())), (by_addr, a)):
+            old = index.get(key)
+            if old is None:
+                index[key] = rec
+                continue
+            # Same address twice: the row with coordinates leads, and the
+            # other one fills in whatever it left blank.
+            lead, other = (
+                (rec, old)
+                if not MAP_COORDS.search(old["_map"]) and MAP_COORDS.search(rec["_map"])
+                else (old, rec)
+            )
+            index[key] = {k: lead[k] or other[k] for k in lead}
+    return by_addr_zip, by_addr
 
 
 def source_from_url(url: str) -> str:
-    if not url:
-        return ""
     try:
-        host = urllib.parse.urlparse(url).netloc.lower()
-    except Exception:
+        host = urllib.parse.urlparse(url or "").netloc.lower()
+    except ValueError:
         return ""
-    host = host[4:] if host.startswith("www.") else host
-    if host in SOURCE_NAMES:
-        return SOURCE_NAMES[host]
-    # try registrable domain (last two labels) as a fallback match
     parts = host.split(".")
-    if len(parts) >= 2:
-        base = ".".join(parts[-2:])
+    for n in (3, 2):
+        base = ".".join(parts[-n:])
         if base in SOURCE_NAMES:
             return SOURCE_NAMES[base]
-    return host or ""
+    return ""
 
 
-def load_cache(path: Path) -> dict:
-    if path.exists():
-        try:
-            return json.loads(path.read_text())
-        except Exception:
-            return {}
-    return {}
+def safe_url(url: str) -> str:
+    url = (url or "").strip()
+    return url if url.lower().startswith(("https://", "http://")) else ""
 
 
-def geocode_census(full_address: str) -> tuple[float, float] | None:
-    """One-line US Census geocoder. Free, no key, matches the methodology
-    already used elsewhere in Ipek's sheet (see Constraints tab, S1)."""
+def geocode_census(full_address: str):
     base = "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress"
     qs = urllib.parse.urlencode(
         {"address": full_address, "benchmark": "Public_AR_Current", "format": "json"}
     )
-    url = f"{base}?{qs}"
     try:
-        with urllib.request.urlopen(url, timeout=15) as resp:
+        with urllib.request.urlopen(f"{base}?{qs}", timeout=20) as resp:
             data = json.loads(resp.read().decode("utf-8"))
-    except Exception as e:
+    except Exception as e:  # network trouble must not sink the whole run
         print(f"  geocode error for {full_address!r}: {e}", file=sys.stderr)
         return None
     matches = data.get("result", {}).get("addressMatches", [])
     if not matches:
         return None
-    coords = matches[0]["coordinates"]
-    return float(coords["y"]), float(coords["x"])  # lat, lon
+    c = matches[0]["coordinates"]
+    return float(c["y"]), float(c["x"])
 
 
-def geocode_all(records: list[dict], cache: dict) -> dict:
-    updated = dict(cache)
-    for rec in records:
-        key = f"{rec['address']}, {rec['town']}, NY {rec['zip']}".strip()
-        if key in updated and updated[key]:
+def build_houses(shortlist_rows, listings_rows, geocache=None, geocode=None):
+    """Join Shortlist to Listings. `geocode` is a callable used only for rows
+    the sheet has no coordinates for; pass None to skip the fallback."""
+    geocache = {} if geocache is None else geocache
+    by_addr_zip, by_addr = index_listings(listings_rows)
+    houses, unmatched, no_coords = [], [], []
+
+    for rec in table(shortlist_rows, SHORTLIST_FIELDS):
+        if not rec["address"]:
             continue
-        latlon = geocode_census(key)
-        if latlon:
-            updated[key] = {"lat": latlon[0], "lon": latlon[1]}
-            print(f"  geocoded: {key} -> {latlon}")
-        else:
-            updated[key] = None
-            print(f"  NOT FOUND: {key}")
-        time.sleep(0.3)  # be polite to the free geocoder
-    return updated
+        a = norm(rec["address"])
+        match = by_addr_zip.get((a, rec["zip"])) or by_addr.get(a)
+        if match is None:
+            unmatched.append(rec["address"])
+            match = {k: "" for k in LISTINGS_FIELDS.values()}
 
-
-def to_number(s: str):
-    s = (s or "").strip()
-    if not s:
-        return None
-    try:
-        if "." in s:
-            return float(s)
-        return int(s)
-    except ValueError:
-        try:
-            return float(s)
-        except ValueError:
-            return None
-
-
-def build_output(records: list[dict], geocache: dict) -> list[dict]:
-    out = []
-    for rec in records:
-        key = f"{rec['address']}, {rec['town']}, NY {rec['zip']}".strip()
-        geo = geocache.get(key)
-        out.append(
-            {
-                "address": rec["address"],
-                "town": rec["town"],
-                "zip": rec["zip"],
-                "lat": geo["lat"] if geo else None,
-                "lon": geo["lon"] if geo else None,
-                "price": to_number(rec["price"]),
-                "beds": to_number(rec["beds"]),
-                "baths": to_number(rec["baths"]),
-                "sqft": to_number(rec["sqft"]),
-                "garage": rec["garage"],
-                "hoa": rec["hoa"],
-                "commute_ipek_min": to_number(rec["commute_ipek"]),
-                "commute_eli_min": to_number(rec["commute_eli"]),
-                "commute_total_min": to_number(rec["commute_total"]),
-                "south_facing": rec["south_facing"],
-                "env_risk_score": to_number(rec["env_risk"]),
-                "municipality": rec["municipality"],
-                "crime_rate_per_1000": to_number(rec["crime_rate"]),
-                "first_seen": rec["first_seen"],
-                "on_market_date": rec["on_market_date"],
-                "mls_status": rec["mls_status"],
-                "url": rec["url"],
-                "source": source_from_url(rec["url"]),
-            }
+        house = {k: (to_number(v) if k in NUMERIC else v) for k, v in rec.items()}
+        house["url"] = safe_url(rec["url"]) or safe_url(match["_url"])
+        house["sources"] = (
+            [s.strip() for s in match["sources"].split(";") if s.strip()]
+            or [s for s in [source_from_url(house["url"])] if s]
         )
-    return out
+        for key in ("lot_acres", "year_built"):
+            house[key] = to_number(match[key])
+        for key in ("style", "basement", "central_air", "heat", "school_district"):
+            house[key] = match[key]
+        house["county_report_url"] = safe_url(match["county_report_url"])
+
+        lat = lon = None
+        m = MAP_COORDS.search(match["_map"])
+        if m:
+            lat, lon = float(m.group(1)), float(m.group(2))
+        else:
+            key = f"{rec['address']}, {rec['town']}, NY {rec['zip']}"
+            if key not in geocache and geocode is not None:
+                hit = geocode(key)
+                geocache[key] = {"lat": hit[0], "lon": hit[1]} if hit else None
+                time.sleep(0.3)
+            if geocache.get(key):
+                lat, lon = geocache[key]["lat"], geocache[key]["lon"]
+        if lat is None:
+            no_coords.append(rec["address"])
+        house["lat"], house["lon"] = lat, lon
+        houses.append(house)
+
+    return houses, unmatched, no_coords
 
 
-def main() -> None:
-    sheet_id = os.environ.get("SHEET_ID") or load_env_or_die("SHEET_ID")
-    sheet_range = os.environ.get("SHEET_RANGE", "Shortlist!A1:T700")
-    output_path = Path(os.environ.get("OUTPUT_PATH", "assets/data/houses.json"))
-    cache_path = Path(os.environ.get("GEOCODE_CACHE_PATH", "assets/data/geocode-cache.json"))
-
-    print(f"Fetching {sheet_range} from sheet {sheet_id}...")
-    rows = fetch_sheet_rows(sheet_id, sheet_range)
-    records = rows_to_records(rows)
-    print(f"Got {len(records)} shortlisted rows.")
-
-    cache = load_cache(cache_path)
-    cache = geocode_all(records, cache)
-    cache_path.parent.mkdir(parents=True, exist_ok=True)
-    cache_path.write_text(json.dumps(cache, indent=2, sort_keys=True))
-
-    houses = build_output(records, cache)
+def write_output(houses, output_path: Path) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(
         json.dumps(
@@ -242,10 +252,56 @@ def main() -> None:
                 "count": len(houses),
                 "houses": houses,
             },
-            indent=2,
+            indent=1,
         )
     )
+
+
+def fetch_ranges(sheet_id: str, ranges: list[str]) -> list[list[list[str]]]:
+    from google.oauth2 import service_account
+    from googleapiclient.discovery import build
+
+    raw = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON")
+    if not raw:
+        sys.exit("Missing required env var: GOOGLE_SERVICE_ACCOUNT_JSON")
+    creds = service_account.Credentials.from_service_account_info(
+        json.loads(raw), scopes=SCOPES
+    )
+    service = build("sheets", "v4", credentials=creds, cache_discovery=False)
+    result = (
+        service.spreadsheets()
+        .values()
+        .batchGet(spreadsheetId=sheet_id, ranges=ranges)
+        .execute()
+    )
+    return [vr.get("values", []) for vr in result.get("valueRanges", [])]
+
+
+def main() -> None:
+    sheet_id = os.environ.get("SHEET_ID") or sys.exit("Missing required env var: SHEET_ID")
+    shortlist_range = os.environ.get("SHORTLIST_RANGE", "Shortlist!A1:T")
+    listings_range = os.environ.get("LISTINGS_RANGE", "Listings!A1:AZ")
+    output_path = Path(os.environ.get("OUTPUT_PATH", "assets/data/houses.json"))
+    cache_path = Path(os.environ.get("GEOCODE_CACHE_PATH", "assets/data/geocode-cache.json"))
+
+    shortlist_rows, listings_rows = fetch_ranges(sheet_id, [shortlist_range, listings_range])
+    print(f"Shortlist rows: {len(shortlist_rows) - 1}, Listings rows: {len(listings_rows) - 1}")
+
+    cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
+    houses, unmatched, no_coords = build_houses(
+        shortlist_rows, listings_rows, cache, geocode_census
+    )
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_text(json.dumps(cache, indent=1, sort_keys=True))
+
+    if not houses:
+        sys.exit("Shortlist came back empty; leaving the existing data file alone.")
+    write_output(houses, output_path)
     print(f"Wrote {len(houses)} houses to {output_path}")
+    if unmatched:
+        print(f"No Listings match for {len(unmatched)}: {unmatched}")
+    if no_coords:
+        print(f"No coordinates for {len(no_coords)}: {no_coords}")
 
 
 if __name__ == "__main__":
