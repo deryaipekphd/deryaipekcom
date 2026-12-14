@@ -353,6 +353,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
       const res = await call({ action: "list" });
       if (!res.ok) {
         if (res.error === "passcode") { code = ""; store.del("code"); $("unlock").hidden = false; note("That passcode didn't work.", true); }
+        else if (res.error === "setup") { $("unlock").hidden = false; note("The ratings script has no PASSCODE yet. Add it in Apps Script > Project Settings > Script properties, then try again.", true); }
         else note("The ratings sheet isn't answering (" + (res.error || "error") + ").", true);
         return;
       }
