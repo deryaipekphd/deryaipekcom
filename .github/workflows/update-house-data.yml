@@ -1,0 +1,40 @@
+name: Update house dashboard data
+
+on:
+  schedule:
+    # Twice a day — adjust to taste. Times are UTC.
+    - cron: "0 11,23 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_dashboard_data.py"
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install google-auth google-api-python-client
+
+      - name: Fetch shortlist + geocode + build data/houses.json
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.HOUSE_SHEET_SA_JSON }}
+          SHEET_ID: ${{ secrets.HOUSE_SHEET_ID }}
+        run: python scripts/update_dashboard_data.py
+
+      - name: Commit updated data if changed
+        run: |
+          git config user.name "house-dashboard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/data/houses.json assets/data/geocode-cache.json
+          git diff --cached --quiet || git commit -m "Update house dashboard data"
+          git push

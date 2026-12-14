@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Hunt Dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin="anonymous">
+<style>
+/* Palette matches prereq-chains.html / degree-planner.html so this sits beside them visually. */
+:root {
+  --paper: #f5f7f4; --surface: #ffffff; --ink: #18241e; --muted: #5b6a62; --line: #d5dcd6; --line-strong: #9aa8a0;
+  --brand: #0b5a43; --brand-soft: #dcebe4;
+  --active: #0b5a43; --pending: #8a6400; --pending-soft: #fbf1d2; --sold: #5b6a62; --other: #2b6cb0;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-node: "IBM Plex Sans Condensed", "IBM Plex Sans", "Arial Narrow", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
+    --brand: #6fd0ac; --brand-soft: #1f3a30;
+    --active: #6fd0ac; --pending: #e6bd45; --pending-soft: #362c10; --sold: #9db0a6; --other: #6fa8e6;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
+  --brand: #6fd0ac; --brand-soft: #1f3a30;
+  --active: #6fd0ac; --pending: #e6bd45; --pending-soft: #362c10; --sold: #9db0a6; --other: #6fa8e6;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1400px; margin: 0 auto; padding: 24px 20px 40px; display: flex; flex-direction: column; gap: 14px; }
+header h1 { font-size: 26px; line-height: 1.15; margin: 0 0 4px; font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; font-family: var(--font-node); }
+header p { margin: 0; color: var(--muted); max-width: 70ch; font-size: 13.5px; }
+header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+
+.board {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 0;
+  height: 76vh;
+  min-height: 520px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.sidebar { overflow-y: auto; padding: 14px; border-right: 1px solid var(--line); background: var(--surface); }
+#map { width: 100%; height: 100%; background: var(--paper); }
+
+.filters label { display: block; margin: 8px 0 3px; font-weight: 600; font-size: 12px; color: var(--muted); font-family: var(--font-node); text-transform: uppercase; letter-spacing: 0.02em; }
+.filters input, .filters select {
+  width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; font-size: 13.5px;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 6px;
+}
+.filters input:focus, .filters select:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+.filters .row { display: flex; gap: 8px; }
+.filters .row > * { flex: 1; }
+
+#status { margin: 10px 0 4px; font-size: 12px; color: var(--muted); font-family: var(--font-mono); }
+#list { list-style: none; margin: 4px 0 0; padding: 0; }
+#list li { padding: 9px 7px; border-bottom: 1px solid var(--line); cursor: pointer; border-radius: 6px; }
+#list li:hover { background: var(--paper); }
+#list li.active { background: var(--brand-soft); }
+#list .addr { font-weight: 600; font-size: 13.5px; }
+#list .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+.badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; color: #fff; font-family: var(--font-mono); }
+.panel-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.panel-table td { padding: 3px 4px; vertical-align: top; }
+.panel-table td.k { color: var(--muted); width: 46%; font-family: var(--font-mono); font-size: 11.5px; }
+.leaflet-popup-content-wrapper { background: var(--surface); color: var(--ink); border-radius: 8px; }
+.leaflet-popup-content { font-size: 13px; min-width: 230px; margin: 10px 12px; }
+.leaflet-popup-tip { background: var(--surface); }
+.listing-link { display: inline-block; margin-top: 6px; font-weight: 600; color: var(--brand); }
+
+#updated { font-size: 11.5px; color: var(--muted); margin-top: 10px; font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>House Hunt Dashboard</h1>
+    <p>Shortlisted houses from the House Research tracker, mapped with filterable price, commute and attribute data. Commute figures are shown as minutes only — no home or workplace locations are plotted.</p>
+    <div class="meta" id="header-meta"></div>
+  </header>
+
+  <div class="board">
+    <aside class="sidebar">
+      <div class="filters">
+        <label for="f-search">Search address / town / municipality</label>
+        <input id="f-search" type="text" placeholder="e.g. Chili, Fairview Dr">
+
+        <div class="row">
+          <div>
+            <label for="f-price">Max price ($)</label>
+            <input id="f-price" type="number" step="1000" placeholder="300000">
+          </div>
+          <div>
+            <label for="f-beds">Min beds</label>
+            <input id="f-beds" type="number" step="1" placeholder="2">
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="f-commute">Max combined commute (min)</label>
+            <input id="f-commute" type="number" step="1" placeholder="60">
+          </div>
+          <div>
+            <label for="f-status">MLS status</label>
+            <select id="f-status">
+              <option value="">Any</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="status">Loading listings…</div>
+      <ul id="list"></ul>
+      <div id="updated"></div>
+    </aside>
+    <div id="map"></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin="anonymous"></script>
+<script>
+(function () {
+  const DATA_URL = "assets/data/houses.json";
+
+  const map = L.map("map", { scrollWheelZoom: true }).setView([43.17, -77.70], 10);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+
+  const markerLayer = L.layerGroup().addTo(map);
+  let ALL = [];
+  let markerByIdx = {};
+
+  function statusVar(s) {
+    s = (s || "").toLowerCase();
+    if (s.includes("active")) return "var(--active)";
+    if (s.includes("pending") || s.includes("contract")) return "var(--pending)";
+    if (s.includes("sold")) return "var(--sold)";
+    return "var(--other)";
+  }
+  function statusHex(s) {
+    // circleMarker fill needs a resolved color, not a CSS var
+    const probe = document.createElement("span");
+    probe.style.color = statusVar(s);
+    document.body.appendChild(probe);
+    const resolved = getComputedStyle(probe).color;
+    probe.remove();
+    return resolved;
+  }
+
+  function money(n) { return n == null ? "—" : "$" + n.toLocaleString(); }
+
+  function popupHtml(h) {
+    return `
+      <strong>${h.address}</strong>${h.town ? ", " + h.town : ""}<br>
+      <table class="panel-table">
+        <tr><td class="k">Price</td><td>${money(h.price)}</td></tr>
+        <tr><td class="k">On market since</td><td>${h.on_market_date || h.first_seen || "—"}</td></tr>
+        <tr><td class="k">MLS status</td><td>${h.mls_status || "—"}</td></tr>
+        <tr><td class="k">Beds / baths / sqft</td><td>${h.beds ?? "—"} / ${h.baths ?? "—"} / ${h.sqft ?? "—"}</td></tr>
+        <tr><td class="k">Garage / HOA</td><td>${h.garage || "—"} / ${h.hoa || "—"}</td></tr>
+        <tr><td class="k">Commute (Ipek / Eli / total)</td><td>${h.commute_ipek_min ?? "—"} / ${h.commute_eli_min ?? "—"} / ${h.commute_total_min ?? "—"} min</td></tr>
+        <tr><td class="k">South-facing</td><td>${h.south_facing || "—"}</td></tr>
+        <tr><td class="k">Municipality</td><td>${h.municipality || "—"}</td></tr>
+        <tr><td class="k">Crime rate /1,000</td><td>${h.crime_rate_per_1000 ?? "—"}</td></tr>
+        <tr><td class="k">Env. risk score</td><td>${h.env_risk_score ?? "—"}</td></tr>
+        <tr><td class="k">Source</td><td>${h.source || "—"}</td></tr>
+      </table>
+      ${h.url ? `<a class="listing-link" href="${h.url}" target="_blank" rel="noopener">Full listing →</a>` : ""}
+    `;
+  }
+
+  function renderList(items) {
+    const list = document.getElementById("list");
+    list.innerHTML = "";
+    items.forEach((h) => {
+      const li = document.createElement("li");
+      li.innerHTML = `
+        <div class="addr">${h.address}</div>
+        <div class="sub">
+          ${money(h.price)} &middot;
+          <span class="badge" style="background:${statusHex(h.mls_status)}">${h.mls_status || "?"}</span>
+          &middot; ${h.commute_total_min ?? "—"} min combined
+        </div>`;
+      li.addEventListener("click", () => {
+        document.querySelectorAll("#list li").forEach((el) => el.classList.remove("active"));
+        li.classList.add("active");
+        if (h.lat != null && h.lon != null) {
+          map.setView([h.lat, h.lon], 14);
+          const m = markerByIdx[h._idx];
+          if (m) m.openPopup();
+        }
+      });
+      list.appendChild(li);
+    });
+    document.getElementById("status").textContent = `${items.length} of ${ALL.length} listings shown`;
+  }
+
+  function renderMarkers(items) {
+    markerLayer.clearLayers();
+    markerByIdx = {};
+    items.forEach((h) => {
+      if (h.lat == null || h.lon == null) return;
+      const marker = L.circleMarker([h.lat, h.lon], {
+        radius: 7, color: "#fff", weight: 1.5,
+        fillColor: statusHex(h.mls_status), fillOpacity: 0.92,
+      }).bindPopup(popupHtml(h));
+      marker.addTo(markerLayer);
+      markerByIdx[h._idx] = marker;
+    });
+  }
+
+  function applyFilters() {
+    const q = document.getElementById("f-search").value.trim().toLowerCase();
+    const maxPrice = parseFloat(document.getElementById("f-price").value);
+    const minBeds = parseFloat(document.getElementById("f-beds").value);
+    const maxCommute = parseFloat(document.getElementById("f-commute").value);
+    const status = document.getElementById("f-status").value;
+
+    const filtered = ALL.filter((h) => {
+      if (q) {
+        const hay = `${h.address} ${h.town} ${h.municipality}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      if (!isNaN(maxPrice) && h.price != null && h.price > maxPrice) return false;
+      if (!isNaN(minBeds) && h.beds != null && h.beds < minBeds) return false;
+      if (!isNaN(maxCommute) && h.commute_total_min != null && h.commute_total_min > maxCommute) return false;
+      if (status && h.mls_status !== status) return false;
+      return true;
+    });
+    renderList(filtered);
+    renderMarkers(filtered);
+  }
+
+  ["f-search", "f-price", "f-beds", "f-commute", "f-status"].forEach((id) =>
+    document.getElementById(id).addEventListener("input", applyFilters)
+  );
+
+  fetch(DATA_URL)
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then((payload) => {
+      ALL = payload.houses.map((h, i) => ({ ...h, _idx: i }));
+      const statuses = [...new Set(ALL.map((h) => h.mls_status).filter(Boolean))].sort();
+      const sel = document.getElementById("f-status");
+      statuses.forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s; opt.textContent = s;
+        sel.appendChild(opt);
+      });
+      document.getElementById("header-meta").textContent =
+        `${payload.count} shortlisted · data refreshed ${new Date(payload.generated_at).toLocaleString()}`;
+      document.getElementById("updated").textContent =
+        "Data last refreshed: " + new Date(payload.generated_at).toLocaleString();
+      applyFilters();
+    })
+    .catch((err) => {
+      document.getElementById("status").textContent = "Couldn't load listing data (" + err.message + ").";
+    });
+})();
+</script>
+</body>
+</html>

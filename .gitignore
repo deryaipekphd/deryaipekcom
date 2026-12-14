@@ -19,3 +19,4 @@ Thumbs.db
 
 # Legal-sensitive draft — kept local only, not in the public repo
 partnerships.qmd
+__pycache__/

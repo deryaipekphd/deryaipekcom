@@ -15,6 +15,7 @@ project:
     - CNAME
     - assets/
     - prereq-chains.html
+    - house-hunt.html
 
 website:
   # Site title (browser tab + metadata) uses English characters. The Turkish
