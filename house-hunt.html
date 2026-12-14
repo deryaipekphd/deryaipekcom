@@ -456,7 +456,20 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   let ALL = [];
   let markerByIdx = {};
   let fitted = false;
+  let selectedIdx = null;
   map.on("popupclose", () => { openStars = null; });
+
+  // The selected house gets a larger pin with a black border, and its list row is marked.
+  const PIN = { radius: 7, color: "#fff", weight: 1.5 };
+  const PIN_SELECTED = { radius: 9, color: "#000", weight: 3 };
+  function select(idx) {
+    const before = markerByIdx[selectedIdx];
+    if (before && selectedIdx !== idx) before.setStyle(PIN);
+    selectedIdx = idx;
+    const now = markerByIdx[idx];
+    if (now) { now.setStyle(PIN_SELECTED); now.bringToFront(); }
+    document.querySelectorAll("#list li").forEach((el) => el.classList.toggle("active", el.dataset.idx === String(idx)));
+  }
 
   function row(k, v) { return `<tr><td class="k">${k}</td><td>${v}</td></tr>`; }
 
@@ -502,13 +515,11 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
 
   function renderList(items) {
     const list = $("list");
-    const active = list.querySelector("li.active");
-    const activeIdx = active ? active.dataset.idx : null;
     list.innerHTML = "";
     items.forEach((h) => {
       const li = document.createElement("li");
       li.dataset.idx = h._idx;
-      if (String(h._idx) === activeIdx) li.classList.add("active");
+      if (h._idx === selectedIdx) li.classList.add("active");
       li.innerHTML = `
         <div class="addr">${esc(h.address)}</div>
         <div class="sub">
@@ -517,8 +528,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
           &middot; ${val(h.commute_total_min)} min combined
         </div>${rateLine(h)}`;
       li.addEventListener("click", () => {
-        list.querySelectorAll("li.active").forEach((el) => el.classList.remove("active"));
-        li.classList.add("active");
+        select(h._idx);
         const m = markerByIdx[h._idx];
         if (!m) return;
         // On a phone the map sits above the list, so bring it back into view.
@@ -539,15 +549,16 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     const pts = [];
     items.forEach((h) => {
       if (h.lat == null || h.lon == null) return;
-      const marker = L.circleMarker([h.lat, h.lon], {
-        radius: 7, color: "#fff", weight: 1.5,
+      const marker = L.circleMarker([h.lat, h.lon], Object.assign({
         fillColor: statusColor(h.mls_status), fillOpacity: 0.92,
-      }).bindPopup((layer) => buildPopup(h, layer));
+      }, h._idx === selectedIdx ? PIN_SELECTED : PIN)).bindPopup((layer) => buildPopup(h, layer));
+      marker.on("popupopen", () => select(h._idx));
       marker.addTo(markerLayer);
       markerByIdx[h._idx] = marker;
       pts.push([h.lat, h.lon]);
     });
     // Not animated: while a zoom animation runs, Leaflet ignores the setView a list click asks for.
+    if (markerByIdx[selectedIdx]) markerByIdx[selectedIdx].bringToFront();
     if (!fitted && pts.length) { map.fitBounds(pts, { padding: [24, 24], animate: false }); fitted = true; }
   }
 
