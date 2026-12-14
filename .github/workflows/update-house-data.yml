@@ -1,14 +1,17 @@
 name: Update house dashboard data
 
-# Rebuilds assets/data/houses.json from the House Research sheet, commits it if
-# it changed, then asks "Publish site" to redeploy. Needs two repository
-# secrets: HOUSE_SHEET_SA_JSON (Google service account key, the whole JSON) and
+# Manual alternative to the daily refresh. The data file is normally rebuilt
+# each morning by a scheduled Claude task that reads the sheet through its
+# Google Sheets connection and runs scripts/build_from_sheet_dumps.py.
+#
+# This workflow does the same job without Claude: it rebuilds
+# assets/data/houses.json from the sheet, commits it if it changed, then asks
+# "Publish site" to redeploy. It needs two repository secrets:
+# HOUSE_SHEET_SA_JSON (Google service account key, the whole JSON) and
 # HOUSE_SHEET_ID (the spreadsheet ID). Until both exist the job does nothing.
+# To put it on a timer, add a `schedule:` trigger below.
 
 on:
-  schedule:
-    # 11:00 and 23:00 UTC = 6 am and 6 pm Eastern (standard time).
-    - cron: "0 11,23 * * *"
   workflow_dispatch: {}
 
 permissions:
