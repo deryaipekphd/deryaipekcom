@@ -231,8 +231,8 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
 (function () {
   const DATA_URL = "assets/data/houses.json";
   // Web-app URL of scripts/ratings-webapp.gs once it is deployed on the sheet.
-  // Empty: star ratings are kept in this browser only.
-  const RATINGS_URL = "";
+  // Set to "" to keep star ratings in this browser only.
+  const RATINGS_URL = "https://script.google.com/macros/s/AKfycbxuwz9V4X2268vYdBNbO9AdxZc8OPSzkfaEIk8nzGj3righ4u5t-M38KVw5ESffp4RJvg/exec";
   const RATERS = [{ key: "ipek", name: "Ipek" }, { key: "eli", name: "Eli" }];
   const SHARED = RATINGS_URL !== "";
 
