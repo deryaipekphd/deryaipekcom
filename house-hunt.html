@@ -230,7 +230,8 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
         document.querySelectorAll("#list li").forEach((el) => el.classList.remove("active"));
         li.classList.add("active");
         const m = markerByIdx[h._idx];
-        if (m) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 14)); m.openPopup(); }
+        // No animation: a pan still in flight stops the popup from pulling itself into view.
+        if (m) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 14), { animate: false }); m.openPopup(); }
       });
       list.appendChild(li);
     });
