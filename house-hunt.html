@@ -15,7 +15,7 @@
 :root {
   --paper: #f5f7f4; --surface: #ffffff; --ink: #18241e; --muted: #5b6a62; --line: #d5dcd6; --line-strong: #9aa8a0;
   --brand: #0b5a43; --brand-soft: #dcebe4;
-  --active: #0b5a43; --pending: #8a6400; --sold: #5b6a62; --other: #2b6cb0; --on-status: #ffffff;
+  --active: #0b5a43; --pending: #8a6400; --sold: #5b6a62; --other: #2b6cb0; --on-status: #ffffff; --star: #b7791f;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --font-node: "IBM Plex Sans Condensed", "IBM Plex Sans", "Arial Narrow", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -25,14 +25,14 @@
     color-scheme: dark;
     --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
     --brand: #6fd0ac; --brand-soft: #1f3a30;
-    --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815;
+    --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815; --star: #f0c24a;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
   --brand: #6fd0ac; --brand-soft: #1f3a30;
-  --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815;
+  --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815; --star: #f0c24a;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -56,7 +56,6 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 .sidebar { overflow-y: auto; padding: 14px; border-right: 1px solid var(--line); background: var(--surface); }
 #map { width: 100%; height: 100%; background: var(--paper); }
 
-.filters label { display: block; margin: 8px 0 3px; font-weight: 600; font-size: 12px; color: var(--muted); font-family: var(--font-node); text-transform: uppercase; letter-spacing: 0.02em; }
 .filters input, .filters select {
   width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; font-size: 13.5px;
   background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 6px;
@@ -83,10 +82,47 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 .listing-link { display: inline-block; margin-top: 6px; font-weight: 600; color: var(--brand); }
 
 @media (max-width: 760px) {
-  .board { grid-template-columns: 1fr; grid-template-rows: 46vh auto; height: auto; }
-  #map { grid-row: 1; height: 46vh; }
+  .board { grid-template-columns: 1fr; grid-template-rows: 62vh auto; height: auto; }
+  #map { grid-row: 1; height: 62vh; }
   .sidebar { grid-row: 2; border-right: 0; border-top: 1px solid var(--line); max-height: 70vh; }
 }
+
+.field-label, .filters label { display: block; margin: 10px 0 3px; font-weight: 600; font-size: 12px; color: var(--muted); font-family: var(--font-node); text-transform: uppercase; letter-spacing: 0.02em; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip { font: inherit; font-size: 12.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
+.chip:hover { border-color: var(--line-strong); }
+.chip[aria-pressed="true"] { background: var(--brand-soft); border-color: var(--brand); font-weight: 600; }
+.chip .n { color: var(--muted); font-family: var(--font-mono); font-size: 11px; margin-left: 3px; }
+.chip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+details.more { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 6px; }
+details.more summary, details.filters > summary { cursor: pointer; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+details.filters > summary { font-size: 13.5px; color: var(--ink); }
+.linkbtn { font: inherit; font-size: 12px; background: none; border: 0; padding: 0; color: var(--brand); cursor: pointer; text-decoration: underline; }
+.rating-box { margin-top: 12px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+.rating-box .field-label { margin-top: 0; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: inherit; font-size: 13px; padding: 4px 14px; border: 0; background: var(--surface); color: var(--ink); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--brand); color: var(--surface); font-weight: 600; }
+.rating-box .note { font-size: 11.5px; color: var(--muted); margin: 6px 0 0; }
+.rating-box .note.bad { color: var(--pending); }
+.unlock { display: flex; gap: 6px; margin-top: 8px; }
+.unlock[hidden] { display: none; }
+.unlock input { flex: 1; min-width: 0; padding: 5px 8px; font: inherit; font-size: 13px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; }
+.unlock button { font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 6px; border: 1px solid var(--brand); background: var(--brand); color: var(--surface); cursor: pointer; }
+.stars-block { margin: 8px 0 4px; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.star-row { display: flex; align-items: center; gap: 8px; min-height: 28px; }
+.star-row .who { width: 62px; font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
+.star-row .stars { display: inline-flex; }
+.star { font-size: 21px; line-height: 1; padding: 2px 2px; border: 0; background: none; color: var(--line-strong); cursor: default; }
+.star.on { color: var(--star); }
+.star-row.mine .star { cursor: pointer; }
+.star-row.mine .star:hover { transform: scale(1.15); }
+.star-row .num { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
+.star-total { font-weight: 600; font-size: 13.5px; margin-top: 4px; }
+#list .rate { font-size: 12px; margin-top: 2px; color: var(--muted); font-family: var(--font-mono); }
+#list .rate b { color: var(--star); font-weight: 600; }
+#list .rate .sum { color: var(--ink); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -99,9 +135,13 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 
   <div class="board">
     <aside class="sidebar">
-      <div class="filters">
+      <details class="filters" id="filters" open>
+        <summary>Filters and sorting</summary>
         <label for="f-search">Search address, town, zip, school district</label>
         <input id="f-search" type="text" placeholder="e.g. Chili, 14420, Fairview Dr">
+
+        <span class="field-label" id="status-label">MLS status</span>
+        <div class="chips" id="f-status" role="group" aria-labelledby="status-label"></div>
 
         <div class="row">
           <div>
@@ -116,27 +156,68 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 
         <div class="row">
           <div>
-            <label for="f-commute">Max combined commute (min)</label>
-            <input id="f-commute" type="number" step="1" placeholder="60">
+            <label for="f-commute">Max combined commute</label>
+            <input id="f-commute" type="number" step="1" placeholder="60 min">
           </div>
           <div>
-            <label for="f-status">MLS status</label>
-            <select id="f-status">
+            <label for="f-rated">Stars</label>
+            <select id="f-rated">
               <option value="">Any</option>
+              <option value="both">Rated by both</option>
+              <option value="sum8">Combined 8 or more</option>
+              <option value="sum6">Combined 6 or more</option>
+              <option value="mine-missing">I haven't rated</option>
+              <option value="none">Nobody has rated</option>
             </select>
           </div>
         </div>
 
+        <details class="more">
+          <summary>More filters</summary>
+          <label for="f-muni">Municipality</label>
+          <select id="f-muni"><option value="">Any</option></select>
+          <div class="row">
+            <div>
+              <label for="f-south">South-facing side</label>
+              <select id="f-south">
+                <option value="">Any</option>
+                <option>Back</option>
+                <option>Front</option>
+                <option>Side</option>
+              </select>
+            </div>
+            <div>
+              <label for="f-link">Listing link</label>
+              <select id="f-link">
+                <option value="">Any</option>
+                <option value="yes">Has a link</option>
+              </select>
+            </div>
+          </div>
+        </details>
+
         <label for="f-sort">Sort by</label>
         <select id="f-sort">
           <option value="sheet">Shortlist order</option>
+          <option value="stars">Highest combined stars</option>
           <option value="commute">Shortest combined commute</option>
           <option value="price">Lowest price</option>
           <option value="newest">Newest on market</option>
         </select>
+      </details>
+
+      <div class="rating-box">
+        <span class="field-label" id="rater-label">I am rating as</span>
+        <div class="seg" id="rater" role="group" aria-labelledby="rater-label"></div>
+        <form class="unlock" id="unlock" hidden>
+          <input id="code" type="password" autocomplete="off" placeholder="Ratings passcode" aria-label="Ratings passcode">
+          <button type="submit">Unlock</button>
+        </form>
+        <p class="note" id="rating-note" role="status"></p>
       </div>
 
       <div id="status">Loading listings…</div>
+      <button class="linkbtn" type="button" id="reset" hidden>Clear filters</button>
       <ul id="list"></ul>
     </aside>
     <div id="map"></div>
@@ -149,30 +230,32 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 <script>
 (function () {
   const DATA_URL = "assets/data/houses.json";
+  // Web-app URL of scripts/ratings-webapp.gs once it is deployed on the sheet.
+  // Empty: star ratings are kept in this browser only.
+  const RATINGS_URL = "";
+  const RATERS = [{ key: "ipek", name: "Ipek" }, { key: "eli", name: "Eli" }];
+  const SHARED = RATINGS_URL !== "";
 
-  const map = L.map("map", { scrollWheelZoom: true }).setView([43.17, -77.70], 10);
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  }).addTo(map);
-
-  const markerLayer = L.layerGroup().addTo(map);
-  let ALL = [];
-  let markerByIdx = {};
-  let fitted = false;
-
-  // Everything shown comes from the sheet, so escape it before it goes into markup.
+  /* ---------- small helpers ---------- */
   function esc(v) {
     return String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
   function val(v, suffix) { return v == null || v === "" ? "—" : esc(v) + (suffix || ""); }
   function money(n) { return n == null ? "—" : "$" + Number(n).toLocaleString(); }
+  const $ = (id) => document.getElementById(id);
+  // Browser storage can be missing or blocked; ratings then last for the visit only.
+  const store = {
+    get(k, fallback) { try { const v = localStorage.getItem("hh." + k); return v == null ? fallback : JSON.parse(v); } catch (e) { return fallback; } },
+    set(k, v) { try { localStorage.setItem("hh." + k, JSON.stringify(v)); } catch (e) { /* keep going in memory */ } },
+    del(k) { try { localStorage.removeItem("hh." + k); } catch (e) { /* nothing to remove */ } },
+  };
 
+  /* ---------- status colours ---------- */
   function statusVar(s) {
     s = (s || "").toLowerCase();
     if (s.includes("contract") || s.includes("pending")) return "--pending";
     if (s.includes("active")) return "--active";
-    if (s.includes("closed") || s.includes("sold")) return "--sold";
+    if (s.includes("closed") || s.includes("sold") || s.includes("off market")) return "--sold";
     return "--other";
   }
   const colorCache = {};
@@ -181,19 +264,218 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
     if (!colorCache[name]) colorCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
     return colorCache[name];
   }
+  function statusLabel(s) { return /^closed$/i.test(s) ? "Closed (sold)" : s; }
+  const STATUS_ORDER = ["active", "active under contract", "pending", "closed", "off market"];
+  function statusRank(s) { const i = STATUS_ORDER.indexOf(s.toLowerCase()); return i < 0 ? STATUS_ORDER.length : i; }
+
+  /* ---------- ratings ---------- */
+  let ratings = {};                       // { houseId: { ipek: 1-5, eli: 1-5 } }
+  let pending = store.get("pending", {}); // { "houseId|rater": { stars, address } } not yet on the sheet
+  let rater = store.get("rater", RATERS[0].key);
+  if (!RATERS.some((r) => r.key === rater)) rater = RATERS[0].key;
+  let code = SHARED ? store.get("code", "") : "";
+  let unlocked = !SHARED;                 // shared ratings stay hidden until the passcode works
+  let openStars = null;                   // { house, el } for the popup that is open
+
+  function starsOf(h) { return ratings[h.id] || {}; }
+  function sumOf(h) { const r = starsOf(h); return RATERS.every((p) => r[p.key]) ? RATERS.reduce((t, p) => t + r[p.key], 0) : null; }
+
+  function setLocal(id, who, n) {
+    const entry = Object.assign({}, ratings[id]);
+    if (n) entry[who] = n; else delete entry[who];
+    ratings = Object.assign({}, ratings, { [id]: entry });
+  }
+
+  function note(text, bad) { const el = $("rating-note"); el.textContent = text; el.classList.toggle("bad", !!bad); }
+
+  async function call(payload) {
+    // text/plain keeps this a "simple" request, which is what an Apps Script web app accepts cross-site.
+    const r = await fetch(RATINGS_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(Object.assign({ code }, payload)),
+    });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r.json();
+  }
+
+  function takeServer(serverRatings) {
+    ratings = serverRatings || {};
+    // Anything still waiting to be saved wins over what the sheet has.
+    Object.keys(pending).forEach((k) => { const [id, who] = k.split("|rater:"); setLocal(id, who, pending[k].stars); });
+  }
+
+  let flushing = false;
+  async function flush() {
+    if (!SHARED || !unlocked || flushing) return;
+    flushing = true;
+    try {
+      for (const k of Object.keys(pending)) {
+        const sent = pending[k];
+        const [id, who] = k.split("|rater:");
+        note("Saving…");
+        const res = await call({ action: "rate", id, rater: who, stars: sent.stars, address: sent.address });
+        if (!res.ok) throw new Error(res.error || "refused");
+        if (pending[k] === sent) { delete pending[k]; store.set("pending", pending); }
+        takeServer(res.ratings);
+      }
+      note("Ratings are saved to the sheet.");
+    } catch (e) {
+      note("Couldn't save just now — the rating is kept on this device and will be sent on the next try.", true);
+    } finally {
+      flushing = false;
+      ratingsChanged();
+    }
+  }
+
+  function rate(h, n) {
+    const current = starsOf(h)[rater] || 0;
+    const next = current === n ? 0 : n;   // tapping the same star again clears it
+    setLocal(h.id, rater, next);
+    if (SHARED) {
+      pending[h.id + "|rater:" + rater] = { stars: next, address: h.address };
+      store.set("pending", pending);
+      flush();
+    } else {
+      store.set("ratings", ratings);
+    }
+    ratingsChanged();
+  }
+
+  async function loadRatings() {
+    if (!SHARED) {
+      ratings = store.get("ratings", {});
+      note("Ratings are saved in this browser only, so each of you sees only what was entered on this device.");
+      return;
+    }
+    if (!code) { $("unlock").hidden = false; note("Enter the passcode to see and set ratings."); return; }
+    try {
+      const res = await call({ action: "list" });
+      if (!res.ok) {
+        if (res.error === "passcode") { code = ""; store.del("code"); $("unlock").hidden = false; note("That passcode didn't work.", true); }
+        else note("The ratings sheet isn't answering (" + (res.error || "error") + ").", true);
+        return;
+      }
+      unlocked = true;
+      store.set("code", code);
+      $("unlock").hidden = true;
+      // Ratings entered on this device before the sheet was connected: send the ones the sheet lacks.
+      const local = store.get("ratings", null);
+      if (local) {
+        Object.keys(local).forEach((id) => RATERS.forEach((p) => {
+          const k = id + "|rater:" + p.key;
+          if (local[id][p.key] && !(res.ratings[id] || {})[p.key] && !pending[k]) pending[k] = { stars: local[id][p.key], address: (ALL.find((h) => h.id === id) || {}).address || "" };
+        }));
+        store.set("pending", pending);
+        store.del("ratings");
+      }
+      takeServer(res.ratings);
+      note("Ratings are saved to the sheet.");
+      ratingsChanged();
+      flush();
+    } catch (e) {
+      note("Couldn't reach the ratings sheet. Ratings will show once it answers.", true);
+    }
+  }
+
+  function renderStars(el, h) {
+    el.innerHTML = "";
+    if (!unlocked) { el.textContent = "Unlock ratings in the side panel to see and set stars."; el.style.color = "var(--muted)"; return; }
+    const r = starsOf(h);
+    RATERS.forEach((p) => {
+      const mine = p.key === rater;
+      const rowEl = document.createElement("div");
+      rowEl.className = "star-row" + (mine ? " mine" : "");
+      const who = document.createElement("span"); who.className = "who"; who.textContent = p.name;
+      const stars = document.createElement("span"); stars.className = "stars";
+      for (let n = 1; n <= 5; n++) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "star" + (n <= (r[p.key] || 0) ? " on" : "");
+        b.textContent = "★";
+        if (mine) {
+          b.setAttribute("aria-label", `${p.name}: ${n} star${n > 1 ? "s" : ""}`);
+          b.setAttribute("aria-pressed", String(r[p.key] === n));
+          b.addEventListener("click", (ev) => { ev.stopPropagation(); rate(h, n); });
+        } else {
+          b.disabled = true; b.setAttribute("aria-hidden", "true");
+        }
+        stars.appendChild(b);
+      }
+      const num = document.createElement("span"); num.className = "num";
+      num.textContent = r[p.key] ? r[p.key] + "/5" : (mine ? "tap to rate" : "not rated");
+      rowEl.append(who, stars, num);
+      el.appendChild(rowEl);
+    });
+    const sum = sumOf(h);
+    if (sum != null) {
+      const t = document.createElement("div"); t.className = "star-total";
+      t.textContent = `Together: ${sum} / ${RATERS.length * 5}`;
+      el.appendChild(t);
+    }
+  }
+
+  function rateLine(h) {
+    if (!unlocked) return "";
+    const r = starsOf(h);
+    if (!RATERS.some((p) => r[p.key])) return "";
+    const parts = RATERS.map((p) => `${esc(p.name)} <b>${r[p.key] ? "★" + r[p.key] : "–"}</b>`).join(" · ");
+    const sum = sumOf(h);
+    return `<div class="rate">${parts}${sum != null ? ` · <span class="sum">total ${sum}</span>` : ""}</div>`;
+  }
+
+  function renderRater() {
+    const box = $("rater");
+    box.innerHTML = "";
+    RATERS.forEach((p) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = p.name;
+      b.setAttribute("aria-pressed", String(p.key === rater));
+      b.addEventListener("click", () => { rater = p.key; store.set("rater", rater); renderRater(); ratingsChanged(); });
+      box.appendChild(b);
+    });
+  }
+
+  // A rating changed: refresh the list and the open popup, but leave the markers
+  // alone so the popup being rated in does not close.
+  function ratingsChanged() {
+    if (openStars) renderStars(openStars.el, openStars.house);
+    renderList(currentItems());
+  }
+
+  /* ---------- map ---------- */
+  const map = L.map("map", { scrollWheelZoom: true, zoomControl: false }).setView([43.17, -77.70], 10);
+  // Bottom corner: popups open upward, so a control at the top would sit on their titles.
+  L.control.zoom({ position: "bottomleft" }).addTo(map);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+  const markerLayer = L.layerGroup().addTo(map);
+  let ALL = [];
+  let markerByIdx = {};
+  let fitted = false;
+  map.on("popupclose", () => { openStars = null; });
 
   function row(k, v) { return `<tr><td class="k">${k}</td><td>${v}</td></tr>`; }
 
-  function popupHtml(h) {
+  function buildPopup(h, marker) {
+    // Size the popup to the map, so on a phone it scrolls inside the map instead of being cut off.
+    const size = map.getSize();
+    Object.assign(marker.getPopup().options, { maxHeight: Math.max(180, size.y - 70), maxWidth: Math.max(220, Math.min(320, size.x - 50)), minWidth: Math.min(250, size.x - 50) });
     const links = [];
     if (h.url) links.push(`<a class="listing-link" href="${esc(h.url)}" target="_blank" rel="noopener">Full listing →</a>`);
     if (h.county_report_url) links.push(`<a class="listing-link" href="${esc(h.county_report_url)}" target="_blank" rel="noopener">County record →</a>`);
-    return `
+    const sold = h.sold_price || h.sold_date ? row("Sold", [h.sold_price ? money(h.sold_price) : "", esc(h.sold_date)].filter(Boolean).join(" on ")) : "";
+    const el = document.createElement("div");
+    el.innerHTML = `
       <strong>${esc(h.address)}</strong>${h.town ? ", " + esc(h.town) : ""} ${esc(h.zip)}
+      <div class="stars-block"></div>
       <table class="panel-table">
         ${row("Price", money(h.price))}
         ${row("On market since", val(h.on_market_date || h.first_seen))}
-        ${row("MLS status", val(h.mls_status))}
+        ${row("MLS status", val(statusLabel(h.mls_status || "")))}
+        ${sold}
         ${row("Sources", h.sources && h.sources.length ? h.sources.map(esc).join(", ") : "—")}
         ${row("Beds / baths", val(h.beds) + " / " + val(h.baths))}
         ${row("Sq ft / lot", val(h.sqft) + " / " + val(h.lot_acres, " ac"))}
@@ -210,103 +492,188 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
         ${row("Crime rate /1,000", val(h.crime_rate_per_1000))}
         ${row("Env. risk score", val(h.env_risk_score))}
       </table>
-      ${links.join(" &nbsp; ")}
-    `;
+      ${links.join(" &nbsp; ")}`;
+    const starsEl = el.querySelector(".stars-block");
+    renderStars(starsEl, h);
+    openStars = { house: h, el: starsEl };
+    return el;
   }
 
   function renderList(items) {
-    const list = document.getElementById("list");
+    const list = $("list");
+    const active = list.querySelector("li.active");
+    const activeIdx = active ? active.dataset.idx : null;
     list.innerHTML = "";
     items.forEach((h) => {
       const li = document.createElement("li");
+      li.dataset.idx = h._idx;
+      if (String(h._idx) === activeIdx) li.classList.add("active");
       li.innerHTML = `
         <div class="addr">${esc(h.address)}</div>
         <div class="sub">
           ${money(h.price)} &middot;
-          <span class="badge" style="background:${statusColor(h.mls_status)}">${esc(h.mls_status || "?")}</span>
+          <span class="badge" style="background:${statusColor(h.mls_status)}">${esc(statusLabel(h.mls_status || "?"))}</span>
           &middot; ${val(h.commute_total_min)} min combined
-        </div>`;
+        </div>${rateLine(h)}`;
       li.addEventListener("click", () => {
-        document.querySelectorAll("#list li").forEach((el) => el.classList.remove("active"));
+        list.querySelectorAll("li.active").forEach((el) => el.classList.remove("active"));
         li.classList.add("active");
         const m = markerByIdx[h._idx];
+        if (!m) return;
+        // On a phone the map sits above the list, so bring it back into view.
+        if (window.matchMedia("(max-width: 760px)").matches) $("map").scrollIntoView({ block: "start" });
         // No animation: a pan still in flight stops the popup from pulling itself into view.
-        if (m) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 14), { animate: false }); m.openPopup(); }
+        map.setView(m.getLatLng(), Math.max(map.getZoom(), 14), { animate: false });
+        m.openPopup();
       });
       list.appendChild(li);
     });
-    document.getElementById("status").textContent = `${items.length} of ${ALL.length} listings shown`;
+    $("status").textContent = `${items.length} of ${ALL.length} listings shown`;
   }
 
   function renderMarkers(items) {
     markerLayer.clearLayers();
     markerByIdx = {};
+    openStars = null;
     const pts = [];
     items.forEach((h) => {
       if (h.lat == null || h.lon == null) return;
       const marker = L.circleMarker([h.lat, h.lon], {
         radius: 7, color: "#fff", weight: 1.5,
         fillColor: statusColor(h.mls_status), fillOpacity: 0.92,
-      }).bindPopup(popupHtml(h), { maxHeight: 360 });
+      }).bindPopup((layer) => buildPopup(h, layer));
       marker.addTo(markerLayer);
       markerByIdx[h._idx] = marker;
       pts.push([h.lat, h.lon]);
     });
-    if (!fitted && pts.length) { map.fitBounds(pts, { padding: [24, 24] }); fitted = true; }
+    // Not animated: while a zoom animation runs, Leaflet ignores the setView a list click asks for.
+    if (!fitted && pts.length) { map.fitBounds(pts, { padding: [24, 24], animate: false }); fitted = true; }
   }
 
+  /* ---------- filters ---------- */
+  const pickedStatuses = new Set();
+
+  function starRank(h) {
+    const r = starsOf(h);
+    const sum = sumOf(h);
+    if (sum != null) return 100 + sum;
+    return Math.max(0, ...RATERS.map((p) => r[p.key] || 0));
+  }
   const SORTS = {
-    sheet: () => 0,
+    sheet: (a, b) => a._idx - b._idx,
+    stars: (a, b) => starRank(b) - starRank(a) || a._idx - b._idx,
     commute: (a, b) => (a.commute_total_min ?? 1e9) - (b.commute_total_min ?? 1e9),
     price: (a, b) => (a.price ?? 1e12) - (b.price ?? 1e12),
     newest: (a, b) => String(b.on_market_date || b.first_seen || "").localeCompare(String(a.on_market_date || a.first_seen || "")),
   };
 
-  function applyFilters() {
-    const q = document.getElementById("f-search").value.trim().toLowerCase();
-    const maxPrice = parseFloat(document.getElementById("f-price").value);
-    const minBeds = parseFloat(document.getElementById("f-beds").value);
-    const maxCommute = parseFloat(document.getElementById("f-commute").value);
-    const status = document.getElementById("f-status").value;
-    const sort = document.getElementById("f-sort").value;
+  function filtersActive() {
+    return pickedStatuses.size > 0 || ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link"].some((id) => $(id).value !== "");
+  }
 
-    const filtered = ALL.filter((h) => {
+  function currentItems() {
+    const q = $("f-search").value.trim().toLowerCase();
+    const maxPrice = parseFloat($("f-price").value);
+    const minBeds = parseFloat($("f-beds").value);
+    const maxCommute = parseFloat($("f-commute").value);
+    const rated = unlocked ? $("f-rated").value : "";
+    const muni = $("f-muni").value;
+    const south = $("f-south").value;
+    const link = $("f-link").value;
+
+    return ALL.filter((h) => {
       if (q) {
         const hay = `${h.address} ${h.town} ${h.zip} ${h.municipality} ${h.school_district}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
+      if (pickedStatuses.size && !pickedStatuses.has(h.mls_status || "")) return false;
       if (!isNaN(maxPrice) && (h.price == null || h.price > maxPrice)) return false;
       if (!isNaN(minBeds) && (h.beds == null || h.beds < minBeds)) return false;
       if (!isNaN(maxCommute) && (h.commute_total_min == null || h.commute_total_min > maxCommute)) return false;
-      if (status && h.mls_status !== status) return false;
+      if (muni && h.municipality !== muni) return false;
+      if (south && !String(h.south_facing || "").startsWith(south)) return false;
+      if (link && !h.url) return false;
+      if (rated) {
+        const r = starsOf(h), sum = sumOf(h);
+        if (rated === "both" && sum == null) return false;
+        if (rated === "sum8" && !(sum >= 8)) return false;
+        if (rated === "sum6" && !(sum >= 6)) return false;
+        if (rated === "mine-missing" && r[rater]) return false;
+        if (rated === "none" && RATERS.some((p) => r[p.key])) return false;
+      }
       return true;
-    }).sort(SORTS[sort] || SORTS.sheet);
-    renderList(filtered);
-    renderMarkers(filtered);
+    }).sort(SORTS[$("f-sort").value] || SORTS.sheet);
   }
 
-  ["f-search", "f-price", "f-beds", "f-commute", "f-status", "f-sort"].forEach((id) =>
-    document.getElementById(id).addEventListener("input", applyFilters)
-  );
+  function applyFilters() {
+    const items = currentItems();
+    renderList(items);
+    renderMarkers(items);
+    $("reset").hidden = !filtersActive();
+  }
 
+  function buildStatusChips() {
+    const counts = {};
+    ALL.forEach((h) => { const s = h.mls_status || ""; counts[s] = (counts[s] || 0) + 1; });
+    const box = $("f-status");
+    Object.keys(counts).sort((a, b) => statusRank(a) - statusRank(b) || a.localeCompare(b)).forEach((s) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "chip";
+      b.setAttribute("aria-pressed", "false");
+      b.innerHTML = `<i style="background:${statusColor(s)}"></i>${esc(statusLabel(s) || "No status")}<span class="n">${counts[s]}</span>`;
+      b.addEventListener("click", () => {
+        if (pickedStatuses.has(s)) pickedStatuses.delete(s); else pickedStatuses.add(s);
+        b.setAttribute("aria-pressed", String(pickedStatuses.has(s)));
+        applyFilters();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function buildMunicipalities() {
+    const counts = {};
+    ALL.forEach((h) => { if (h.municipality) counts[h.municipality] = (counts[h.municipality] || 0) + 1; });
+    Object.keys(counts).sort().forEach((m) => {
+      const opt = document.createElement("option");
+      opt.value = m; opt.textContent = `${m} (${counts[m]})`;
+      $("f-muni").appendChild(opt);
+    });
+  }
+
+  ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link", "f-sort"].forEach((id) =>
+    $(id).addEventListener("input", applyFilters)
+  );
+  $("reset").addEventListener("click", () => {
+    ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link"].forEach((id) => { $(id).value = ""; });
+    pickedStatuses.clear();
+    document.querySelectorAll("#f-status .chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+    applyFilters();
+  });
+  $("unlock").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    code = $("code").value.trim();
+    $("code").value = "";
+    if (code) loadRatings();
+  });
+  // Pick up the other person's ratings when coming back to the tab.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && SHARED && unlocked && !flushing) loadRatings(); });
+
+  /* ---------- start ---------- */
+  // On a phone the list sits under the filters, so start with them folded away.
+  if (window.matchMedia("(max-width: 760px)").matches) $("filters").open = false;
+  renderRater();
   fetch(DATA_URL, { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then((payload) => {
-      ALL = payload.houses.map((h, i) => ({ ...h, _idx: i }));
-      const statuses = [...new Set(ALL.map((h) => h.mls_status).filter(Boolean))].sort();
-      const sel = document.getElementById("f-status");
-      statuses.forEach((s) => {
-        const opt = document.createElement("option");
-        opt.value = s; opt.textContent = s;
-        sel.appendChild(opt);
-      });
-      document.getElementById("header-meta").textContent =
-        `${payload.count} shortlisted · data refreshed ${new Date(payload.generated_at).toLocaleString()}`;
+      ALL = payload.houses.map((h, i) => ({ ...h, _idx: i, id: h.id || `${h.address}|${h.zip}` }));
+      $("header-meta").textContent = `${payload.count} shortlisted · data refreshed ${new Date(payload.generated_at).toLocaleString()}`;
+      buildStatusChips();
+      buildMunicipalities();
       applyFilters();
+      return loadRatings();
     })
-    .catch((err) => {
-      document.getElementById("status").textContent = "Couldn't load listing data (" + err.message + ").";
-    });
+    .then(() => { if (ALL.length) ratingsChanged(); })
+    .catch((err) => { $("status").textContent = "Couldn't load listing data (" + err.message + ")."; });
 })();
 </script>
 </body>

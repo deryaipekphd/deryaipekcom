@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:58:08Z",
+ "generated_at": "2026-12-14T14:13:13Z",
  "count": 196,
  "houses": [
   {
@@ -23,6 +23,7 @@
    "url": "https://matthewtole.howardhanna.com/property/40-centennial-avenue-sweden-ny-14420-551_r1731754?mlsname=RochesterNY&mlsnumber=R1731754",
    "mls_status": "Active",
    "on_market_date": "2026-12-07",
+   "id": "861af462",
    "sources": [
     "Howard Hanna",
     "homesearchupdate.com",
@@ -39,6 +40,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265201-06876000020250000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.206923120921,
    "lon": -77.943090788169
   },
@@ -63,6 +66,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-16",
+   "id": "3ed5430b",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -77,6 +81,8 @@
    "heat": "Hot air",
    "school_district": "Churchville Chili",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264889-13103000010220000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.209318891393,
    "lon": -77.938515100633
   },
@@ -99,8 +105,9 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-11-16",
    "url": "https://matthewtole.howardhanna.com/property/2505-east-avenue-apt-504-rochester-ny-14610-360004228430?mlsname=RochesterNY&mlsnumber=R1715162",
-   "mls_status": "Ambiguous",
-   "on_market_date": "",
+   "mls_status": "Pending",
+   "on_market_date": "2026-09-16",
+   "id": "51842",
    "sources": [
     "Howard Hanna"
    ],
@@ -112,6 +119,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.137790464259,
    "lon": -77.539979086657
   },
@@ -136,6 +145,7 @@
    "url": "https://www.kw.com/property/2189066168601078",
    "mls_status": "Active",
    "on_market_date": "2026-12-08",
+   "id": "db59fc84",
    "sources": [
     "Keller Williams",
     "HUNT",
@@ -151,6 +161,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263889-11704000010560000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.200221869198,
    "lon": -77.934455378143
   },
@@ -175,6 +187,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-28",
+   "id": "71b807a2",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -190,6 +203,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12269000010190000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.13899266462,
    "lon": -77.577731195525
   },
@@ -214,6 +229,7 @@
    "url": "https://matthewtole.howardhanna.com/property/375-benton-street-rochester-ny-14620-360004284166?mlsname=RochesterNY&mlsnumber=R1724262",
    "mls_status": "Active",
    "on_market_date": "2026-10-22",
+   "id": "723eac21",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -228,6 +244,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12174000050530000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.138842175686,
    "lon": -77.593711085666
   },
@@ -252,6 +270,7 @@
    "url": "https://www.realtor.com/realestateandhomes-detail/12-Fairview-Dr_Brockport_NY_14420_M34909-56298",
    "mls_status": "Pending",
    "on_market_date": "2026-11-30",
+   "id": "a9a06edc",
    "sources": [
     "Realtor.com",
     "HUNT",
@@ -266,6 +285,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265289-08405000100310000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.200620786527,
    "lon": -77.938045809985
   },
@@ -290,6 +311,7 @@
    "url": "https://matthewtole.howardhanna.com/property/23-penview-drive-penfield-ny-14625-551_r1731554?mlsname=RochesterNY&mlsnumber=R1731554",
    "mls_status": "Active",
    "on_market_date": "2026-12-07",
+   "id": "872098a4",
    "sources": [
     "Howard Hanna",
     "HUNT"
@@ -302,6 +324,8 @@
    "heat": "",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-13811000010020000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.125011144831,
    "lon": -77.509204886689
   },
@@ -326,6 +350,7 @@
    "url": "",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-10-08",
+   "id": "f0d57e27",
    "sources": [
     "HUNT"
    ],
@@ -337,6 +362,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13625000030030000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.134238781149,
    "lon": -77.599115172813
   },
@@ -361,6 +388,7 @@
    "url": "https://click.mail.zillow.com/f/a/YL_-9tnKBnD2dhD8FNggOQ~~/AAAAARA~/1bvmECfYwbbNJfq8M6h9NJWH2-Gap47xQq1CCDoticM_RXo7QCaovjDbEbV0BzdN_f-2QM3WsIDzPBKguJT1aw2eN_UxHudzEtvsVoIshKl7qSXUsL87UMG2xL7ieGgWTEidZyBpc63LRZVVYpgx_g~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F30871024_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26rtoken%3Df1215df6-2390-4eca-88ff-708940cd1f1f%257EX1-ZUp8gvrew8b1mx_5w3v0%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261029-0bd9c0e9-0532-4cbf-a0ac-58c439d1f468%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
    "mls_status": "Pending",
    "on_market_date": "2026-10-22",
+   "id": "b3b2b5de",
    "sources": [
     "Zillow"
    ],
@@ -372,6 +400,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.158416709219,
    "lon": -77.59304225945
   },
@@ -394,8 +424,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-29",
    "url": "https://www.kw.com/property/2157168505970122",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-09-09",
+   "id": "b804f22d",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -408,6 +439,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12146000020010250000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.148545264515,
    "lon": -77.613948884355
   },
@@ -432,6 +465,7 @@
    "url": "https://www.realtor.com/realestateandhomes-detail/798-University-Ave_Rochester_NY_14607_M42929-82021",
    "mls_status": "Pending",
    "on_market_date": "2026-11-06",
+   "id": "1fda07ad",
    "sources": [
     "Realtor.com",
     "Zillow",
@@ -446,6 +480,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12128000020440030000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.154857270518,
    "lon": -77.581301624495
   },
@@ -470,6 +506,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMkDmP3SAQgH8N7njisDkKikgvjtKk2FWKVNYA42e0Pl4A7yb59RGSi-1g5pvjm-jiwHouO3RcWymVYlZ1i1OztgGZUIBoFQcjhiC5j97YWUTDuuQUYG9NPw9W9X7iA-ORz0xYxjW3SHr2hjv9OPIbZqqVD33U3s9U_1Mf9rZBWrvVLbU-C5FfiBiJGMsC-dh_38KxtR9CDgsR45pKTfuDiPHnj18vX7-_EjG-cGWN5bw9j7BgqZiJGOVg6Lc1RaSvNSPW1leOK0KczjNFIu9RqGCGQVKjdU97ZiQFyZBKZgyGOA9SeyLUWbcpwPaE9NiJvJcU_0zwfE5pLxX2ehEbxnRuRN6x-VzBcpw54KeiLrsN4ObBw9_1eG-neTS-eXbVXXpliumBpXbVXUNarm3eWMzduxP_AwAA___BsIiB",
    "mls_status": "Active",
    "on_market_date": "2026-07-23",
+   "id": "896f8d04",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -483,6 +520,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10579000020370000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.158534803223,
    "lon": -77.654040626067
   },
@@ -507,6 +546,7 @@
    "url": "https://matthewtole.howardhanna.com/property/93-asbury-street-rochester-ny-14620-360004282048?mlsname=RochesterNY&mlsnumber=R1726193",
    "mls_status": "Active",
    "on_market_date": "2026-10-30",
+   "id": "c3d6b5bc",
    "sources": [
     "Howard Hanna",
     "Zillow",
@@ -520,6 +560,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12182000020380000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.137898906554,
    "lon": -77.59188888958
   },
@@ -544,6 +586,7 @@
    "url": "https://www.kw.com/property/2177527072201226",
    "mls_status": "Active",
    "on_market_date": "2026-11-05",
+   "id": "bb6bac32",
    "sources": [
     "Keller Williams",
     "homesearchupdate.com",
@@ -557,6 +600,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12137000010610000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.150558554052,
    "lon": -77.622126752976
   },
@@ -579,8 +624,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-11",
    "url": "https://www.kw.com/property/2159832456333668",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-09-17",
+   "id": "c99baff0",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -593,6 +639,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.14822377437,
    "lon": -77.566288316902
   },
@@ -617,6 +665,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-13",
+   "id": "3921527a",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -630,6 +679,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12233000010100000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.152968676574,
    "lon": -77.552741544708
   },
@@ -654,6 +705,7 @@
    "url": "https://www.kw.com/property/2182004852718586",
    "mls_status": "Active",
    "on_market_date": "2026-11-17",
+   "id": "4d651e03",
    "sources": [
     "Keller Williams",
     "Realtor.com"
@@ -666,6 +718,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12140000020540000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.149353865108,
    "lon": -77.602292930896
   },
@@ -690,6 +744,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-19",
+   "id": "27018361",
    "sources": [
     "HUNT",
     "Zillow",
@@ -704,6 +759,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13711000030440000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.126025169749,
    "lon": -77.54893697434
   },
@@ -728,6 +785,7 @@
    "url": "https://matthewtole.howardhanna.com/property/77-marshall-street-rochester-ny-14607-360003219375?mlsname=RochesterNY&mlsnumber=R1730037",
    "mls_status": "Pending",
    "on_market_date": "2026-11-20",
+   "id": "3f4dd763",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -742,6 +800,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12140000020290000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.150269415353,
    "lon": -77.602440448124
   },
@@ -766,6 +826,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-02",
+   "id": "a211f6c1",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -778,6 +839,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12182000020720000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.136860669539,
    "lon": -77.592783653249
   },
@@ -802,6 +865,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-23",
+   "id": "f8c99dd3",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -816,6 +880,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12167000020090000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.141461338239,
    "lon": -77.589791525115
   },
@@ -840,6 +906,7 @@
    "url": "https://matthewtole.howardhanna.com/property/350-university-avenue-un04-rochester-ny-14607-360006440167?mlsname=RochesterNY&mlsnumber=R1724372",
    "mls_status": "Pending",
    "on_market_date": "2026-10-22",
+   "id": "2a9429b2",
    "sources": [
     "Howard Hanna"
    ],
@@ -851,6 +918,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.158416709219,
    "lon": -77.59304225945
   },
@@ -875,6 +944,7 @@
    "url": "https://www.kw.com/property/2186254185871972",
    "mls_status": "Active",
    "on_market_date": "2026-11-30",
+   "id": "f0a653df",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -887,6 +957,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.137742854433,
    "lon": -77.594376019132
   },
@@ -909,8 +981,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-30",
    "url": "https://www.realtor.com/realestateandhomes-detail/1058-Clinton-Ave-S_Rochester_NY_14620_M33367-71042",
-   "mls_status": "Not found",
+   "mls_status": "Active",
    "on_market_date": "",
+   "id": "14276482",
    "sources": [
     "Realtor.com"
    ],
@@ -922,6 +995,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.137742854433,
    "lon": -77.594376019132
   },
@@ -946,6 +1021,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMjz2P3CAQhn8N7ljBgAEXFKdsLKVJcacUqSw-ZtfobOwzeJP8-4hki-vmGb3z8UQbeya56NByPSgu2MBMN1uvlTIu9gNyvGnlJUMxABpl0IAB1SWrPMNg-sE7rnDiHDQoFpTmRtyASPaOmf7ajnc8qFY-yKi9v9EPWfp8WV1ausXOte6FiBcCI4GxzO7Y8sclbGsjdEeYCYxLKjXlO4Hxx_efr1-_vREYX7kWHGTfyi3MWCoeBEbOFNA3-mVJuW6Zvjwwn9iWi3FBF6fzTJGIawQVTN8LarSWVDIjqBMMqWDGYIi3XmhPQJ11nYJbd5fumYhrSfH35PZ9SrlUl-szsWJM50rEFZvUs1m28wj4aag77OrcxTvv_izbA4lk95Zvsl21_75rjEej_8ZliumOpXbVPk92Dwt_AwAA__996YmU",
    "mls_status": "Active",
    "on_market_date": "2026-12-01",
+   "id": "84c37e0e",
    "sources": [
     "homesearchupdate.com",
     "HUNT"
@@ -958,6 +1034,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.137621102882,
    "lon": -77.594277384325
   },
@@ -982,6 +1060,7 @@
    "url": "https://www.kw.com/property/2179879032756742",
    "mls_status": "Active",
    "on_market_date": "2026-11-12",
+   "id": "395522c3",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -994,6 +1073,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.14822377437,
    "lon": -77.566288316902
   },
@@ -1018,6 +1099,7 @@
    "url": "",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-10-27",
+   "id": "b4b4097e",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -1031,6 +1113,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10311000010650000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.171322797885,
    "lon": -77.733775038728
   },
@@ -1053,8 +1137,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-30",
    "url": "https://matthewtole.howardhanna.com/property/316-318-chili-avenue-316-rochester-ny-14611-551_r1725782?mlsname=RochesterNY&mlsnumber=R1725782",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "bd55752d",
    "sources": [
     "Howard Hanna"
    ],
@@ -1066,6 +1151,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.14729671987,
    "lon": -77.64531627851
   },
@@ -1088,8 +1175,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-29",
    "url": "https://click.mail.zillow.com/f/a/0nl5OtvYg_hAJHafGxXMaQ~~/AAAAARA~/qncpwIcD0ckr8Fuk4G9qhkdOGvt8m0s_wLm8GXaYCuhN4ro4u8bfQNNbLypYWdECSPaCyIclVEJlcdAlGQRG0SpKRoT_Ef0xcPGgIiSSU7HBpiLBctL_aub7WhJN5QHfaCailgC3CpuUYC_ieT9Myg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F466310832_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26rtoken%3Ddc7d893c-a270-479f-b1f7-1f5b1fa7e4d6%257EX1-ZUp8gvrew8b1mx_5w3v0%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261030-a6b8bb19-1b8e-4f2e-916b-373f80b44b34%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "0015ef4c",
    "sources": [
     "Zillow",
     "HUNT"
@@ -1102,6 +1190,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.14729671987,
    "lon": -77.64531627851
   },
@@ -1124,8 +1214,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-29",
    "url": "https://email.homesearchupdate.com/c/eJxMjz2P1DAQhn-N02Vlz9hxUrhAt0SioThEQRWN7UnWunwsjrMH_HoU2OKkaZ7ROx9PdNFIrbBip2yHKBV0UN0cttEiae2D4nE0ZjSdlIxGjbpDG7squYYYOw-eldJmULqRGsxZqmmsFlq-8Vq_b_mNc20bH3S03o-1_dO8d5eF0lzN7lbKfRf4SUAvoN9vlLf15yVsy0lMOdwE9HPaS1onAf33rz9eP3_5JqB_VRYMgBHQv9BKa6Q0HSSg17J-STnMXF9zevC5GPuZKQ7HkaLAa4QmtMZg3Vqray1brAkl1yjblkMcDVovoDnKMgRa7pSmVeB1T_HXQPf7kNa90FqeiYVjOhaBVz6Fns19O3LgD0NVdgvRxZOn3_P2YKHldOZP0aq4f9-dzPmk_7b7ENPEe6mKe56sHg7-BgAA__8B6Yfw",
-   "mls_status": "Bad address",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "2eec7ddb",
    "sources": [
     "homesearchupdate.com"
    ],
@@ -1137,6 +1228,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.161269898366,
    "lon": -77.585527527064
   },
@@ -1161,6 +1254,7 @@
    "url": "https://matthewtole.howardhanna.com/property/7-norwood-street-rochester-ny-14607-360003219900?mlsname=RochesterNY&mlsnumber=R1721114",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-10-08",
+   "id": "95ebfbb0",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1174,6 +1268,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12128000020090000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.156177106399,
    "lon": -77.58016805649
   },
@@ -1196,8 +1292,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-04",
    "url": "",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "983229ed",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -1211,6 +1308,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.150647315798,
    "lon": -77.625657300833
   },
@@ -1235,6 +1334,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "ef8ed0d5",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -1248,6 +1348,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263889-08704000030280000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.181249414489,
    "lon": -77.758790737203
   },
@@ -1272,6 +1374,7 @@
    "url": "https://matthewtole.howardhanna.com/property/327-kimberly-drive-rochester-ny-14610-360003235657?mlsname=RochesterNY&mlsnumber=R1727617",
    "mls_status": "Active",
    "on_market_date": "2026-11-09",
+   "id": "a172e58a",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1286,6 +1389,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-12219000020460000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.136011186146,
    "lon": -77.550400303092
   },
@@ -1310,6 +1415,7 @@
    "url": "https://matthewtole.howardhanna.com/property/144-cornhill-place-rochester-ny-14608-360003222416?mlsname=RochesterNY&mlsnumber=R1727140",
    "mls_status": "Pending",
    "on_market_date": "2026-11-09",
+   "id": "17cef9be",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1324,6 +1430,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12154000030530320000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.147261161755,
    "lon": -77.613268617752
   },
@@ -1348,6 +1456,7 @@
    "url": "https://matthewtole.howardhanna.com/property/23-regina-drive-gates-ny-14606-551_r1731602?mlsname=RochesterNY&mlsnumber=R1731602",
    "mls_status": "Pending",
    "on_market_date": "2026-12-03",
+   "id": "d18cb2a1",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1362,6 +1471,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10308000010110000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.175872132991,
    "lon": -77.719984410472
   },
@@ -1386,6 +1497,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-05",
+   "id": "55496867",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -1400,6 +1512,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10419000010410000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.161373527002,
    "lon": -77.689823023513
   },
@@ -1422,8 +1536,9 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-12",
    "url": "https://matthewtole.howardhanna.com/property/900-panorama-trail-south-penfield-ny-14625-551_r1732772?mlsname=RochesterNY&mlsnumber=R1732772",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "d8121c3c",
    "sources": [
     "Howard Hanna"
    ],
@@ -1435,6 +1550,8 @@
    "heat": "",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-13812000010031000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.126542915008,
    "lon": -77.493014784563
   },
@@ -1459,6 +1576,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uOHCEQRb-GzhjxhgkILI2RnDjYlQNHrWqonkbbjzHQu7a_3sKewBkH3aq6J_mkmeJyQM_tVXJuzVUOizdc8xghztLMwPWkGCYOKJ1OhiOKIXsDyGKao41R6JELJ9EaxpUWTjtFFHvDnX4c5Q0LtWaKKtlpmqn9bT6ulw3yOqx-ae1RifxERCAi1AXKsf-4xGPrhFDiQkRYc215vxMRvn39_vL5yysR4YVboYXV_XnEBWvDQkTgTNOwHu9Y2rHT11YQW98tw4qQxvPMichbEiY6rSV11iqqmJMUJEMqmXMY06ylnYgwZ9vGCNsD8n0n8lZz-jnC4zHmvTbY2zOxYcrnRuQNu9Pzsx5nifjf0FD8BnCZYIJfvR9R7N7z3XVo_m-7zlg6_ROuY8p3rG1o_nlyePfiTwAAAP__Kl2K6Q",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-10-27",
+   "id": "ee3a5683",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -1474,6 +1592,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12241000010050000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.151572373813,
    "lon": -77.555188479983
   },
@@ -1498,6 +1618,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-27",
+   "id": "275c0360",
    "sources": [
     "HUNT",
     "Zillow",
@@ -1511,6 +1632,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-12313000040560000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.141133045306,
    "lon": -77.533681830435
   },
@@ -1535,6 +1658,7 @@
    "url": "https://matthewtole.howardhanna.com/property/4-sanford-place-rochester-ny-14620-360004280454?mlsname=RochesterNY&mlsnumber=R1718629",
    "mls_status": "Active",
    "on_market_date": "2026-11-11",
+   "id": "f086463f",
    "sources": [
     "Howard Hanna",
     "HUNT"
@@ -1547,6 +1671,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12171000020030000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.140769716623,
    "lon": -77.609105853522
   },
@@ -1571,6 +1697,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uO3DAMRb9G7jQwRcuSCxULTAykSbGLFKkMWqLHwvoxkeTZbL4-cDJFOh7i8nGCC7puACt2YDqEDpXtqtlBwxq916q2ChBMZ1Ej2kCoAKcwVtG1xDDppgODRAMgGmMmC1aD0moSTf3Om_zY0zsnadrRN8GM4yTN7_aju6wUl2pxcyn3LPBFqF6oPs-U9u3nxe_rSUzJz0L1S8wlbjeh-u_ffrx--fomVP8KBjqA-ix3P3MunITqFbTy5cHpU76VxFzOvdgvTGE4jhgEXoNqvdUapTWmkU1tURLWLLG2ln2YNJpRqPYo6-BpvVO8bQKvOYZfA93vQ9xyoa08EyuHeKwCr3z6PJt5P5Ln_4aq5Faiy0gjfS77g0VT38786VkV9_e7kzmd9E82DyHeOJequOfJ6uHUnwAAAP__NciHiw",
    "mls_status": "Pending",
    "on_market_date": "2026-10-01",
+   "id": "86cf5cd6",
    "sources": [
     "homesearchupdate.com"
    ],
@@ -1582,6 +1709,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10548000020570000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.169094767117,
    "lon": -77.650032965227
   },
@@ -1606,6 +1735,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj72u1DAQhZ_G6XwVe-zYLlyAliAahC6ioIom9mRjbX4W29kLPD0KbEE33-iMznzRR90qAQ15YRwIB9K6ZvbBdKRcRxM4M2pSYnROUNRWkG01xib5DklMWjlhAHEQAMaYyQqrhdRyYqq90cbf9nyjzE03BhXNOE7c_O7e3MuKaWkWP9d6LwzeMdkz2ZcZ8779eAn7ehJhDjOT_ZJKTduVyf7b5--vHz59ZbJ_FUZoJdU57mGmUikz2QvRKf6RNipE_AvmG3-_Hws9MMezAvqFMA7HkSKDS5RdsFoDt8YorloLHKElDq21FOKkwYxMdkddh4DrHdN1Y3ApKf4c8H4f0lYqbvWZWCmmY2VwoVPtuSz7kQP9d9RkvyK-jDjir2V_EFPt9cyfyk31f787mfJJ_7zLENOVSm2qf1Y2Dy__BAAA__-T7oxD",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-09-18",
+   "id": "0653c6d5",
    "sources": [
     "homesearchupdate.com"
    ],
@@ -1617,6 +1747,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.13978250705,
    "lon": -77.657994080341
   },
@@ -1641,6 +1773,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uOnTAQhp_GdD4yHhubwkUkgpQmxUYpUiFfBrAWA7HN2eTtI5JTpJtv9M_lCyZIJlpo0LSqB81034pmNV7MyimhLHaaOwFCB4DAZtVqJwOfm2g6i05a5jXvUU5tK0PvVdcHRQR7x51-HPkdM1Wd8yIo52aa9jUtj2Tj1mxmrfUsBD4RPhI-ltXmY__58Ee6CW32K-HjFkuN-0L4-P3rj7fPX74RPr61iskOurs8_IqlYiZ8bIEOiOfHcQQ65PjEezGMG9owXVcMBIbAO6-lBKqVElQwDdQCQwpMa_RhlqAc4d1V0-RtOm1cdgJDieHXZM9zinupdq-vRMIQr0RgwFvo1SzHlT3-N9Rkk6x9OOvs7-14IhFsufO3aFPN3-9uxnzTP9syhbhgqU01r5PN0_A_AQAA__-PGIjF",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "72c810a2",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -1655,6 +1788,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10308000040350000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.176125799384,
    "lon": -77.716058651763
   },
@@ -1679,6 +1814,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "ff795bf0",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -1692,6 +1828,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12172000030430000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.138769669011,
    "lon": -77.602540918984
   },
@@ -1716,6 +1854,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-17",
+   "id": "c467ed13",
    "sources": [
     "HUNT",
     "homesearchupdate.com"
@@ -1728,6 +1867,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.139668703722,
    "lon": -77.658169971829
   },
@@ -1752,6 +1893,7 @@
    "url": "https://matthewtole.howardhanna.com/property/229-highland-parkway-rochester-ny-14620-360004279211?mlsname=RochesterNY&mlsnumber=R1727312",
    "mls_status": "Active",
    "on_market_date": "2026-12-03",
+   "id": "b28bf88f",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1766,6 +1908,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13626000010490390000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.133941343609,
    "lon": -77.593044813109
   },
@@ -1790,6 +1934,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-09",
+   "id": "6c3ffb8b",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -1803,6 +1948,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10413000050040000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.165627904573,
    "lon": -77.702853743772
   },
@@ -1827,6 +1974,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-12-02",
+   "id": "63a0d6eb",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -1839,6 +1987,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10782000010450000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.159389380044,
    "lon": -77.550277096297
   },
@@ -1863,6 +2013,7 @@
    "url": "https://matthewtole.howardhanna.com/property/121-holloway-road-brighton-ny-14610-551_r1731709?mlsname=RochesterNY&mlsnumber=R1731709",
    "mls_status": "Active",
    "on_market_date": "2026-12-04",
+   "id": "1.20E+102",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1878,6 +2029,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-12313000040700000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.141031174793,
    "lon": -77.531663251329
   },
@@ -1902,6 +2055,7 @@
    "url": "https://www.kw.com/property/2189077788178520",
    "mls_status": "Active",
    "on_market_date": "2026-12-07",
+   "id": "1.30E+08",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -1914,6 +2068,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263889-10345000010300000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.170207454745,
    "lon": -77.754744908234
   },
@@ -1938,6 +2094,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-09",
+   "id": "b9fde6db",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -1952,6 +2109,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10555000030340000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.167872128528,
    "lon": -77.652302436454
   },
@@ -1976,6 +2135,7 @@
    "url": "https://matthewtole.howardhanna.com/property/143-floverton-street-rochester-ny-14610-360003236041?mlsname=RochesterNY&mlsnumber=R1732640",
    "mls_status": "Active",
    "on_market_date": "2026-12-11",
+   "id": "d32bd997",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -1990,6 +2150,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12233000010500010000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.152290194993,
    "lon": -77.554795786405
   },
@@ -2012,8 +2174,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-13",
    "url": "https://click.mail.zillow.com/f/a/U6Tun9ieiLjJrwgLJ84mxg~~/AAAAARA~/eS5bdMzSMV_-_Dwwi-varQ3WYVFQO4q_83csYTwZfn35cEWKFwoFwclOa1z3l4gs0eYTilx8hHYQ1k0pMZsh5Y8Co7u-5Tkev0AdYsrLQod23aoVwKDH8mgac33-FUeUqCvXU2mdMCaCGhYU7V4O1Q~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F30890117_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261214-e7addece-ab11-4809-b95f-02b93e7d57b4%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-13",
+   "id": "3f591b65",
    "sources": [
     "Zillow",
     "HUNT",
@@ -2030,6 +2193,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12225000010260000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.154646222663,
    "lon": -77.554156773358
   },
@@ -2054,6 +2219,7 @@
    "url": "",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-11-09",
+   "id": "b62c45f9",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -2070,6 +2236,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10772000020710000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.161300974807,
    "lon": -77.561320462923
   },
@@ -2094,6 +2262,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-09-08",
+   "id": "6a03f6a7",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -2106,6 +2275,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10417000040110000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.163133123533,
    "lon": -77.701889314523
   },
@@ -2130,6 +2301,7 @@
    "url": "https://matthewtole.howardhanna.com/property/60-rockingham-street-rochester-ny-14620-360004280136?mlsname=RochesterNY&mlsnumber=R1726270",
    "mls_status": "Pending",
    "on_market_date": "2026-10-31",
+   "id": "1bd9f0b4",
    "sources": [
     "Howard Hanna",
     "Keller Williams",
@@ -2145,6 +2317,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12180000010290000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.136443320799,
    "lon": -77.605314159537
   },
@@ -2169,6 +2343,7 @@
    "url": "https://matthewtole.howardhanna.com/property/85-lincoln-mills-road-east-rochester-ny-14445-360004888113?mlsname=RochesterNY&mlsnumber=R1724892",
    "mls_status": "Pending",
    "on_market_date": "2026-11-01",
+   "id": "5e115481",
    "sources": [
     "Howard Hanna",
     "HUNT"
@@ -2181,6 +2356,8 @@
    "heat": "Hot air",
    "school_district": "East Roch Union Free",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265801-13954000020430004",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.121114098016,
    "lon": -77.480519528032
   },
@@ -2205,6 +2382,7 @@
    "url": "https://matthewtole.howardhanna.com/property/511-mckinley-street-east-rochester-ny-14445-551_r1713036?mlsname=RochesterNY&mlsnumber=R1713036",
    "mls_status": "Closed",
    "on_market_date": "2026-09-10",
+   "id": "e3f184d2",
    "sources": [
     "Howard Hanna"
    ],
@@ -2216,6 +2394,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "2026-11-02",
+   "sold_price": 285000,
    "lat": 43.114479176455,
    "lon": -77.497509175652
   },
@@ -2238,8 +2418,9 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-11-03",
    "url": "",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "9b71d4f1",
    "sources": [
     "HUNT"
    ],
@@ -2251,6 +2432,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13705000060250000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.131177314778,
    "lon": -77.573507709588
   },
@@ -2275,6 +2458,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7vO1DoQgJ_G6bzy3Unh4kh7ImgofkRBFU3sycZsnATbWeDtkaUt6ObyzeULLmimuOzQcTvIXjLNRLe6wRs-aFgWzrWxg5EhCGUZsyww4Ci66AzgDGj0Mgxq4lyj9Fxz5YEo9sSd_jryEzO1ZvYq2HleqEn7j-ctQdy6za21noXI_4gYiRjLCvnYf978kVqGkP1KxLjFUuP-IGL89uX7x_-fvxIxfnArTG9MCw-_YqmYiRiHnn6CdJY1ZqT3HF_YNstxQwjTdcVA5D0I43utJe2tVVSxXlKQDKlkfY8-LFramQhz1TR5SCfEx07kvcTwe4LznOJeKuz1TSQM8UpE3rEZvYvluLLHf4a67BLAbYYZ_mzHC4lij8Y30666t2CZQnxgqV117yOt1z5vLObu5cTfAAAA__8woYiK",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "fbd50609",
    "sources": [
     "homesearchupdate.com",
     "HUNT"
@@ -2287,6 +2471,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13710000040390000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.124699282899,
    "lon": -77.55913684523
   },
@@ -2311,6 +2497,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-08-20",
+   "id": "8844774c",
    "sources": [
     "HUNT",
     "Realtor.com"
@@ -2323,6 +2510,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10778000020360000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.157285759338,
    "lon": -77.569776610143
   },
@@ -2347,6 +2536,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-18",
+   "id": "0cedffb6",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -2361,6 +2551,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-08819000040070000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.182052421618,
    "lon": -77.732860267717
   },
@@ -2385,6 +2577,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-18",
+   "id": "d7d30351",
    "sources": [
     "HUNT",
     "Zillow",
@@ -2399,6 +2592,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10773000020620000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.159998709901,
    "lon": -77.551427413542
   },
@@ -2423,6 +2618,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-19",
+   "id": "66e3a75b",
    "sources": [
     "HUNT",
     "Zillow",
@@ -2437,6 +2633,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10554000010010000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.168767904721,
    "lon": -77.658214213524
   },
@@ -2461,6 +2659,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-24",
+   "id": "cf8f0306",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -2476,6 +2675,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.179819429056,
    "lon": -77.737754897382
   },
@@ -2500,6 +2701,7 @@
    "url": "https://matthewtole.howardhanna.com/property/443-arnett-boulevard-rochester-ny-14619-360004274008?mlsname=RochesterNY&mlsnumber=R1729760",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-11-18",
+   "id": "0d952a33",
    "sources": [
     "Howard Hanna"
    ],
@@ -2511,6 +2713,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.14216732547,
    "lon": -77.645357853306
   },
@@ -2535,6 +2739,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-04",
+   "id": "0f2d1471",
    "sources": [
     "HUNT"
    ],
@@ -2546,6 +2751,8 @@
    "heat": "Hot air",
    "school_district": "East Roch Union Free",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265801-15128000010780000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.113067140912,
    "lon": -77.49542654875
   },
@@ -2570,6 +2777,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-09",
+   "id": "e3c9e435",
    "sources": [
     "HUNT",
     "Howard Hanna"
@@ -2582,6 +2790,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-12224000020420000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.155848244734,
    "lon": -77.559378601328
   },
@@ -2604,8 +2814,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-28",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-09-22",
+   "id": "bd936821",
    "sources": [
     "HUNT",
     "Realtor.com"
@@ -2618,6 +2829,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10755000030510000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.16583370714,
    "lon": -77.564390265496
   },
@@ -2642,6 +2855,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-28",
+   "id": "4729bf44",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -2657,6 +2871,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13408000010800000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.135493887349,
    "lon": -77.672996524652
   },
@@ -2679,8 +2895,9 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-10-29",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Unresolved",
+   "on_market_date": "2026-10-21",
+   "id": "eaee018a",
    "sources": [
     "HUNT"
    ],
@@ -2692,6 +2909,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262489-05417000010050000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.231194758357,
    "lon": -77.928983777691
   },
@@ -2716,6 +2935,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uu1DAQhp_G6bxyfE_h4khLBA3FQRRU0dieJNbmRuws8PbIsMXp5hv9c_mii4rJVjToWtMJYY1hopmdGLvAR208WKbB-qjZqGA0orPQRemb5DSgxOC1V8CHtlVRM2uVJ5I9cKO_9vOBJzXaBxmN9yN98CDLbYW0NIubSzkyEW-E94T3eYZz337ewr5WQjjDTHi_pFzSNhHef__64_3Tl2-E9--t4cp2XS33MGMueBLed5x-TtO8wBbp2xO3C-tm0S8IcbiuFIm4R66DVUpQa4ykkllBQTCkglmLIY5KGE-4vso6BFgPSNNGxD2n-HuA4xjSlgts5ZVYMaZrJeKO1ejVzPt1Bvww1JxuBbh58PBn2Z9IJJtqvpo2xf37rjKelf7r5iGmCXNpinudbJ6O_w0AAP__ZjiIpw",
    "mls_status": "Pending",
    "on_market_date": "2026-10-30",
+   "id": "c4f9b66d",
    "sources": [
     "homesearchupdate.com",
     "Zillow",
@@ -2730,6 +2950,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13631000010530000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.130328404122,
    "lon": -77.612019905778
   },
@@ -2754,6 +2976,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-21",
+   "id": "9cfa7087",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -2767,6 +2990,8 @@
    "heat": "Electric",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10419000030410000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.159904055535,
    "lon": -77.683882435623
   },
@@ -2791,6 +3016,7 @@
    "url": "https://www.kw.com/property/2176696441085116",
    "mls_status": "Pending",
    "on_market_date": "2026-11-03",
+   "id": "15173828",
    "sources": [
     "Keller Williams",
     "Howard Hanna"
@@ -2803,6 +3029,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.168413953382,
    "lon": -77.715675066788
   },
@@ -2827,6 +3055,7 @@
    "url": "https://www.kw.com/property/2177116237220858",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "2ef4cf2c",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -2839,6 +3068,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263801-08709000020030000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.194860950586,
    "lon": -77.800790707333
   },
@@ -2863,6 +3094,7 @@
    "url": "https://www.kw.com/property/2177630295119810",
    "mls_status": "Pending",
    "on_market_date": "2026-11-06",
+   "id": "33bcdae0",
    "sources": [
     "Keller Williams",
     "HUNT",
@@ -2876,6 +3108,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13531000010730000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.131436129047,
    "lon": -77.655621312749
   },
@@ -2900,6 +3134,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-05",
+   "id": "ec37251b",
    "sources": [
     "HUNT"
    ],
@@ -2911,6 +3146,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10758000020580000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.165951055063,
    "lon": -77.545155304489
   },
@@ -2935,6 +3172,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-05",
+   "id": "a168da26",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -2947,6 +3185,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13669000010310000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.118589215062,
    "lon": -77.621512976043
   },
@@ -2971,6 +3211,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-08-24",
+   "id": "14bd23c5",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -2984,6 +3225,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10780000030320000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.157887877882,
    "lon": -77.557614483344
   },
@@ -3008,6 +3251,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "db18ca23",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -3022,6 +3266,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263889-10203000020502000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.163243093731,
    "lon": -77.77443701297
   },
@@ -3046,6 +3292,7 @@
    "url": "https://matthewtole.howardhanna.com/property/81-landstone-terrace-rochester-ny-14606-360003216428?mlsname=RochesterNY&mlsnumber=R1728819",
    "mls_status": "Active",
    "on_market_date": "2026-11-13",
+   "id": "523be411",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -3061,6 +3308,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10315000020180000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.168354506841,
    "lon": -77.729896303488
   },
@@ -3085,6 +3334,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-19",
+   "id": "2d457e4d",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -3098,6 +3348,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.165514308431,
    "lon": -77.557945683552
   },
@@ -3122,6 +3374,7 @@
    "url": "https://matthewtole.howardhanna.com/property/115-lyman-street-sweden-ny-14420-551_r1730533?mlsname=RochesterNY&mlsnumber=R1730533",
    "mls_status": "Pending",
    "on_market_date": "2026-11-27",
+   "id": "df60f8ce",
    "sources": [
     "Howard Hanna",
     "homesearchupdate.com",
@@ -3137,6 +3390,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.215762927968,
    "lon": -77.930058947338
   },
@@ -3161,6 +3416,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-09",
+   "id": "2ac74a6b",
    "sources": [
     "HUNT",
     "Zillow",
@@ -3176,6 +3432,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13709000020210000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.129160329255,
    "lon": -77.573688221297
   },
@@ -3198,8 +3456,9 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-12",
    "url": "https://email.homesearchupdate.com/c/eJxMj7uu3CAQhp8Gd6yAMcYUFJH2WEqRFCdKkcoaYHaN1rcA3iRvHznZ4nTzjf65fNFFLVoJDTlprBFWSQnN5KBDa8h6S5I0gNa-t1ErT7rH2AXbJNd5GQ0Ikr0KZpRghWmD1CAsBdaKB63815YflLnpfGij8f7GS7ZRXRZMczO7qda9MPjE1MDUUCbM2_rzErblJMIcJqaGOZWa1jtTw_evP97fPn9janiXRoK18iy3MFGplJkajOVfMD8S8WtOT-Jv52IYZsI4HkeKDK5RdaHXGnhvTMtb0QNHEMRB9D2FeNNgPFPdUZcx4LJjuq8MriXF3yPu-5jWUnGtr8RCMR0LgyudQq9m2Y4c6MNQk92CePHo8c-8PYm14n7mT9Gmun_fnUz5pP-2ZYzpTqU21b1ONk-n_gYAAP__QceINw",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-09-11",
+   "id": "2525559",
    "sources": [
     "homesearchupdate.com",
     "Homes.com",
@@ -3214,6 +3473,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.169333971585,
    "lon": -77.719738377505
   },
@@ -3236,8 +3497,9 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-12-12",
    "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-09-11",
+   "id": "1feab84d",
    "sources": [
     "HUNT"
    ],
@@ -3249,6 +3511,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10316000030780000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.169333971585,
    "lon": -77.719738377505
   },
@@ -3273,6 +3537,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-06",
+   "id": "69fad959",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -3286,6 +3551,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.118026428085,
    "lon": -77.619986763231
   },
@@ -3310,6 +3577,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMkDmP3SAQgH8N7njiMkdBEe2LpTQpNkqRyhrD-BmtjxfAu0l-fYTkYjuY-eb4JvrYM8Vlh54bJ6XWzOlu8RBDH2c7o7JB95xxQGDSMYwOmTHYJa8BlbNq7p1W08h7xiOfmXCMG-6QKPaGO_048htmavQUVDTTNFPzT3-42wZp7Va_1PosRH4hYiBiKAvkY_99C8fWfgg5LEQMayo17Q8ihp_ff71-_faDiOGVGyG4Me15hAVLxUzEIAR9WSBXzPQl5bBiayyHFSGO55kikfcodLB9L6k1RlHFrKQgGVLJrMUQ516aiQh91m0MsD0hPXYi7yXFPyM8n2PaS4W9XsSGMZ0bkXdsQlewHGcO-Kmoy34DuE0wwd_1eG-3eTS-iXbVX35ljOmBpXbVX0Narm3eWMzduxf_AwAA___0fIlU",
    "mls_status": "Pending",
    "on_market_date": "2026-10-14",
+   "id": "16327a36",
    "sources": [
     "homesearchupdate.com",
     "Keller Williams",
@@ -3324,6 +3592,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10413000060170000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.166601984875,
    "lon": -77.709360457074
   },
@@ -3348,6 +3618,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-21",
+   "id": "182d1b85",
    "sources": [
     "HUNT",
     "Howard Hanna",
@@ -3363,6 +3634,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10406000030230000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.175934833814,
    "lon": -77.694389570364
   },
@@ -3387,6 +3660,7 @@
    "url": "https://matthewtole.howardhanna.com/property/99-twin-oak-drive-rochester-ny-14606-360003213350?mlsname=RochesterNY&mlsnumber=R1726470",
    "mls_status": "Pending",
    "on_market_date": "2026-11-02",
+   "id": "a0ad1803",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -3402,6 +3676,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10319000040300000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.160249106127,
    "lon": -77.730969795314
   },
@@ -3426,6 +3702,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-02",
+   "id": "64d68f60",
    "sources": [
     "HUNT"
    ],
@@ -3437,6 +3714,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.126370300682,
    "lon": -77.647768851351
   },
@@ -3461,6 +3740,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7Hu3CAMh5-GbJwSTIAMDG2vkbp0-FcdOkUEO3fokpACuWvfvkK6oaPtz_bvQ4t9KztoyHZ6AK2VHIbmblUHgzBIol2GhQRgT2Y2vUZSgESmCVY5cjhrkL7v3NQZ3Q2DltKIXgllmGwftPNXTA9KXKvZS9TzvHDcluN12VxYm9XeSzkyg09MjEyM-e5S3H9ffNxqRS75OxPjGnIJ-42J8ef3Xx9fv_1gYvzotFBqACbGzyn6xxFTYWIE_mWNT0qvGJFfU3hSvQzjSg6n8wzI4IpCedP3wI3WksvWAHfQEofWGPK49KBnJtRZtsm77XDhtjO45oB_JnccU9hzcXt5ExthODcGV6pG72aOZ_L031KT7ObcZXaz-1vzMdneKl9Nm2LfgnnCcKNcmmLfT-qsJq8speZpxb8AAAD__0dTiog",
    "mls_status": "Active",
    "on_market_date": "2026-11-28",
+   "id": "982e2f5e",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -3476,6 +3756,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265201-06910000040030000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.218798364217,
    "lon": -77.92086565306
   },
@@ -3500,6 +3782,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "acccf7eb",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -3513,6 +3796,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262489-05418000040090000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.229542101842,
    "lon": -77.923130130388
   },
@@ -3537,6 +3822,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-22",
+   "id": "9f0cae5c",
    "sources": [
     "HUNT"
    ],
@@ -3548,6 +3834,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10764000010640000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.164482068197,
    "lon": -77.559599468603
   },
@@ -3572,6 +3860,7 @@
    "url": "",
    "mls_status": "Closed",
    "on_market_date": "2026-11-04",
+   "id": "5d2f762d",
    "sources": [
     "HUNT",
     "Zillow",
@@ -3586,6 +3875,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10724000020810000000",
+   "sold_date": "2026-12-08",
+   "sold_price": 210000,
    "lat": 43.177701246966,
    "lon": -77.559843587699
   },
@@ -3608,8 +3899,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-05",
    "url": "https://click.mail.zillow.com/f/a/D5QLXWjjbyv8eWVLOLMDfQ~~/AAAAARA~/ogrlNLKoSI9EEjmHinKhFeSLoa9wFEYJldRrkryGDwdVi4e494abEfYxcq1tDon6ZLM9LFTy934VXeRQNDaNQl3i74YikboeOBnWz1mfg95vS2UihXgiZj5L_sOdt_sY0aNQA5Q7FJUpVMxKRcrZ5g~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F31012664_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26rtoken%3D33429d3f-affc-4fe2-899d-020ec05b8374%257EX1-ZUp8gvrew8b1mx_5w3v0%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261106-d41ee030-aeb0-4a3d-af7f-37df2a540429%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
-   "mls_status": "Bad address",
-   "on_market_date": "",
+   "mls_status": "Pending",
+   "on_market_date": "2026-11-05",
+   "id": "771c8a08",
    "sources": [
     "Zillow"
    ],
@@ -3621,6 +3913,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-12401000040580000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.13008868563,
    "lon": -77.63654308894
   },
@@ -3645,6 +3939,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-11",
+   "id": "8693f5bc",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -3658,6 +3953,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10707000040410000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.168513387643,
    "lon": -77.560482305384
   },
@@ -3682,6 +3979,7 @@
    "url": "",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-11-11",
+   "id": "84ef8df3",
    "sources": [
     "HUNT",
     "Zillow",
@@ -3696,6 +3994,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-11910000020740000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.152644646713,
    "lon": -77.695512453214
   },
@@ -3720,6 +4020,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-12",
+   "id": "a4489c7b",
    "sources": [
     "HUNT",
     "Zillow",
@@ -3734,6 +4035,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265201-06910000050300000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.218074098819,
    "lon": -77.918477322452
   },
@@ -3758,6 +4061,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-12",
+   "id": "b70e8e9c",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -3770,6 +4074,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-13907000010260000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.13123482948,
    "lon": -77.465820228897
   },
@@ -3794,6 +4100,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-17",
+   "id": "d466144d",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -3806,6 +4113,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13527000030450000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.133500938032,
    "lon": -77.634227617266
   },
@@ -3830,6 +4139,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-30",
+   "id": "bac0e64d",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -3843,6 +4153,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13654000010090000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.123797612595,
    "lon": -77.616877741416
   },
@@ -3867,6 +4179,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-02",
+   "id": "6f8b6777",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -3880,6 +4193,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10417000020620000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.160288310004,
    "lon": -77.711423830327
   },
@@ -3902,8 +4217,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-03",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-03",
+   "id": "f25b6cdc",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -3917,6 +4233,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10721000010750000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.177531287819,
    "lon": -77.577847842102
   },
@@ -3941,6 +4259,7 @@
    "url": "https://www.kw.com/property/2161921299004842",
    "mls_status": "Pending",
    "on_market_date": "2026-09-21",
+   "id": "cc7f30ea",
    "sources": [
     "Keller Williams",
     "Realtor.com"
@@ -3953,6 +4272,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13711000010140000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.128697216536,
    "lon": -77.554576356103
   },
@@ -3977,6 +4298,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uu1DAQhp_G6byyPY7tFC6QlkhIiGIRBVU0sScb6-Sy2M5Z4OlRYAu6-Ub_XL7oYyu0hIa8tB1IaU0HzexHi6i07ACiAS2mEabOBGtJOztJ1E3yBkmEOAUbgmoHqRyQNULqVrnWaabFG238uec3ytyaMehox3Hi9rd5dpcV09Isfq71URh8YKpnqi8z5n37cQn7ehJhDjNT_ZJKTdudqf7bl--3j5--MtXfpFVgQJ3lHmYqlTJTvTGWf8Yj01L3jd92jOdm6BfCOBxHigyuUZng2ha4s1ZzLRxwBEEchHMU4tSCHZkyR12HgOsD031jcC0p_hzw8RjSVipu9ZVYKaZjZXCl0-jVLPuRA_031GS_Il5GHPHXsr8T0-J-5k_Tpvq_351M-aR_umWI6U6lNtW_TjbvXv0JAAD__9tdiU4",
    "mls_status": "Pending",
    "on_market_date": "2026-10-20",
+   "id": "a81f285b",
    "sources": [
     "homesearchupdate.com"
    ],
@@ -3988,6 +4310,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10711000040260000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.172643158168,
    "lon": -77.545536213532
   },
@@ -4012,6 +4336,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7mO2zAQhp-G6mjwJrdgsYAjIE2KNVKkEobkyCKsKyTlJG8fKHGx3XyDf44v-aSZ4rJDz-2blM5aJrvJMz4mN44M0BjOFFPRvQXJg2Y2WcNEl70BVBiDCRrEwLlOhjmnA1HsgSv9tZUHFmpNiCrZEEb6EFG1ywJ57mY_tbZXIt-J6Ino6wRlW39e4rachFDiREQ_59ryeiei__7tx8eXrzci-g9uhdaWn-UWJ6wNCxE914ze9nJEpO9PXA88F8t-RkjDceRE5DUJE53WkjprFVXMSQqSIZXMOYxp1NIGIszRliHCskO-r0Rea06_B9j3Ia-1wdpeiQVTPhYir3gKvZp1O0rET0Nd8QvAJUCAP_P2RKLY_cyfol3z_747GctJ_23rkPIda-uaf53snl78DQAA__9paoc8",
    "mls_status": "Active",
    "on_market_date": "2026-10-30",
+   "id": "15aad514",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -4025,6 +4350,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13541000030540000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.128297728692,
    "lon": -77.641464452475
   },
@@ -4049,6 +4376,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7-u3CwQxZ8Gd6yAGYwpKD5pP0spkuJGKVJZGMZrdP0vgPcmbx852SLdnJkzR-cXXdQCJTTkpLGAIKyQzezQorBTbCVqo0WUWrRSYyBlxdQpEk1yrSdttUFoQxyk7hAsBpCIRgIyFO-08Y89v1Pmph0DRjOOE4_rdHzcVp-WZnFzrUdh8B9TPVN9mX3etx-3sK-XIp_DzFS_pFLT9mCq__bl-9v_n74y1b9Jo9AYc417mKlUykz11vLPe95CplL5PacnXcnQL-TjcJ4pMrhH1YZOa-CdMchRdMA9COIguo5CnDSYkan2rOsQ_Hr49NgY3EuKPwd_HEPaSvVbfTlWiulcGdzpInoty37mQP88Ndmt3t9GP_pfy_4khuJx-S_SprpXZFPdn57XhfKl_oKXIaYHldo8nfodAAD__yd0iHA",
    "mls_status": "Pending",
    "on_market_date": "2026-10-31",
+   "id": "c15fe360",
    "sources": [
     "homesearchupdate.com",
     "Keller Williams",
@@ -4064,6 +4392,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-11920000020650000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.141020677814,
    "lon": -77.67775299775
   },
@@ -4088,6 +4418,7 @@
    "url": "https://matthewtole.howardhanna.com/property/114-glendale-park-rochester-ny-14613-360004252166?mlsname=RochesterNY&mlsnumber=R1721514",
    "mls_status": "Pending",
    "on_market_date": "2026-10-12",
+   "id": "1729bede",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -4101,6 +4432,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.176092712743,
    "lon": -77.639019185778
   },
@@ -4125,6 +4458,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMjzuP3CAQxz8N7lgBw8sFxUl7ltKk2ChFKgvDeI3Orxi8l3z7iMjFlfOf3zx-0UXFJIcGHTctGM51a5vJcREBhFWchbFF6QfVKhutVIrp0QI0yWmPbUTFR-DW9tygZiZaKVtlGY5Esg9c6ed2fOBBjR6CjGYYRhqXcf-8LT7NzeymUvZM4I2IjoguT_7Y1t-3sC21Qn-EiYhuTrmk9UlE9_P7r8f7tx9EdA9uhDZKE9G9-1zoYwsT5oIHEZ0QLf0fvr1wPbHuhm5GH_vzTJHAPQodrFJArTGSSmaBemBIgVmLIY4KzECEPsvSB7_sPj1XAvec4p_e73uf1lz8Wi5iwZjOhcAdq9MV5u08An4Zag63eH8b_OD_ztsLiWTPylfXprhLMfcxPTGXprjrSO3VzyuLR_Ny4l8AAAD__7Kfidg",
    "mls_status": "Pending",
    "on_market_date": "2026-11-03",
+   "id": "29747a01",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -4140,6 +4474,8 @@
    "heat": "Hot air",
    "school_district": "East Roch Union Free",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265801-15230000020370000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.110341307285,
    "lon": -77.481775904077
   },
@@ -4164,6 +4500,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uu1DAQhp_G6bxyPHbsFC6QliAahA6ioIrG8SSxNjdsZ4G3R4EtTjff6J_LF1zQQtVQkatNCwYAhKxmR7aVoqGmUaNXXgcVAKwkDErJsbWqiq5BQpBemzF40de1DsG2UqNmSjxo47_29KDETeMHFYz3I5-fx9jeVoxLtbi5lCMz-MBkx2SXZ0z79vM27OtFhGmYmeyWmEvcJia7719-vH38_I3J7q02srGtvsp9mCkXSkx2reWfFtoCLsS_Ynpce6FbCEN_njEwuAfZDFZr4NYYxZWwwBEEcRDW0hBGDcYz2Zxl7QdcD4zTxuCeY_jd43H0ccsFt_JKrBTiuTK40-Xzaub9TAO9G6qSWxFvHj3-WfYnMSWmK395VsX9--5iShf9l819iBPlUhX3Olk9nfwbAAD__5g_iBM",
    "mls_status": "Pending",
    "on_market_date": "2026-12-04",
+   "id": "15255f1e",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -4179,6 +4516,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.176101923491,
    "lon": -77.637243781751
   },
@@ -4203,6 +4542,7 @@
    "url": "https://www.kw.com/property/2177033109694958",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "03274d34",
    "sources": [
     "Keller Williams",
     "homesearchupdate.com",
@@ -4217,6 +4557,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-08804000040380000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.1800121,
    "lon": -77.7344378
   },
@@ -4241,6 +4583,7 @@
    "url": "",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-11-04",
+   "id": "9b032891",
    "sources": [
     "HUNT",
     "Zillow",
@@ -4254,6 +4597,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-11820000010510000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.140906416708,
    "lon": -77.720873819028
   },
@@ -4276,8 +4621,9 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-11-04",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Unresolved",
+   "on_market_date": "2026-09-24",
+   "id": "1ec0e98f",
    "sources": [
     "HUNT"
    ],
@@ -4289,6 +4635,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-11916000010030000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.143171453811,
    "lon": -77.675522756387
   },
@@ -4313,6 +4661,7 @@
    "url": "https://matthewtole.howardhanna.com/property/15-currier-lane-rochester-ny-14624-360004302427?mlsname=RochesterNY&mlsnumber=R1725826",
    "mls_status": "Active",
    "on_market_date": "2026-11-05",
+   "id": "b12fce7d",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -4327,6 +4676,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-11820000010660000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.139661051507,
    "lon": -77.723295077623
   },
@@ -4349,8 +4700,9 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-11-05",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-10-12",
+   "id": "8f901c1b",
    "sources": [
     "HUNT"
    ],
@@ -4362,6 +4714,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-11916000020600000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.143378780582,
    "lon": -77.675526185517
   },
@@ -4386,6 +4740,7 @@
    "url": "https://www.realtor.com/realestateandhomes-detail/121-Windsorshire-Dr_Rochester_NY_14624_M31039-94974",
    "mls_status": "Pending",
    "on_market_date": "2026-11-05",
+   "id": "91fda8cd",
    "sources": [
     "Realtor.com",
     "Howard Hanna"
@@ -4398,6 +4753,8 @@
    "heat": "Hot air",
    "school_district": "Churchville Chili",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263889-11869000010240000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.142813090917,
    "lon": -77.75794626898
   },
@@ -4422,6 +4779,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-11",
+   "id": "5663c573",
    "sources": [
     "HUNT",
     "Howard Hanna"
@@ -4434,6 +4792,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10319000020720000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.161161566417,
    "lon": -77.725616303707
   },
@@ -4458,6 +4818,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-13",
+   "id": "68a311a1",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -4471,6 +4832,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13407000020360000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.135372816886,
    "lon": -77.689446149708
   },
@@ -4495,6 +4858,7 @@
    "url": "https://www.kw.com/property/2177529489419452",
    "mls_status": "Pending",
    "on_market_date": "2026-11-05",
+   "id": "87e0bf5d",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -4507,6 +4871,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.099417368784,
    "lon": -77.576287247992
   },
@@ -4531,6 +4897,7 @@
    "url": "https://www.kw.com/property/2181080773766334",
    "mls_status": "Active",
    "on_market_date": "2026-11-15",
+   "id": "2f29aa7e",
    "sources": [
     "Keller Williams",
     "Howard Hanna",
@@ -4544,6 +4911,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-15062000015470000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.099064664436,
    "lon": -77.572565686525
   },
@@ -4568,6 +4937,7 @@
    "url": "https://www.kw.com/property/2181429737138676",
    "mls_status": "Pending",
    "on_market_date": "2026-11-16",
+   "id": "2b414e5f",
    "sources": [
     "Keller Williams",
     "HUNT",
@@ -4581,6 +4951,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10711000090340000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.169192933889,
    "lon": -77.555550739336
   },
@@ -4605,6 +4977,7 @@
    "url": "https://matthewtole.howardhanna.com/property/50-lac-kine-drive-rochester-ny-14618-360004267812?mlsname=RochesterNY&mlsnumber=R1728684",
    "mls_status": "Active",
    "on_market_date": "2026-11-17",
+   "id": "8b4af3b8",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -4619,6 +4992,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13619000020031120000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.117558174301,
    "lon": -77.592475152891
   },
@@ -4643,6 +5018,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-18",
+   "id": "88daa3f6",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -4655,6 +5031,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10316000040400000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.16916365904,
    "lon": -77.723999748095
   },
@@ -4679,6 +5057,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-27",
+   "id": "8da21495",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -4692,6 +5071,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-09262000020150000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.18649924249,
    "lon": -77.569251449101
   },
@@ -4714,8 +5095,9 @@
    "crime_rate_per_1000": 19.2,
    "first_seen": "2026-10-28",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-11-17",
+   "id": "0a1e8787",
    "sources": [
     "HUNT",
     "Howard Hanna",
@@ -4730,6 +5112,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09218000010780000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.18096968297,
    "lon": -77.559910460977
   },
@@ -4752,8 +5136,9 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-10-29",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Unresolved",
+   "on_market_date": "2026-09-04",
+   "id": "9fce9542",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -4767,6 +5152,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-13907000010340000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.12907856801,
    "lon": -77.464088711467
   },
@@ -4791,6 +5178,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-24",
+   "id": "77ecee41",
    "sources": [
     "HUNT",
     "Zillow",
@@ -4806,6 +5194,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07413000010050000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.211579448094,
    "lon": -77.708664107336
   },
@@ -4830,6 +5220,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-30",
+   "id": "17cc90ae",
    "sources": [
     "HUNT",
     "Zillow"
@@ -4842,6 +5233,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10712000010710000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.171187515622,
    "lon": -77.543938495996
   },
@@ -4864,8 +5257,9 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-10-31",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-10-31",
+   "id": "d2e39051",
    "sources": [
     "HUNT",
     "Howard Hanna",
@@ -4880,6 +5274,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "Rush Henrietta Cent",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-14812000010130000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.108667230125,
    "lon": -77.629409736791
   },
@@ -4904,6 +5300,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-19",
+   "id": "ed9e9e68",
    "sources": [
     "HUNT"
    ],
@@ -4915,6 +5312,8 @@
    "heat": "Hot air",
    "school_district": "Brighton Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262000-13619000030351000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.116774434724,
    "lon": -77.599660803643
   },
@@ -4939,6 +5338,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-03",
+   "id": "45aeafaa",
    "sources": [
     "HUNT",
     "Zillow",
@@ -4952,6 +5352,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09209000030150000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.191320540719,
    "lon": -77.57659015469
   },
@@ -4976,6 +5378,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "427057f1",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -4989,6 +5392,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07413000010210000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.211444169377,
    "lon": -77.708507875124
   },
@@ -5013,6 +5418,7 @@
    "url": "https://matthewtole.howardhanna.com/property/145-burrows-hills-drive-rochester-ny-14625-360001730488?mlsname=RochesterNY&mlsnumber=R1727485",
    "mls_status": "Pending",
    "on_market_date": "2026-11-06",
+   "id": "2b0b8315",
    "sources": [
     "Howard Hanna",
     "homesearchupdate.com",
@@ -5028,6 +5434,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-13807000010600000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.130060049553,
    "lon": -77.510058391815
   },
@@ -5052,6 +5460,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-12",
+   "id": "c16540e1",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -5065,6 +5474,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10711000100860000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.170059301438,
    "lon": -77.554595625829
   },
@@ -5089,6 +5500,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-13",
+   "id": "f0b2a2c5",
    "sources": [
     "HUNT",
     "Zillow"
@@ -5101,6 +5513,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=265289-09904000010281000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.169877698257,
    "lon": -77.899361140561
   },
@@ -5125,6 +5539,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-17",
+   "id": "b54ecddd",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -5139,6 +5554,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-09081000020270000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.181690918447,
    "lon": -77.640248030229
   },
@@ -5163,6 +5580,7 @@
    "url": "https://matthewtole.howardhanna.com/property/38-twin-circle-drive-rochester-ny-14624-360004303485?mlsname=RochesterNY&mlsnumber=R1726776",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "250723f4",
    "sources": [
     "Howard Hanna",
     "Keller Williams"
@@ -5175,6 +5593,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13410000010130000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.129119881123,
    "lon": -77.700720628934
   },
@@ -5199,6 +5619,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMjz2P3CAQhn8N7lgBg8EuKCLtWUqT4k4pUlnAjNfo_BXAl8u_j5xskW6e0TsfDzpshZbQkJO2b4XqQUIzOwiope6MgmlC4bWSnsBiC2LCPljVJGf8hFMP0fYU1Chli0YYYydkWrzTxn_t-Z0ytyZEjTaEiR9zFz9vq09Ls7i51qMw-MLUwNRQZp_37ect7utF5HOcmRqWVGraHkwN37_9eH35-sbU8Cqt6qE3V7nHmUqlzNTQS_6yrI_TZ-RvNRPVazMMC3kczzMhgzsqE7u2Bd5Zq7kWHXAPgjiIrqOIUws2MGXOuo7Rr4dPj43BvST8HP1xjGkr1W_1mVgJ07kyuNNl9GyW_cyR_htqslu9vwUf_O9l_yCmxePKX6ZNdX-_u5jyRf90y4jpQaU21T1PNh9O_QkAAP__H7CJMw",
    "mls_status": "Active",
    "on_market_date": "2026-11-18",
+   "id": "7475ef4d",
    "sources": [
     "homesearchupdate.com",
     "Keller Williams",
@@ -5212,6 +5633,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07517000050110000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.203109604989,
    "lon": -77.664079897544
   },
@@ -5236,6 +5659,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-19",
+   "id": "7d57be88",
    "sources": [
     "HUNT",
     "Realtor.com"
@@ -5248,6 +5672,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13411000040190000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.127271522893,
    "lon": -77.681476700113
   },
@@ -5272,6 +5698,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-05",
+   "id": "3945f06b",
    "sources": [
     "HUNT",
     "homesearchupdate.com"
@@ -5284,6 +5711,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13407000030540000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.134515602823,
    "lon": -77.685868677456
   },
@@ -5308,6 +5737,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-13",
+   "id": "1e2c716e",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -5320,6 +5750,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.171788524648,
    "lon": -77.546499842625
   },
@@ -5342,8 +5774,9 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-11-29",
    "url": "https://matthewtole.howardhanna.com/property/122-burben-way-rochester-ny-14624-360004305221?mlsname=RochesterNY&mlsnumber=R1729638",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Pending",
+   "on_market_date": "2026-11-19",
+   "id": "49a68207",
    "sources": [
     "Howard Hanna"
    ],
@@ -5355,6 +5788,8 @@
    "heat": "",
    "school_district": "",
    "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.127271522893,
    "lon": -77.681476700113
   },
@@ -5379,6 +5814,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-08-20",
+   "id": "cc2cbbed",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -5391,6 +5827,8 @@
    "heat": "Hot air",
    "school_district": "Brockport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262489-05401000020510000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.238681830206,
    "lon": -77.92214847945
   },
@@ -5415,6 +5853,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-12-02",
+   "id": "9cbb0b72",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -5429,6 +5868,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10711000020500000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.17341998328,
    "lon": -77.549387322257
   },
@@ -5453,6 +5894,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-27",
+   "id": "44e47f3d",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -5465,6 +5907,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09206000010590000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.199341761837,
    "lon": -77.562782242184
   },
@@ -5489,6 +5933,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-24",
+   "id": "db783231",
    "sources": [
     "HUNT",
     "Zillow",
@@ -5502,6 +5947,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07419000040180000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.205796771817,
    "lon": -77.684478457039
   },
@@ -5524,8 +5971,9 @@
    "crime_rate_per_1000": 19.2,
    "first_seen": "2026-10-30",
    "url": "",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "6b83a67d",
    "sources": [
     "HUNT",
     "Zillow",
@@ -5539,6 +5987,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09210000030420000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.193790874856,
    "lon": -77.559589541622
   },
@@ -5563,6 +6013,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-03",
+   "id": "f9860887",
    "sources": [
     "HUNT",
     "Zillow",
@@ -5576,6 +6027,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09210000040510000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.190715319624,
    "lon": -77.560385862884
   },
@@ -5600,6 +6053,7 @@
    "url": "https://matthewtole.howardhanna.com/property/210-seymour-road-rochester-ny-14609-360001698974?mlsname=RochesterNY&mlsnumber=R1727852",
    "mls_status": "Pending",
    "on_market_date": "2026-11-10",
+   "id": "4777ef88",
    "sources": [
     "Howard Hanna",
     "Keller Williams",
@@ -5615,6 +6069,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09219000010731000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.181787464109,
    "lon": -77.554671818856
   },
@@ -5639,6 +6095,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-17",
+   "id": "3fa4ff99",
    "sources": [
     "HUNT",
     "Zillow",
@@ -5653,6 +6110,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09210000020500000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.191263794257,
    "lon": -77.564731544023
   },
@@ -5677,6 +6136,7 @@
    "url": "https://matthewtole.howardhanna.com/property/113-flower-dale-drive-greece-ny-14626-551_r1731069?mlsname=RochesterNY&mlsnumber=R1731069",
    "mls_status": "Active",
    "on_market_date": "2026-12-02",
+   "id": "1210ae64",
    "sources": [
     "Howard Hanna",
     "homesearchupdate.com",
@@ -5692,6 +6152,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07409000080450000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.212501086106,
    "lon": -77.709559961444
   },
@@ -5716,6 +6178,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-29",
+   "id": "d63df8a5",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -5731,6 +6194,8 @@
    "heat": "Hot air",
    "school_district": "Fairport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264489-13918000010190000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.116793255137,
    "lon": -77.475659747439
   },
@@ -5753,8 +6218,9 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-11-01",
    "url": "https://matthewtole.howardhanna.com/property/8-benedict-drive-rochester-ny-14624-360004306705?mlsname=RochesterNY&mlsnumber=R1715112",
-   "mls_status": "Not found",
+   "mls_status": "Unresolved",
    "on_market_date": "",
+   "id": "eb611b97",
    "sources": [
     "Howard Hanna"
    ],
@@ -5766,6 +6232,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262200-13320000020600000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.118819869811,
    "lon": -77.716284426996
   },
@@ -5788,8 +6256,9 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-02",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Unresolved",
+   "on_market_date": "2026-10-22",
+   "id": "c91646fe",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -5803,6 +6272,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-09038000010630000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.194227496457,
    "lon": -77.656629609347
   },
@@ -5825,8 +6296,9 @@
    "crime_rate_per_1000": 19.2,
    "first_seen": "2026-11-04",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Unresolved",
+   "on_market_date": "2026-10-21",
+   "id": "3ec6c1a5",
    "sources": [
     "HUNT"
    ],
@@ -5838,6 +6310,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09211000030290000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.190413535124,
    "lon": -77.555273350436
   },
@@ -5862,6 +6336,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-05",
+   "id": "1e7e541c",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -5875,6 +6350,8 @@
    "heat": "Hot air",
    "school_district": "Spencerport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-05803000030532000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.227894975648,
    "lon": -77.752205834818
   },
@@ -5897,8 +6374,9 @@
    "crime_rate_per_1000": 19.2,
    "first_seen": "2026-11-09",
    "url": "",
-   "mls_status": "Not found",
-   "on_market_date": "",
+   "mls_status": "Off market",
+   "on_market_date": "2026-11-09",
+   "id": "6226ff19",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -5912,6 +6390,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "W Irondequoit Cent 3",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09107000020080000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.199360719501,
    "lon": -77.59247802886
   },
@@ -5936,6 +6416,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-11",
+   "id": "d7e4109a",
    "sources": [
     "HUNT"
    ],
@@ -5947,6 +6428,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07514000050290000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.209354753905,
    "lon": -77.656223777994
   },
@@ -5971,6 +6454,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-12",
+   "id": "767dd998",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -5984,6 +6468,8 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13411000040270000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.126271551558,
    "lon": -77.681460986543
   },
@@ -6008,6 +6494,7 @@
    "url": "https://matthewtole.howardhanna.com/property/190-newton-road-greece-ny-14626-551_r1730481?mlsname=RochesterNY&mlsnumber=R1730481",
    "mls_status": "Pending",
    "on_market_date": "2026-12-04",
+   "id": "0c62ce1b",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6022,6 +6509,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07415000100210000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.211549814236,
    "lon": -77.680602188827
   },
@@ -6046,6 +6535,7 @@
    "url": "https://matthewtole.howardhanna.com/property/16-brasser-drive-chili-ny-14624-551_r1730969?mlsname=RochesterNY&mlsnumber=R1730969",
    "mls_status": "Active",
    "on_market_date": "2026-12-04",
+   "id": "ae54a58e",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6063,6 +6553,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262200-13317000010610000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.114972504751,
    "lon": -77.746489444425
   },
@@ -6087,6 +6579,7 @@
    "url": "https://matthewtole.howardhanna.com/property/117-willowen-drive-irondequoit-ny-14609-551_r1731291?mlsname=RochesterNY&mlsnumber=R1731291",
    "mls_status": "Active",
    "on_market_date": "2026-12-06",
+   "id": "502cd205",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6102,6 +6595,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09220000030610000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.181650780565,
    "lon": -77.537462014606
   },
@@ -6126,6 +6621,7 @@
    "url": "https://matthewtole.howardhanna.com/property/3284-culver-road-rochester-ny-14622-360001694341?mlsname=RochesterNY&mlsnumber=R1722669",
    "mls_status": "Pending",
    "on_market_date": "2026-10-27",
+   "id": "5e64fbf7",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6139,6 +6635,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-07714000040520000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.208541892045,
    "lon": -77.56124435916
   },
@@ -6163,6 +6661,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-13",
+   "id": "fa7b0def",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -6177,6 +6676,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-08910000040020000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.194180964537,
    "lon": -77.690809525541
   },
@@ -6201,6 +6702,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-22",
+   "id": "67391a31",
    "sources": [
     "HUNT",
     "homesearchupdate.com",
@@ -6214,6 +6716,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09238000010640000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.195009957826,
    "lon": -77.571193257664
   },
@@ -6238,6 +6742,7 @@
    "url": "https://matthewtole.howardhanna.com/property/50-kentwood-drive-rochester-ny-14626-360001663491?mlsname=RochesterNY&mlsnumber=R1715008",
    "mls_status": "Closed",
    "on_market_date": "2026-09-17",
+   "id": "b39c061c",
    "sources": [
     "Howard Hanna"
    ],
@@ -6249,6 +6754,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-08906000040130000000",
+   "sold_date": "2026-11-06",
+   "sold_price": 290000,
    "lat": 43.196381293425,
    "lon": -77.698753271795
   },
@@ -6273,6 +6780,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-07",
+   "id": "b1404eda",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -6285,6 +6793,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09237000020250000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.194439982482,
    "lon": -77.573907649398
   },
@@ -6309,6 +6819,7 @@
    "url": "https://click.mail.zillow.com/f/a/Que_rf_w-KaUseDaTSUkCA~~/AAAAARA~/QolO3UeNaV7Lj5NJCb2dlgD9GwmQ4oTo1NCPBn8nNSz6n5AY7pEwo2nWCwE6GbVlIKwdlAVFu-7QufXvphVllEWiFtS7eHbYEUELDAyRxIo9RKr2fYrBexZ6uhoz-hNvHsPFPzx6XDHWdRnTtYznjA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F30947821_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26rtoken%3D0e237f54-bf0e-4316-adb0-98fb2b64525a%257EX1-ZUp8gvrew8b1mx_5w3v0%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261105-a41bcf99-0ee6-4c6b-bb13-a02fde533b4a%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "1c862b25",
    "sources": [
     "Zillow",
     "HUNT"
@@ -6321,6 +6832,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07413000040230000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.214856202631,
    "lon": -77.71083563984
   },
@@ -6345,6 +6858,7 @@
    "url": "https://www.kw.com/property/2177790060685260",
    "mls_status": "Pending",
    "on_market_date": "2026-11-16",
+   "id": "9f443445",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -6357,6 +6871,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07409000090510000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.214470800631,
    "lon": -77.710776503736
   },
@@ -6381,6 +6897,7 @@
    "url": "",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-11-16",
+   "id": "146c062e",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -6394,6 +6911,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09206000020440000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.200786818551,
    "lon": -77.560119859466
   },
@@ -6418,6 +6937,7 @@
    "url": "https://www.kw.com/property/2181953186580426",
    "mls_status": "Pending",
    "on_market_date": "2026-11-18",
+   "id": "13aea349",
    "sources": [
     "Keller Williams",
     "Realtor.com",
@@ -6432,6 +6952,8 @@
    "heat": "Hot air",
    "school_district": "Rush Henrietta Cent",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263200-16305000030250000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.088446532652,
    "lon": -77.572995167986
   },
@@ -6456,6 +6978,7 @@
    "url": "https://matthewtole.howardhanna.com/property/3439-winton-road-south-henrietta-ny-14623-548_b1731146?mlsname=BuffaloNY&mlsnumber=B1731146",
    "mls_status": "Active",
    "on_market_date": "2026-11-30",
+   "id": "ca4ffc81",
    "sources": [
     "Howard Hanna"
    ],
@@ -6467,6 +6990,8 @@
    "heat": "Hot air",
    "school_district": "Rush Henrietta Cent",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263200-16212000020070000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.082101585072,
    "lon": -77.581969713947
   },
@@ -6491,6 +7016,7 @@
    "url": "https://click.mail.zillow.com/f/a/umj0-EjF204yBDUB3CHA_A~~/AAAAARA~/780DZqTx521f7MTuAerv42e6a2zOMjrnYbyxEO2Wpfy8_T9uutkkQK1nYkm8f98ZzuQzuC25x_wi9kGHbhqKhPwPRaGwenxlh58jgmjTVS-1ntqkAsZ0J3E4MyrgVA7uZ5TsLQ48rhrpeoAR1ClVKQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F30981315_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261204-651e7e41-c2dc-439c-b762-3287ad61feae%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
    "mls_status": "Active",
    "on_market_date": "2026-12-02",
+   "id": "198cdc27",
    "sources": [
     "Zillow",
     "HUNT",
@@ -6504,6 +7030,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09206000030590000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.199579199149,
    "lon": -77.557892337942
   },
@@ -6528,6 +7056,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMj7uu3CAQhp8Gd6yAwYALiigbS2lOcY5SpLK4DDZa34LxJnn7yMkWKb_RPzP_F21smeTQoOW6U0oxzk0zWS9bCF5ByzSIlDrmEkSthA-OoehSk63yXEXfMa6MgYFzo1NSxnQcjFREsgeu9OdWHlioVj7IqL1PdG91mm-Ly3Mz26nW_SDwiYieiP6YXNnWH7ewLRehK2Eiop_zUfM6EtF_e_v-_uXrBxH9O9fAtDRE9G9bqRP9POU5E9F39GN2Fem95CdeZ6Gf0cXhPHMkcI9CBdO2QI3WkkpmgDpgSIEZgyGmFrQnQp11GYJbdpfHlcD9yPHX4PZ9yOtR3VpfiQVjPhcCd7x0XsNjO0vA_5aaYhfnbt5593venkgkG6_8pdlU-7fdxVgu-ud6DDGPeNSm2tfL5mnFnwAAAP__XFmHoQ",
    "mls_status": "Active",
    "on_market_date": "2026-11-28",
+   "id": "c3a74df4",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -6544,6 +7073,8 @@
    "heat": "Hot air",
    "school_district": "Churchville Chili",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262200-13116000050200000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.12287914301,
    "lon": -77.807379756657
   },
@@ -6568,6 +7099,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-09",
+   "id": "b84ea81c",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -6580,6 +7112,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-08910000030572000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.194215871283,
    "lon": -77.694592686374
   },
@@ -6604,6 +7138,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-10-09",
+   "id": "e1ce29c2",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -6616,6 +7151,8 @@
    "heat": "Hot air",
    "school_district": "W Irondequoit Cent 3",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09105000010380000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.200052183699,
    "lon": -77.613694622923
   },
@@ -6640,6 +7177,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-29",
+   "id": "61551a8a",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -6653,6 +7191,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-07714000040760000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.208375552148,
    "lon": -77.557535211892
   },
@@ -6677,6 +7217,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-10-29",
+   "id": "e8f97cb9",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -6690,6 +7231,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-07719000020820000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.201436590931,
    "lon": -77.553610291069
   },
@@ -6714,6 +7257,7 @@
    "url": "https://matthewtole.howardhanna.com/property/147-south-main-street-pittsford-ny-14534-360000763603?mlsname=RochesterNY&mlsnumber=R1724835",
    "mls_status": "Active Under Contract",
    "on_market_date": "2026-11-02",
+   "id": "a487ed6c",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6729,6 +7273,8 @@
    "heat": "",
    "school_district": "Fairport Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264403-15313000020510000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.080325645831,
    "lon": -77.52137807802
   },
@@ -6753,6 +7299,7 @@
    "url": "https://email.homesearchupdate.com/c/eJxMjz2P1DAQhn-N03nl-DMpXCCWSDTodIiCKhp7ZhPrYickzgH_HgW2oHxG78y8D3o0QreqId-6XnWi61vdzN72TlsUAXU0MZCxVjvXBnIOe0MOmuQtUDAgYid7MmPbGuyjsz06psUbFf5z3d9o586GqNGF8OC5zHm6ZUhLs_i51u1g6gOTA5PDMcO-lh-3uOaLCPY4Mzks6aipTEwO3758f_30-SuTw2vrpLXCMDm8UHkkWpDJQVv-QqWkuNbKP6Y9LnRdVsNCgON5JmTqjtLGzhjFO-c016JTHJQgrkTXUcSHUS4wac-axwh5gzQVpu5Hwl8jbNuYylGh1GciE6YzM3Wny-g5PNZzj_TfUrP7DHALEOD3sr4T02K68pdpU_3fdhfTftE_3WPENNFRm-qfL5t3L_8EAAD__yKfiSU",
    "mls_status": "Pending",
    "on_market_date": "2026-11-04",
+   "id": "28d0cc27",
    "sources": [
     "homesearchupdate.com",
     "HUNT",
@@ -6767,6 +7314,8 @@
    "heat": "Hot air",
    "school_district": "Penfield Central 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-10903000020160000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.157778287531,
    "lon": -77.478564997759
   },
@@ -6791,6 +7340,7 @@
    "url": "https://matthewtole.howardhanna.com/property/62-larkwood-drive-rochester-ny-14626-360001661854?mlsname=RochesterNY&mlsnumber=R1727166",
    "mls_status": "Active",
    "on_market_date": "2026-12-01",
+   "id": "61ce49d2",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6805,6 +7355,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-08802000020390000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.196228048069,
    "lon": -77.721633549415
   },
@@ -6829,6 +7381,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-04",
+   "id": "4f2dc34d",
    "sources": [
     "HUNT",
     "Zillow",
@@ -6844,6 +7397,8 @@
    "heat": "Hot air",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-07711000040540000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.211802733925,
    "lon": -77.553953207043
   },
@@ -6868,6 +7423,7 @@
    "url": "https://www.kw.com/property/2177760575157518",
    "mls_status": "Pending",
    "on_market_date": "2026-11-06",
+   "id": "6f4bc8db",
    "sources": [
     "Keller Williams",
     "HUNT"
@@ -6880,6 +7436,8 @@
    "heat": "Hot air",
    "school_district": "Churchville Chili",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262200-14609000040570000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.109701791444,
    "lon": -77.746681185124
   },
@@ -6904,6 +7462,7 @@
    "url": "https://matthewtole.howardhanna.com/property/40-sleepy-holw-rochester-ny-14624-360004302139?mlsname=RochesterNY&mlsnumber=R1728301",
    "mls_status": "Active",
    "on_market_date": "2026-11-12",
+   "id": "d4d81720",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -6917,6 +7476,8 @@
    "heat": "Hot air",
    "school_district": "Churchville Chili",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262200-14609000040730000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.109794809325,
    "lon": -77.746794846735
   },
@@ -6941,6 +7502,7 @@
    "url": "https://www.realtor.com/realestateandhomes-detail/40-Sleepy-Holw_Rochester_NY_14624_M43847-31994",
    "mls_status": "Active",
    "on_market_date": "2026-11-12",
+   "id": "7ebf7143",
    "sources": [
     "Realtor.com"
    ],
@@ -6952,6 +7514,8 @@
    "heat": "",
    "school_district": "Churchville Chili",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262200-14609000040750000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.109794809325,
    "lon": -77.746794846735
   },
@@ -6976,6 +7540,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-14",
+   "id": "5c54aca6",
    "sources": [
     "HUNT",
     "Keller Williams",
@@ -6991,6 +7556,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-09039000020920000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.19563664704,
    "lon": -77.654843369979
   },
@@ -7015,6 +7582,7 @@
    "url": "https://matthewtole.howardhanna.com/property/2662-dewey-avenue-rochester-ny-14616-360004264340?mlsname=RochesterNY&mlsnumber=R1729366",
    "mls_status": "Active",
    "on_market_date": "2026-11-17",
+   "id": "80a96037",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -7029,6 +7597,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-07541000020200000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.21743026635,
    "lon": -77.641209098852
   },
@@ -7053,6 +7623,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-18",
+   "id": "61dd3e17",
    "sources": [
     "HUNT",
     "Keller Williams"
@@ -7065,6 +7636,8 @@
    "heat": "Hot air",
    "school_district": "W Irondequoit Cent 3",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09107000010350000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.200479697773,
    "lon": -77.59488225777
   },
@@ -7089,6 +7662,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-11-19",
+   "id": "62c40c55",
    "sources": [
     "HUNT"
    ],
@@ -7100,6 +7674,8 @@
    "heat": "Hot air",
    "school_district": "W Irondequoit Cent 3",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-07620000020250000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.206159478435,
    "lon": -77.57846955858
   },
@@ -7124,6 +7700,7 @@
    "url": "",
    "mls_status": "Pending",
    "on_market_date": "2026-11-20",
+   "id": "dbc58372",
    "sources": [
     "HUNT",
     "Realtor.com",
@@ -7137,6 +7714,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07405000020520000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.223671911956,
    "lon": -77.703894985003
   },
@@ -7161,6 +7740,7 @@
    "url": "https://matthewtole.howardhanna.com/property/65-kennedy-circle-rochester-ny-14609-360001697631?mlsname=RochesterNY&mlsnumber=R1723399",
    "mls_status": "Pending",
    "on_market_date": "2026-10-21",
+   "id": "1243cb5c",
    "sources": [
     "Howard Hanna"
    ],
@@ -7172,6 +7752,8 @@
    "heat": "Hot wtr/stm",
    "school_district": "E Irondequoit Cent 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09211000020540000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.192769257868,
    "lon": -77.548572003209
   },
@@ -7196,6 +7778,7 @@
    "url": "https://matthewtole.howardhanna.com/property/35-burling-road-rochester-ny-14616-551_r1732405?mlsname=RochesterNY&mlsnumber=R1732405",
    "mls_status": "Active",
    "on_market_date": "2026-12-10",
+   "id": "cf5054e4",
    "sources": [
     "Howard Hanna",
     "HUNT",
@@ -7210,6 +7793,8 @@
    "heat": "Hot air",
    "school_district": "Rochester",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-07541000010450000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.216379815836,
    "lon": -77.64192252338
   },
@@ -7234,6 +7819,7 @@
    "url": "",
    "mls_status": "Active",
    "on_market_date": "2026-12-10",
+   "id": "0f540ded",
    "sources": [
     "HUNT",
     "Zillow",
@@ -7250,6 +7836,8 @@
    "heat": "Hot air",
    "school_district": "Greece Central",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07411000120160000000",
+   "sold_date": "",
+   "sold_price": null,
    "lat": 43.213912663434,
    "lon": -77.681863165212
   }

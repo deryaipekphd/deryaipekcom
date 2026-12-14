@@ -78,6 +78,7 @@ SHORTLIST_FIELDS = {
 
 # Listings header -> output key (only what the Shortlist lacks)
 LISTINGS_FIELDS = {
+    "Listing ID": "id",
     "Source": "sources",
     "Lot (ac)": "lot_acres",
     "Year built": "year_built",
@@ -87,14 +88,15 @@ LISTINGS_FIELDS = {
     "Heat": "heat",
     "School district": "school_district",
     "County report (sales history)": "county_report_url",
+    "Sold date": "sold_date",
+    "Sold price": "sold_price",
     "Map": "_map",
     "URL": "_url",
 }
 
 NUMERIC = {
     "price", "beds", "baths", "sqft", "commute_ipek_min", "commute_eli_min",
-    "commute_total_min", "env_risk_score", "crime_rate_per_1000", "lot_acres",
-    "year_built",
+    "commute_total_min", "env_risk_score", "crime_rate_per_1000",
 }
 
 MAP_COORDS = re.compile(r"query=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)")
@@ -212,6 +214,9 @@ def build_houses(shortlist_rows, listings_rows, geocache=None, geocode=None):
             match = {k: "" for k in LISTINGS_FIELDS.values()}
 
         house = {k: (to_number(v) if k in NUMERIC else v) for k, v in rec.items()}
+        # Stable key for the star ratings: the Listing ID, or the address when
+        # the row has no match in Listings.
+        house["id"] = match["id"] or f"{a}|{rec['zip']}"
         house["url"] = safe_url(rec["url"]) or safe_url(match["_url"])
         house["sources"] = (
             [s.strip() for s in match["sources"].split(";") if s.strip()]
@@ -222,6 +227,8 @@ def build_houses(shortlist_rows, listings_rows, geocache=None, geocode=None):
         for key in ("style", "basement", "central_air", "heat", "school_district"):
             house[key] = match[key]
         house["county_report_url"] = safe_url(match["county_report_url"])
+        house["sold_date"] = match["sold_date"]
+        house["sold_price"] = to_number(match["sold_price"])
 
         lat = lon = None
         m = MAP_COORDS.search(match["_map"])
