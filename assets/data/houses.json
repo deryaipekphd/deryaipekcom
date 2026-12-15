@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:59:54Z",
+ "generated_at": "2026-12-15T16:22:50Z",
  "count": 197,
  "houses": [
   {
@@ -43,7 +43,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.206923120921,
-   "lon": -77.943090788169
+   "lon": -77.943090788169,
+   "status_since": ""
   },
   {
    "address": "39 Fair Street",
@@ -84,7 +85,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.209318891393,
-   "lon": -77.938515100633
+   "lon": -77.938515100633,
+   "status_since": ""
   },
   {
    "address": "2505 East Avenue",
@@ -122,7 +124,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.137790464259,
-   "lon": -77.539979086657
+   "lon": -77.539979086657,
+   "status_since": ""
   },
   {
    "address": "15 Highview Circle",
@@ -164,7 +167,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.200221869198,
-   "lon": -77.934455378143
+   "lon": -77.934455378143,
+   "status_since": ""
   },
   {
    "address": "39 Culver Road",
@@ -206,7 +210,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.13899266462,
-   "lon": -77.577731195525
+   "lon": -77.577731195525,
+   "status_since": ""
   },
   {
    "address": "375 Benton Street",
@@ -247,7 +252,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.138842175686,
-   "lon": -77.593711085666
+   "lon": -77.593711085666,
+   "status_since": ""
   },
   {
    "address": "12 Fairview Dr",
@@ -288,7 +294,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.200620786527,
-   "lon": -77.938045809985
+   "lon": -77.938045809985,
+   "status_since": ""
   },
   {
    "address": "23 Penview Drive",
@@ -327,7 +334,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.125011144831,
-   "lon": -77.509204886689
+   "lon": -77.509204886689,
+   "status_since": ""
   },
   {
    "address": "1014 S Goodman Street",
@@ -365,7 +373,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.134238781149,
-   "lon": -77.599115172813
+   "lon": -77.599115172813,
+   "status_since": ""
   },
   {
    "address": "350 University Ave APT 4",
@@ -403,7 +412,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.158416709219,
-   "lon": -77.59304225945
+   "lon": -77.59304225945,
+   "status_since": ""
   },
   {
    "address": "43 Adams Street",
@@ -442,7 +452,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.148545264515,
-   "lon": -77.613948884355
+   "lon": -77.613948884355,
+   "status_since": "2026-12-14"
   },
   {
    "address": "798 University Ave",
@@ -483,7 +494,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.154857270518,
-   "lon": -77.581301624495
+   "lon": -77.581301624495,
+   "status_since": ""
   },
   {
    "address": "358 Glide Street",
@@ -523,7 +535,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.158534803223,
-   "lon": -77.654040626067
+   "lon": -77.654040626067,
+   "status_since": ""
   },
   {
    "address": "93 Asbury Street",
@@ -563,7 +576,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.137898906554,
-   "lon": -77.59188888958
+   "lon": -77.59188888958,
+   "status_since": ""
   },
   {
    "address": "62 Waverly Place",
@@ -603,7 +617,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.150558554052,
-   "lon": -77.622126752976
+   "lon": -77.622126752976,
+   "status_since": ""
   },
   {
    "address": "1400 East Avenue #UN612",
@@ -642,7 +657,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.14822377437,
-   "lon": -77.566288316902
+   "lon": -77.566288316902,
+   "status_since": "2026-12-14"
   },
   {
    "address": "583 Humboldt Street",
@@ -682,7 +698,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.152968676574,
-   "lon": -77.552741544708
+   "lon": -77.552741544708,
+   "status_since": ""
   },
   {
    "address": "1 Denning Street",
@@ -721,7 +738,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.149353865108,
-   "lon": -77.602292930896
+   "lon": -77.602292930896,
+   "status_since": ""
   },
   {
    "address": "28 Fireside Drive",
@@ -762,7 +780,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.126025169749,
-   "lon": -77.54893697434
+   "lon": -77.54893697434,
+   "status_since": ""
   },
   {
    "address": "77 Marshall Street",
@@ -803,7 +822,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.150269415353,
-   "lon": -77.602440448124
+   "lon": -77.602440448124,
+   "status_since": ""
   },
   {
    "address": "30 Fountain Street",
@@ -842,7 +862,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.136860669539,
-   "lon": -77.592783653249
+   "lon": -77.592783653249,
+   "status_since": ""
   },
   {
    "address": "41 Pembroke Street",
@@ -883,7 +904,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.141461338239,
-   "lon": -77.589791525115
+   "lon": -77.589791525115,
+   "status_since": ""
   },
   {
    "address": "350 University Avenue",
@@ -921,7 +943,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.158416709219,
-   "lon": -77.59304225945
+   "lon": -77.59304225945,
+   "status_since": ""
   },
   {
    "address": "1058 S Clinton Avenue",
@@ -960,7 +983,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.137742854433,
-   "lon": -77.594376019132
+   "lon": -77.594376019132,
+   "status_since": ""
   },
   {
    "address": "1058 Clinton Ave",
@@ -998,7 +1022,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.137742854433,
-   "lon": -77.594376019132
+   "lon": -77.594376019132,
+   "status_since": ""
   },
   {
    "address": "1062 S Clinton Avenue",
@@ -1037,7 +1062,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.137621102882,
-   "lon": -77.594277384325
+   "lon": -77.594277384325,
+   "status_since": ""
   },
   {
    "address": "1400 East Avenue #UN613",
@@ -1076,7 +1102,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.14822377437,
-   "lon": -77.566288316902
+   "lon": -77.566288316902,
+   "status_since": ""
   },
   {
    "address": "9 Citrus Drive",
@@ -1116,7 +1143,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.171322797885,
-   "lon": -77.733775038728
+   "lon": -77.733775038728,
+   "status_since": ""
   },
   {
    "address": "316-318 Chili Avenue",
@@ -1154,7 +1182,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.14729671987,
-   "lon": -77.64531627851
+   "lon": -77.64531627851,
+   "status_since": ""
   },
   {
    "address": "316-318 Chili Ave #316",
@@ -1193,7 +1222,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.14729671987,
-   "lon": -77.64531627851
+   "lon": -77.64531627851,
+   "status_since": ""
   },
   {
    "address": "40 Circle",
@@ -1231,7 +1261,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.161269898366,
-   "lon": -77.585527527064
+   "lon": -77.585527527064,
+   "status_since": ""
   },
   {
    "address": "7 Norwood Street",
@@ -1271,7 +1302,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.156177106399,
-   "lon": -77.58016805649
+   "lon": -77.58016805649,
+   "status_since": ""
   },
   {
    "address": "16 Clifton Street",
@@ -1311,7 +1343,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.150647315798,
-   "lon": -77.625657300833
+   "lon": -77.625657300833,
+   "status_since": ""
   },
   {
    "address": "20 Hiawatha Trl",
@@ -1351,7 +1384,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.181249414489,
-   "lon": -77.758790737203
+   "lon": -77.758790737203,
+   "status_since": ""
   },
   {
    "address": "327 Kimberly Drive",
@@ -1392,7 +1426,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.136011186146,
-   "lon": -77.550400303092
+   "lon": -77.550400303092,
+   "status_since": ""
   },
   {
    "address": "144 Cornhill Place",
@@ -1433,7 +1468,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.147261161755,
-   "lon": -77.613268617752
+   "lon": -77.613268617752,
+   "status_since": ""
   },
   {
    "address": "23 Regina Drive",
@@ -1474,7 +1510,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.175872132991,
-   "lon": -77.719984410472
+   "lon": -77.719984410472,
+   "status_since": ""
   },
   {
    "address": "6 Beechcraft Drive",
@@ -1515,7 +1552,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.161373527002,
-   "lon": -77.689823023513
+   "lon": -77.689823023513,
+   "status_since": ""
   },
   {
    "address": "900 Panorama Trail",
@@ -1553,7 +1591,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.126542915008,
-   "lon": -77.493014784563
+   "lon": -77.493014784563,
+   "status_since": ""
   },
   {
    "address": "307 S Fitzhugh Street",
@@ -1591,7 +1630,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.145585200671,
-   "lon": -77.614321192919
+   "lon": -77.614321192919,
+   "status_since": ""
   },
   {
    "address": "105 Floverton Street",
@@ -1633,7 +1673,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.151572373813,
-   "lon": -77.555188479983
+   "lon": -77.555188479983,
+   "status_since": ""
   },
   {
    "address": "28 Audley Way",
@@ -1673,7 +1714,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.141133045306,
-   "lon": -77.533681830435
+   "lon": -77.533681830435,
+   "status_since": ""
   },
   {
    "address": "4 Sanford Place",
@@ -1712,7 +1754,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.140769716623,
-   "lon": -77.609105853522
+   "lon": -77.609105853522,
+   "status_since": ""
   },
   {
    "address": "216 Avery Street",
@@ -1750,7 +1793,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.169094767117,
-   "lon": -77.650032965227
+   "lon": -77.650032965227,
+   "status_since": ""
   },
   {
    "address": "1164 Genesee Park",
@@ -1788,7 +1832,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.13978250705,
-   "lon": -77.657994080341
+   "lon": -77.657994080341,
+   "status_since": ""
   },
   {
    "address": "13 Deepwood Drive",
@@ -1829,7 +1874,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.176125799384,
-   "lon": -77.716058651763
+   "lon": -77.716058651763,
+   "status_since": ""
   },
   {
    "address": "18 Benton Street",
@@ -1869,7 +1915,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.138769669011,
-   "lon": -77.602540918984
+   "lon": -77.602540918984,
+   "status_since": ""
   },
   {
    "address": "1157 Genesee Park Boulevard",
@@ -1908,7 +1955,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.139668703722,
-   "lon": -77.658169971829
+   "lon": -77.658169971829,
+   "status_since": ""
   },
   {
    "address": "229 Highland Parkway",
@@ -1949,7 +1997,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.133941343609,
-   "lon": -77.593044813109
+   "lon": -77.593044813109,
+   "status_since": ""
   },
   {
    "address": "19 Ezio Drive",
@@ -1989,7 +2038,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.165627904573,
-   "lon": -77.702853743772
+   "lon": -77.702853743772,
+   "status_since": ""
   },
   {
    "address": "2275 E Main St Street",
@@ -2028,7 +2078,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.159389380044,
-   "lon": -77.550277096297
+   "lon": -77.550277096297,
+   "status_since": ""
   },
   {
    "address": "121 Holloway Road",
@@ -2070,7 +2121,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.141031174793,
-   "lon": -77.531663251329
+   "lon": -77.531663251329,
+   "status_since": ""
   },
   {
    "address": "84 Jordache Lane",
@@ -2109,7 +2161,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.170207454745,
-   "lon": -77.754744908234
+   "lon": -77.754744908234,
+   "status_since": ""
   },
   {
    "address": "110 Canton Street",
@@ -2150,7 +2203,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.167872128528,
-   "lon": -77.652302436454
+   "lon": -77.652302436454,
+   "status_since": ""
   },
   {
    "address": "143 Floverton Street",
@@ -2191,7 +2245,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.152290194993,
-   "lon": -77.554795786405
+   "lon": -77.554795786405,
+   "status_since": ""
   },
   {
    "address": "83 Drexmore Rd",
@@ -2234,7 +2289,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.154646222663,
-   "lon": -77.554156773358
+   "lon": -77.554156773358,
+   "status_since": ""
   },
   {
    "address": "197 Wisconsin Street",
@@ -2274,7 +2330,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.160590155833,
-   "lon": -77.557807730239
+   "lon": -77.557807730239,
+   "status_since": ""
   },
   {
    "address": "145 Macbeth Street",
@@ -2317,7 +2374,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.161300974807,
-   "lon": -77.561320462923
+   "lon": -77.561320462923,
+   "status_since": ""
   },
   {
    "address": "49 Shadywood Drive",
@@ -2356,7 +2414,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.163133123533,
-   "lon": -77.701889314523
+   "lon": -77.701889314523,
+   "status_since": ""
   },
   {
    "address": "60 Rockingham Street",
@@ -2398,7 +2457,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.136443320799,
-   "lon": -77.605314159537
+   "lon": -77.605314159537,
+   "status_since": ""
   },
   {
    "address": "85 Lincoln Mills Road",
@@ -2437,7 +2497,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.121114098016,
-   "lon": -77.480519528032
+   "lon": -77.480519528032,
+   "status_since": ""
   },
   {
    "address": "511 Mckinley Street",
@@ -2475,7 +2536,8 @@
    "sold_date": "2026-11-02",
    "sold_price": 285000,
    "lat": 43.114479176455,
-   "lon": -77.497509175652
+   "lon": -77.497509175652,
+   "status_since": "2026-12-14"
   },
   {
    "address": "26 Meredith Avenue",
@@ -2513,7 +2575,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.131177314778,
-   "lon": -77.573507709588
+   "lon": -77.573507709588,
+   "status_since": ""
   },
   {
    "address": "98 Hampshire Drive",
@@ -2552,7 +2615,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.124699282899,
-   "lon": -77.55913684523
+   "lon": -77.55913684523,
+   "status_since": ""
   },
   {
    "address": "44 Mayberry Street",
@@ -2591,7 +2655,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.157285759338,
-   "lon": -77.569776610143
+   "lon": -77.569776610143,
+   "status_since": ""
   },
   {
    "address": "53 Elmore Drive",
@@ -2632,7 +2697,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.182052421618,
-   "lon": -77.732860267717
+   "lon": -77.732860267717,
+   "status_since": ""
   },
   {
    "address": "168 Woodstock Road",
@@ -2673,7 +2739,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.159998709901,
-   "lon": -77.551427413542
+   "lon": -77.551427413542,
+   "status_since": ""
   },
   {
    "address": "714 Otis Street",
@@ -2714,7 +2781,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.168767904721,
-   "lon": -77.658214213524
+   "lon": -77.658214213524,
+   "status_since": ""
   },
   {
    "address": "77 Cross Gates Road",
@@ -2756,7 +2824,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.179819429056,
-   "lon": -77.737754897382
+   "lon": -77.737754897382,
+   "status_since": ""
   },
   {
    "address": "443 Arnett Boulevard",
@@ -2794,7 +2863,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.14216732547,
-   "lon": -77.645357853306
+   "lon": -77.645357853306,
+   "status_since": ""
   },
   {
    "address": "604 Grant Street",
@@ -2832,7 +2902,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.113067140912,
-   "lon": -77.49542654875
+   "lon": -77.49542654875,
+   "status_since": ""
   },
   {
    "address": "88 De Mallie Street",
@@ -2871,7 +2942,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.155848244734,
-   "lon": -77.559378601328
+   "lon": -77.559378601328,
+   "status_since": ""
   },
   {
    "address": "104 Crouch St",
@@ -2912,7 +2984,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.157626974944,
-   "lon": -77.572670224911
+   "lon": -77.572670224911,
+   "status_since": ""
   },
   {
    "address": "519 Parsells Avenue",
@@ -2951,7 +3024,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.16583370714,
-   "lon": -77.564390265496
+   "lon": -77.564390265496,
+   "status_since": "2026-12-14"
   },
   {
    "address": "90 Caroline Drive",
@@ -2993,7 +3067,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.135493887349,
-   "lon": -77.672996524652
+   "lon": -77.672996524652,
+   "status_since": ""
   },
   {
    "address": "3762 Lake Rd N",
@@ -3031,7 +3106,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.231194758357,
-   "lon": -77.928983777691
+   "lon": -77.928983777691,
+   "status_since": ""
   },
   {
    "address": "92 Highland Avenue",
@@ -3072,7 +3148,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.130328404122,
-   "lon": -77.612019905778
+   "lon": -77.612019905778,
+   "status_since": ""
   },
   {
    "address": "128 Kencrest Drive",
@@ -3112,7 +3189,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.159904055535,
-   "lon": -77.683882435623
+   "lon": -77.683882435623,
+   "status_since": ""
   },
   {
    "address": "22 High Gate",
@@ -3151,7 +3229,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.168413953382,
-   "lon": -77.715675066788
+   "lon": -77.715675066788,
+   "status_since": ""
   },
   {
    "address": "30 Upton Avenue",
@@ -3190,7 +3269,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.194860950586,
-   "lon": -77.800790707333
+   "lon": -77.800790707333,
+   "status_since": ""
   },
   {
    "address": "559 Westfield Street",
@@ -3230,7 +3310,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.131436129047,
-   "lon": -77.655621312749
+   "lon": -77.655621312749,
+   "status_since": ""
   },
   {
    "address": "368 Farmington Road",
@@ -3268,7 +3349,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.165951055063,
-   "lon": -77.545155304489
+   "lon": -77.545155304489,
+   "status_since": ""
   },
   {
    "address": "55 Lattimore Road",
@@ -3307,7 +3389,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.118589215062,
-   "lon": -77.621512976043
+   "lon": -77.621512976043,
+   "status_since": ""
   },
   {
    "address": "67 Minnesota Street",
@@ -3347,7 +3430,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.157887877882,
-   "lon": -77.557614483344
+   "lon": -77.557614483344,
+   "status_since": ""
   },
   {
    "address": "653 Gillett Road",
@@ -3388,7 +3472,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.163243093731,
-   "lon": -77.77443701297
+   "lon": -77.77443701297,
+   "status_since": ""
   },
   {
    "address": "81 Landstone Terrace",
@@ -3430,7 +3515,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.168354506841,
-   "lon": -77.729896303488
+   "lon": -77.729896303488,
+   "status_since": ""
   },
   {
    "address": "182 McKinley Street",
@@ -3470,7 +3556,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.165514308431,
-   "lon": -77.557945683552
+   "lon": -77.557945683552,
+   "status_since": ""
   },
   {
    "address": "115 Lyman Street",
@@ -3512,7 +3599,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.215762927968,
-   "lon": -77.930058947338
+   "lon": -77.930058947338,
+   "status_since": ""
   },
   {
    "address": "54 Sonora Parkway",
@@ -3554,7 +3642,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.129160329255,
-   "lon": -77.573688221297
+   "lon": -77.573688221297,
+   "status_since": ""
   },
   {
    "address": "79 Markie Drive E",
@@ -3596,7 +3685,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.169333971585,
-   "lon": -77.719738377505
+   "lon": -77.719738377505,
+   "status_since": ""
   },
   {
    "address": "2 Silver Oak Drive",
@@ -3639,7 +3729,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.152037813524,
-   "lon": -77.71146414869
+   "lon": -77.71146414869,
+   "status_since": ""
   },
   {
    "address": "45 Brighton Park Park",
@@ -3679,7 +3770,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.118026428085,
-   "lon": -77.619986763231
+   "lon": -77.619986763231,
+   "status_since": ""
   },
   {
    "address": "22 Charter Circle",
@@ -3720,7 +3812,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.166601984875,
-   "lon": -77.709360457074
+   "lon": -77.709360457074,
+   "status_since": ""
   },
   {
    "address": "112 Auburn Avenue",
@@ -3762,7 +3855,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.175934833814,
-   "lon": -77.694389570364
+   "lon": -77.694389570364,
+   "status_since": ""
   },
   {
    "address": "99 Twin Oak Drive",
@@ -3804,7 +3898,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.160249106127,
-   "lon": -77.730969795314
+   "lon": -77.730969795314,
+   "status_since": ""
   },
   {
    "address": "310 Genesee Park Blvd Boulevard",
@@ -3842,7 +3937,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.126370300682,
-   "lon": -77.647768851351
+   "lon": -77.647768851351,
+   "status_since": ""
   },
   {
    "address": "3 Cloverwood Drive",
@@ -3884,7 +3980,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.218798364217,
-   "lon": -77.92086565306
+   "lon": -77.92086565306,
+   "status_since": ""
   },
   {
    "address": "32 Sugar Tree Circle",
@@ -3924,7 +4021,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.229542101842,
-   "lon": -77.923130130388
+   "lon": -77.923130130388,
+   "status_since": ""
   },
   {
    "address": "774 Grand Ave",
@@ -3962,7 +4060,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.164482068197,
-   "lon": -77.559599468603
+   "lon": -77.559599468603,
+   "status_since": ""
   },
   {
    "address": "29 Lancraft Street",
@@ -4003,7 +4102,8 @@
    "sold_date": "2026-12-08",
    "sold_price": 210000,
    "lat": 43.177701246966,
-   "lon": -77.559843587699
+   "lon": -77.559843587699,
+   "status_since": "2026-12-14"
   },
   {
    "address": "35 Queens Street",
@@ -4043,7 +4143,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.168513387643,
-   "lon": -77.560482305384
+   "lon": -77.560482305384,
+   "status_since": ""
   },
   {
    "address": "262 Colwick Road",
@@ -4084,7 +4185,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.152644646713,
-   "lon": -77.695512453214
+   "lon": -77.695512453214,
+   "status_since": ""
   },
   {
    "address": "7 Cyrus Way",
@@ -4125,7 +4227,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.218074098819,
-   "lon": -77.918477322452
+   "lon": -77.918477322452,
+   "status_since": ""
   },
   {
    "address": "1933 Penfield Rd Road",
@@ -4164,7 +4267,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.13123482948,
-   "lon": -77.465820228897
+   "lon": -77.465820228897,
+   "status_since": ""
   },
   {
    "address": "824 Seward Street",
@@ -4203,7 +4307,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.133500938032,
-   "lon": -77.634227617266
+   "lon": -77.634227617266,
+   "status_since": ""
   },
   {
    "address": "59 Westview Terrace",
@@ -4243,7 +4348,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.123797612595,
-   "lon": -77.616877741416
+   "lon": -77.616877741416,
+   "status_since": ""
   },
   {
    "address": "550 Wegman Road",
@@ -4283,7 +4389,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.160288310004,
-   "lon": -77.711423830327
+   "lon": -77.711423830327,
+   "status_since": ""
   },
   {
    "address": "84 Rustic Street",
@@ -4323,7 +4430,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.177531287819,
-   "lon": -77.577847842102
+   "lon": -77.577847842102,
+   "status_since": ""
   },
   {
    "address": "141 Ledgerock Lane",
@@ -4362,7 +4470,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.128697216536,
-   "lon": -77.554576356103
+   "lon": -77.554576356103,
+   "status_since": ""
   },
   {
    "address": "667 Laurelton Road",
@@ -4400,7 +4509,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.172643158168,
-   "lon": -77.545536213532
+   "lon": -77.545536213532,
+   "status_since": ""
   },
   {
    "address": "150 Spruce Avenue",
@@ -4440,7 +4550,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.128297728692,
-   "lon": -77.641464452475
+   "lon": -77.641464452475,
+   "status_since": ""
   },
   {
    "address": "99 Morncrest Drive",
@@ -4482,7 +4593,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.141020677814,
-   "lon": -77.67775299775
+   "lon": -77.67775299775,
+   "status_since": ""
   },
   {
    "address": "114 Glendale Park",
@@ -4522,7 +4634,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.176092712743,
-   "lon": -77.639019185778
+   "lon": -77.639019185778,
+   "status_since": ""
   },
   {
    "address": "229 East Avenue",
@@ -4564,7 +4677,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.110341307285,
-   "lon": -77.481775904077
+   "lon": -77.481775904077,
+   "status_since": ""
   },
   {
    "address": "98 Glendale Park",
@@ -4606,7 +4720,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.176101923491,
-   "lon": -77.637243781751
+   "lon": -77.637243781751,
+   "status_since": ""
   },
   {
    "address": "210 Doewood Lane",
@@ -4647,7 +4762,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.1800121,
-   "lon": -77.7344378
+   "lon": -77.7344378,
+   "status_since": ""
   },
   {
    "address": "45 Hinkley Lane",
@@ -4687,7 +4803,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.140906416708,
-   "lon": -77.720873819028
+   "lon": -77.720873819028,
+   "status_since": ""
   },
   {
    "address": "3 Ingram Drive",
@@ -4725,7 +4842,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.143171453811,
-   "lon": -77.675522756387
+   "lon": -77.675522756387,
+   "status_since": ""
   },
   {
    "address": "15 Currier Lane",
@@ -4766,7 +4884,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.139661051507,
-   "lon": -77.723295077623
+   "lon": -77.723295077623,
+   "status_since": ""
   },
   {
    "address": "2 Cheshire Lane",
@@ -4804,7 +4923,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.143378780582,
-   "lon": -77.675526185517
+   "lon": -77.675526185517,
+   "status_since": "2026-12-14"
   },
   {
    "address": "121 Windsorshire Dr",
@@ -4843,7 +4963,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.142813090917,
-   "lon": -77.75794626898
+   "lon": -77.75794626898,
+   "status_since": ""
   },
   {
    "address": "42 Springbrook Circle",
@@ -4882,7 +5003,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.161161566417,
-   "lon": -77.725616303707
+   "lon": -77.725616303707,
+   "status_since": ""
   },
   {
    "address": "142 Arrowhead Drive",
@@ -4922,7 +5044,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.135372816886,
-   "lon": -77.689446149708
+   "lon": -77.689446149708,
+   "status_since": ""
   },
   {
    "address": "83 Branchwood Lane",
@@ -4961,7 +5084,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.099417368784,
-   "lon": -77.576287247992
+   "lon": -77.576287247992,
+   "status_since": ""
   },
   {
    "address": "547 French Road",
@@ -5001,7 +5125,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.099064664436,
-   "lon": -77.572565686525
+   "lon": -77.572565686525,
+   "status_since": ""
   },
   {
    "address": "108 Spencer Road",
@@ -5041,7 +5166,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.169192933889,
-   "lon": -77.555550739336
+   "lon": -77.555550739336,
+   "status_since": ""
   },
   {
    "address": "50 Lac Kine Drive",
@@ -5082,7 +5208,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.117558174301,
-   "lon": -77.592475152891
+   "lon": -77.592475152891,
+   "status_since": ""
   },
   {
    "address": "168 Hickory Manor Drive",
@@ -5121,7 +5248,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.16916365904,
-   "lon": -77.723999748095
+   "lon": -77.723999748095,
+   "status_since": ""
   },
   {
    "address": "444 Waring Road",
@@ -5161,7 +5289,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.18649924249,
-   "lon": -77.569251449101
+   "lon": -77.569251449101,
+   "status_since": ""
   },
   {
    "address": "11 Seymour Road",
@@ -5202,7 +5331,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.18096968297,
-   "lon": -77.559910460977
+   "lon": -77.559910460977,
+   "status_since": "2026-12-14"
   },
   {
    "address": "2141 Baird Road",
@@ -5242,7 +5372,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.12907856801,
-   "lon": -77.464088711467
+   "lon": -77.464088711467,
+   "status_since": ""
   },
   {
    "address": "39 Laurelhurst Road",
@@ -5284,7 +5415,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.211579448094,
-   "lon": -77.708664107336
+   "lon": -77.708664107336,
+   "status_since": ""
   },
   {
    "address": "564 Hurstbourne Road",
@@ -5323,7 +5455,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.171187515622,
-   "lon": -77.543938495996
+   "lon": -77.543938495996,
+   "status_since": ""
   },
   {
    "address": "135 Doncaster Road",
@@ -5364,7 +5497,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.108667230125,
-   "lon": -77.629409736791
+   "lon": -77.629409736791,
+   "status_since": "2026-12-14"
   },
   {
    "address": "123 Schilling Ln",
@@ -5402,7 +5536,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.116774434724,
-   "lon": -77.599660803643
+   "lon": -77.599660803643,
+   "status_since": ""
   },
   {
    "address": "1939 N Goodman Street",
@@ -5442,7 +5577,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.191320540719,
-   "lon": -77.57659015469
+   "lon": -77.57659015469,
+   "status_since": ""
   },
   {
    "address": "32 Laurelhurst Road",
@@ -5482,7 +5618,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.211444169377,
-   "lon": -77.708507875124
+   "lon": -77.708507875124,
+   "status_since": ""
   },
   {
    "address": "145 Burrows Hills Drive",
@@ -5524,7 +5661,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.130060049553,
-   "lon": -77.510058391815
+   "lon": -77.510058391815,
+   "status_since": ""
   },
   {
    "address": "156 Falstaff Road",
@@ -5564,7 +5702,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.170059301438,
-   "lon": -77.554595625829
+   "lon": -77.554595625829,
+   "status_since": ""
   },
   {
    "address": "723 Salmon Creek Road",
@@ -5603,7 +5742,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.169877698257,
-   "lon": -77.899361140561
+   "lon": -77.899361140561,
+   "status_since": ""
   },
   {
    "address": "301 Selye Terrace",
@@ -5644,7 +5784,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.181690918447,
-   "lon": -77.640248030229
+   "lon": -77.640248030229,
+   "status_since": ""
   },
   {
    "address": "38 Twin Circle",
@@ -5683,7 +5824,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.129119881123,
-   "lon": -77.700720628934
+   "lon": -77.700720628934,
+   "status_since": ""
   },
   {
    "address": "91 Elmguard Street",
@@ -5723,7 +5865,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.203109604989,
-   "lon": -77.664079897544
+   "lon": -77.664079897544,
+   "status_since": ""
   },
   {
    "address": "122 Burben",
@@ -5762,7 +5905,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.127271522893,
-   "lon": -77.681476700113
+   "lon": -77.681476700113,
+   "status_since": ""
   },
   {
    "address": "30 Old Beahan Road",
@@ -5801,7 +5945,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.134515602823,
-   "lon": -77.685868677456
+   "lon": -77.685868677456,
+   "status_since": ""
   },
   {
    "address": "477 Culver Parkway",
@@ -5840,7 +5985,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.171788524648,
-   "lon": -77.546499842625
+   "lon": -77.546499842625,
+   "status_since": ""
   },
   {
    "address": "122 Burben Gates,",
@@ -5878,7 +6024,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.127271522893,
-   "lon": -77.681476700113
+   "lon": -77.681476700113,
+   "status_since": ""
   },
   {
    "address": "312 Chadlee Drive",
@@ -5917,7 +6064,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.238681830206,
-   "lon": -77.92214847945
+   "lon": -77.92214847945,
+   "status_since": ""
   },
   {
    "address": "528 Westchester Avenue",
@@ -5958,7 +6106,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.17341998328,
-   "lon": -77.549387322257
+   "lon": -77.549387322257,
+   "status_since": ""
   },
   {
    "address": "163 Vinton Road",
@@ -5997,7 +6146,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.199341761837,
-   "lon": -77.562782242184
+   "lon": -77.562782242184,
+   "status_since": ""
   },
   {
    "address": "104 Apollo Drive",
@@ -6037,7 +6187,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.205796771817,
-   "lon": -77.684478457039
+   "lon": -77.684478457039,
+   "status_since": ""
   },
   {
    "address": "869 Whitlock Road",
@@ -6077,7 +6228,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.193790874856,
-   "lon": -77.559589541622
+   "lon": -77.559589541622,
+   "status_since": ""
   },
   {
    "address": "34 Burt Street",
@@ -6117,7 +6269,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.190715319624,
-   "lon": -77.560385862884
+   "lon": -77.560385862884,
+   "status_since": ""
   },
   {
    "address": "210 Seymour Road",
@@ -6159,7 +6312,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.181787464109,
-   "lon": -77.554671818856
+   "lon": -77.554671818856,
+   "status_since": ""
   },
   {
    "address": "378 Cascade Place",
@@ -6200,7 +6354,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.191263794257,
-   "lon": -77.564731544023
+   "lon": -77.564731544023,
+   "status_since": ""
   },
   {
    "address": "113 Flower Dale Drive",
@@ -6242,7 +6397,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.212501086106,
-   "lon": -77.709559961444
+   "lon": -77.709559961444,
+   "status_since": ""
   },
   {
    "address": "54 Oak Hill Ter Terrace",
@@ -6284,7 +6440,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.116793255137,
-   "lon": -77.475659747439
+   "lon": -77.475659747439,
+   "status_since": ""
   },
   {
    "address": "8 Benedict Drive",
@@ -6322,7 +6479,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.118819869811,
-   "lon": -77.716284426996
+   "lon": -77.716284426996,
+   "status_since": ""
   },
   {
    "address": "15 Perinton Street",
@@ -6362,7 +6520,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.194227496457,
-   "lon": -77.656629609347
+   "lon": -77.656629609347,
+   "status_since": ""
   },
   {
    "address": "46 Astronaut Drive",
@@ -6400,7 +6559,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.190413535124,
-   "lon": -77.555273350436
+   "lon": -77.555273350436,
+   "status_since": ""
   },
   {
    "address": "1580 Manitou Road",
@@ -6440,7 +6600,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.227894975648,
-   "lon": -77.752205834818
+   "lon": -77.752205834818,
+   "status_since": ""
   },
   {
    "address": "114 Stanton Lane",
@@ -6480,7 +6641,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.199360719501,
-   "lon": -77.59247802886
+   "lon": -77.59247802886,
+   "status_since": "2026-12-14"
   },
   {
    "address": "160 Joanne Drive",
@@ -6518,7 +6680,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.209354753905,
-   "lon": -77.656223777994
+   "lon": -77.656223777994,
+   "status_since": ""
   },
   {
    "address": "160 Burben Way",
@@ -6558,7 +6721,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.126271551558,
-   "lon": -77.681460986543
+   "lon": -77.681460986543,
+   "status_since": ""
   },
   {
    "address": "190 Newton Rd",
@@ -6599,7 +6763,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.211549814236,
-   "lon": -77.680602188827
+   "lon": -77.680602188827,
+   "status_since": ""
   },
   {
    "address": "16 Brasser Drive",
@@ -6643,7 +6808,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.114972504751,
-   "lon": -77.746489444425
+   "lon": -77.746489444425,
+   "status_since": ""
   },
   {
    "address": "117 Willowen Drive",
@@ -6685,7 +6851,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.181650780565,
-   "lon": -77.537462014606
+   "lon": -77.537462014606,
+   "status_since": ""
   },
   {
    "address": "3284 Culver Road",
@@ -6725,7 +6892,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.208541892045,
-   "lon": -77.56124435916
+   "lon": -77.56124435916,
+   "status_since": ""
   },
   {
    "address": "1039 Weiland Road",
@@ -6766,7 +6934,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.194180964537,
-   "lon": -77.690809525541
+   "lon": -77.690809525541,
+   "status_since": ""
   },
   {
    "address": "173 Willow Avenue",
@@ -6806,7 +6975,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.195009957826,
-   "lon": -77.571193257664
+   "lon": -77.571193257664,
+   "status_since": ""
   },
   {
    "address": "50 Kentwood Drive",
@@ -6844,7 +7014,8 @@
    "sold_date": "2026-11-06",
    "sold_price": 290000,
    "lat": 43.196381293425,
-   "lon": -77.698753271795
+   "lon": -77.698753271795,
+   "status_since": "2026-12-14"
   },
   {
    "address": "333 Knapp Avenue",
@@ -6883,7 +7054,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.194439982482,
-   "lon": -77.573907649398
+   "lon": -77.573907649398,
+   "status_since": ""
   },
   {
    "address": "58 Flower Dale Cir",
@@ -6922,7 +7094,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.214856202631,
-   "lon": -77.71083563984
+   "lon": -77.71083563984,
+   "status_since": ""
   },
   {
    "address": "40 Flower Dale Circle",
@@ -6961,7 +7134,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.214470800631,
-   "lon": -77.710776503736
+   "lon": -77.710776503736,
+   "status_since": ""
   },
   {
    "address": "64 Ransford Avenue",
@@ -7001,7 +7175,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.200786818551,
-   "lon": -77.560119859466
+   "lon": -77.560119859466,
+   "status_since": ""
   },
   {
    "address": "95 Chasewood Circle",
@@ -7042,7 +7217,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.088446532652,
-   "lon": -77.572995167986
+   "lon": -77.572995167986,
+   "status_since": ""
   },
   {
    "address": "3439 Winton Road",
@@ -7080,7 +7256,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.082101585072,
-   "lon": -77.581969713947
+   "lon": -77.581969713947,
+   "status_since": ""
   },
   {
    "address": "150 Angelus Dr",
@@ -7120,7 +7297,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.199579199149,
-   "lon": -77.557892337942
+   "lon": -77.557892337942,
+   "status_since": ""
   },
   {
    "address": "9 Slate Drive",
@@ -7163,7 +7341,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.12287914301,
-   "lon": -77.807379756657
+   "lon": -77.807379756657,
+   "status_since": ""
   },
   {
    "address": "1175 Weiland Road",
@@ -7202,7 +7381,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.194215871283,
-   "lon": -77.694592686374
+   "lon": -77.694592686374,
+   "status_since": ""
   },
   {
    "address": "162 Simpson Road",
@@ -7241,7 +7421,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.200052183699,
-   "lon": -77.613694622923
+   "lon": -77.613694622923,
+   "status_since": ""
   },
   {
    "address": "157 Orland Road",
@@ -7281,7 +7462,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.208375552148,
-   "lon": -77.557535211892
+   "lon": -77.557535211892,
+   "status_since": ""
   },
   {
    "address": "345 Ransford Avenue",
@@ -7321,7 +7503,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.201436590931,
-   "lon": -77.553610291069
+   "lon": -77.553610291069,
+   "status_since": ""
   },
   {
    "address": "147 S Main Street",
@@ -7363,7 +7546,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.080325645831,
-   "lon": -77.52137807802
+   "lon": -77.52137807802,
+   "status_since": ""
   },
   {
    "address": "62 Larkwood Dr",
@@ -7404,7 +7588,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.196228048069,
-   "lon": -77.721633549415
+   "lon": -77.721633549415,
+   "status_since": ""
   },
   {
    "address": "2274 Titus Avenue",
@@ -7446,7 +7631,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.211802733925,
-   "lon": -77.553953207043
+   "lon": -77.553953207043,
+   "status_since": ""
   },
   {
    "address": "55 Sleepy Hollow",
@@ -7485,7 +7671,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.109701791444,
-   "lon": -77.746681185124
+   "lon": -77.746681185124,
+   "status_since": ""
   },
   {
    "address": "40 Sleepy Hollow",
@@ -7525,7 +7712,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.109794809325,
-   "lon": -77.746794846735
+   "lon": -77.746794846735,
+   "status_since": ""
   },
   {
    "address": "40 Sleepy Holw Rochester,",
@@ -7563,7 +7751,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.109794809325,
-   "lon": -77.746794846735
+   "lon": -77.746794846735,
+   "status_since": ""
   },
   {
    "address": "78 Truesdale Street",
@@ -7605,7 +7794,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.19563664704,
-   "lon": -77.654843369979
+   "lon": -77.654843369979,
+   "status_since": ""
   },
   {
    "address": "2662 Dewey Avenue",
@@ -7646,7 +7836,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.21743026635,
-   "lon": -77.641209098852
+   "lon": -77.641209098852,
+   "status_since": ""
   },
   {
    "address": "80 Stanridge Court",
@@ -7685,7 +7876,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.200479697773,
-   "lon": -77.59488225777
+   "lon": -77.59488225777,
+   "status_since": ""
   },
   {
    "address": "346 Kings Hwy S",
@@ -7727,7 +7919,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.206159478435,
-   "lon": -77.57846955858
+   "lon": -77.57846955858,
+   "status_since": ""
   },
   {
    "address": "2079 Maiden Ln Lane",
@@ -7767,7 +7960,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.223671911956,
-   "lon": -77.703894985003
+   "lon": -77.703894985003,
+   "status_since": ""
   },
   {
    "address": "65 Kennedy Circle",
@@ -7805,7 +7999,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.192769257868,
-   "lon": -77.548572003209
+   "lon": -77.548572003209,
+   "status_since": ""
   },
   {
    "address": "35 Burling Road",
@@ -7846,7 +8041,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.216379815836,
-   "lon": -77.64192252338
+   "lon": -77.64192252338,
+   "status_since": ""
   },
   {
    "address": "152 Chesterton Road",
@@ -7889,7 +8085,8 @@
    "sold_date": "",
    "sold_price": null,
    "lat": 43.213912663434,
-   "lon": -77.681863165212
+   "lon": -77.681863165212,
+   "status_since": ""
   }
  ]
 }

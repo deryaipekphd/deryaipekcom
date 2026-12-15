@@ -14,7 +14,10 @@ Each PATH is a saved get_values result, or a folder of them. Exactly these
 ranges are used (any end row, or none), and anything else is ignored:
     Shortlist!A1:T
     Listings!A1:F   Listings!G1:M   Listings!Z1:AG   Listings!AN1:AT
+    'MLS check'!A1:L
 When a folder holds several results for the same range, the newest is used.
+The MLS check result supplies the status dates. A run without it still works:
+the dates already in the data file are kept, and a warning is printed.
 
 Exits non-zero, writing nothing, if the data looks incomplete.
 """
@@ -26,7 +29,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from update_dashboard_data import build_houses, write_output  # noqa: E402
+from update_dashboard_data import (  # noqa: E402
+    add_status_dates, build_houses, load_previous, write_output,
+)
 
 OUTPUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "houses.json"
 NEEDED_SHORTLIST = ["Address", "Zip", "Price", "MLS status", "Commute total (min)"]
@@ -34,6 +39,7 @@ NEEDED_LISTINGS = ["Listing ID", "Source", "Address", "Zip", "Map", "URL",
                    "County report (sales history)"]
 WANTED = {("Shortlist", "A", "T"), ("Listings", "A", "F"), ("Listings", "G", "M"),
           ("Listings", "Z", "AG"), ("Listings", "AN", "AT")}
+OPTIONAL = {("MLS check", "A", "L")}
 RANGE = re.compile(r"^'?(?P<tab>[^'!]+)'?!(?P<first>[A-Z]+)1:(?P<last>[A-Z]+)\d*$")
 
 
@@ -69,7 +75,7 @@ def collect(paths: list[str]) -> dict[tuple, dict]:
             continue
         dump = read_dump(f)
         key = span(dump["range"]) if dump else None
-        if key not in WANTED or not dump["values"]:
+        if key not in WANTED | OPTIONAL or not dump["values"]:
             continue
         mtime = f.stat().st_mtime
         if key not in newest or mtime > newest[key][0]:
@@ -94,10 +100,12 @@ def main() -> None:
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     dumps = collect(sys.argv[1:])
-    shortlist, listing_chunks = None, []
+    shortlist, listing_chunks, mls = None, [], None
     for key, dump in sorted(dumps.items()):
         if key[0] == "Shortlist":
             shortlist = dump["values"]
+        elif key[0] == "MLS check":
+            mls = dump["values"]
         else:
             listing_chunks.append(dump["values"])
         print(f"using {dump['range']}: {len(dump['values']) - 1} rows")
@@ -121,12 +129,11 @@ def main() -> None:
         sys.exit(f"{len(no_coords)} of {len(houses)} houses have no coordinates, which "
                  f"suggests incomplete Listings data. Nothing written.")
 
-    previous = {}
-    if OUTPUT.exists():
-        try:
-            previous = {h.get("id"): h for h in json.loads(OUTPUT.read_text())["houses"]}
-        except (ValueError, KeyError):
-            previous = {}
+    previous = load_previous(OUTPUT)
+    if mls is None:
+        print("warning: no 'MLS check'!A1:L result, so status dates are carried over "
+              "from the existing data file and new ones are not added.")
+    add_status_dates(houses, mls, previous)
     current = {h["id"]: h for h in houses}
     added = [h["address"] for i, h in current.items() if i not in previous]
     removed = [h.get("address") for i, h in previous.items() if i not in current]

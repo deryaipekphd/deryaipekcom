@@ -111,6 +111,8 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 .tile .value { font-size: 26px; font-weight: 600; line-height: 1.2; }
 .tile .value small { font-size: 13px; font-weight: 400; color: var(--muted); }
 .tile .more { font-size: 11.5px; color: var(--muted); }
+.tile.wide { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 8px; }
+#list .sold { font-size: 12px; margin-top: 2px; color: var(--muted); }
 .snap-note { font-size: 11.5px; color: var(--muted); margin: 8px 0 0; }
 .snap-table { margin-top: 10px; }
 .snap-table > summary { cursor: pointer; font-size: 12px; color: var(--muted); }
@@ -135,6 +137,9 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 .chip { font: inherit; font-size: 12.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
 .chip:hover { border-color: var(--line-strong); }
 .chip[aria-pressed="true"] { background: var(--brand-soft); border-color: var(--brand); font-weight: 600; }
+.filters label.check { display: flex; align-items: flex-start; gap: 6px; margin: 8px 0 0; font: inherit; font-size: 12.5px; font-weight: 400; color: var(--muted); text-transform: none; letter-spacing: 0; cursor: pointer; }
+.filters label.check[hidden] { display: none; }
+.filters label.check input { width: auto; margin: 3px 0 0; }
 .chip .n { color: var(--muted); font-family: var(--font-mono); font-size: 11px; margin-left: 3px; }
 .chip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
 details.more { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 6px; }
@@ -192,8 +197,8 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
           <div id="hist"></div>
         </figure>
         <figure>
-          <figcaption>Days since listing</figcaption>
-          <p class="sub">Average, from the MLS on-market date to today</p>
+          <figcaption>Days since listing, and sold against list</figcaption>
+          <p class="sub">Average days from the MLS on-market date to today</p>
           <div class="tiles" id="tiles"></div>
           <p class="snap-note" id="dom-note"></p>
         </figure>
@@ -214,6 +219,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
 
         <span class="field-label" id="status-label">MLS status</span>
         <div class="chips" id="f-status" role="group" aria-labelledby="status-label"></div>
+        <label class="check" id="old-row" hidden><input type="checkbox" id="f-old"> <span id="old-label"></span></label>
 
         <div class="row">
           <div>
@@ -340,6 +346,39 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   }
   statusColor.byVar = (name) => { if (!colorCache[name]) colorCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim(); return colorCache[name]; };
   function statusLabel(s) { return /^closed$/i.test(s) ? "Closed (sold)" : s; }
+
+  /* ---------- dates, and the rule that retires finished listings ---------- */
+  function daysSince(text) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(text || "");
+    if (!m) return null;
+    const now = new Date();
+    const days = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(+m[1], +m[2] - 1, +m[3])) / 86400000);
+    return days >= 0 ? days : null;
+  }
+  // A closed house leaves the default view 30 days after it closed, an off-market one
+  // 14 days after it was first seen off market. A house with no such date stays.
+  const CLOSED_DAYS = 30, OFF_MARKET_DAYS = 14;
+  function isOld(h) {
+    const s = (h.mls_status || "").toLowerCase();
+    const closed = /closed|sold/.test(s);
+    if (!closed && !s.includes("off market")) return false;
+    const age = daysSince(closed ? h.sold_date || h.status_since : h.status_since);
+    return age != null && age > (closed ? CLOSED_DAYS : OFF_MARKET_DAYS);
+  }
+  const isClosed = (h) => /closed|sold/i.test(h.mls_status || "");
+  // Sold price against the list price in the sheet.
+  function soldVsList(h) {
+    if (!isClosed(h) || !h.sold_price || !h.price) return null;
+    return { diff: h.sold_price - h.price, pct: (100 * (h.sold_price - h.price)) / h.price };
+  }
+  const signed = (n, text) => (n > 0 ? "+" : n < 0 ? "−" : "") + text;
+  const signedMoney = (n) => signed(n, "$" + Math.abs(Math.round(n)).toLocaleString());
+  const signedPct = (n, digits) => signed(Math.abs(n) < 0.05 ? 0 : n, Math.abs(n).toFixed(digits == null ? 1 : digits) + "%");
+  function soldVsListText(h) {
+    const v = soldVsList(h);
+    if (!v) return "";
+    return v.diff === 0 ? "at list price" : `${signedMoney(v.diff)} (${signedPct(v.pct)}) ${v.diff > 0 ? "over" : "under"} list`;
+  }
   const STATUS_ORDER = ["active", "active under contract", "pending", "closed", "off market"];
   function statusRank(s) { const i = STATUS_ORDER.indexOf(s.toLowerCase()); return i < 0 ? STATUS_ORDER.length : i; }
 
@@ -555,13 +594,14 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     const links = [];
     if (h.url) links.push(`<a class="listing-link" href="${esc(h.url)}" target="_blank" rel="noopener">Full listing →</a>`);
     if (h.county_report_url) links.push(`<a class="listing-link" href="${esc(h.county_report_url)}" target="_blank" rel="noopener">County record →</a>`);
-    const sold = h.sold_price || h.sold_date ? row("Sold", [h.sold_price ? money(h.sold_price) : "", esc(h.sold_date)].filter(Boolean).join(" on ")) : "";
+    const sold = (h.sold_price || h.sold_date ? row("Sold", [h.sold_price ? money(h.sold_price) : "", esc(h.sold_date)].filter(Boolean).join(" on ")) : "")
+      + (soldVsList(h) ? row("Sold vs list", esc(soldVsListText(h))) : "");
     const el = document.createElement("div");
     el.innerHTML = `
       <strong>${esc(h.address)}</strong>${h.town ? ", " + esc(h.town) : ""} ${esc(h.zip)}
       <div class="stars-block"></div>
       <table class="panel-table">
-        ${row("Price", money(h.price))}
+        ${row(isClosed(h) ? "List price" : "Price", money(h.price))}
         ${row("On market since", val(h.on_market_date || h.first_seen))}
         ${row("MLS status", val(statusLabel(h.mls_status || "")))}
         ${sold}
@@ -601,7 +641,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
           ${money(h.price)} &middot;
           <span class="badge"><i style="background:${statusColor(h.mls_status)}"></i>${esc(statusLabel(h.mls_status || "?"))}</span>
           &middot; ${val(h.commute_total_min)} min combined
-        </div>${rateLine(h)}`;
+        </div>${soldVsList(h) ? `<div class="sold">Sold ${money(h.sold_price)} · ${esc(soldVsListText(h))}</div>` : ""}${rateLine(h)}`;
       li.addEventListener("click", () => {
         select(h._idx);
         const m = markerByIdx[h._idx];
@@ -614,7 +654,8 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
       });
       list.appendChild(li);
     });
-    $("status").textContent = `${items.length} of ${ALL.length} listings shown`;
+    const retired = $("f-old").checked ? 0 : ALL.filter(isOld).length;
+    $("status").textContent = `${items.length} of ${ALL.length} listings shown` + (retired ? ` · ${retired} older closed or off-market hidden` : "");
   }
 
   function renderMarkers(items) {
@@ -655,10 +696,14 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   };
 
   function filtersActive() {
-    return pickedStatuses.size > 0 || ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link"].some((id) => $(id).value !== "");
+    return pickedStatuses.size > 0 || $("f-old").checked || ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link"].some((id) => $(id).value !== "");
   }
 
-  function currentItems() {
+  // opts.anyStatus skips the status chips and the retirement rule: the sold-versus-list
+  // figure uses it, because it is about every closed house, old ones included.
+  function currentItems(opts) {
+    const anyStatus = !!(opts && opts.anyStatus);
+    const showOld = anyStatus || $("f-old").checked;
     const q = $("f-search").value.trim().toLowerCase();
     const maxPrice = parseFloat($("f-price").value);
     const minBeds = parseFloat($("f-beds").value);
@@ -673,7 +718,8 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
         const hay = `${h.address} ${h.town} ${h.zip} ${h.municipality} ${h.school_district}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
-      if (pickedStatuses.size && !pickedStatuses.has(h.mls_status || "")) return false;
+      if (!showOld && isOld(h)) return false;
+      if (!anyStatus && pickedStatuses.size && !pickedStatuses.has(h.mls_status || "")) return false;
       if (!isNaN(maxPrice) && (h.price == null || h.price > maxPrice)) return false;
       if (!isNaN(minBeds) && (h.beds == null || h.beds < minBeds)) return false;
       if (!isNaN(maxCommute) && (h.commute_total_min == null || h.commute_total_min > maxCommute)) return false;
@@ -692,7 +738,10 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     }).sort(SORTS[$("f-sort").value] || SORTS.sheet);
   }
 
+  let chipsShowOld = null;
   function applyFilters() {
+    const showOld = $("f-old").checked;
+    if (chipsShowOld !== showOld) { buildStatusChips(); chipsShowOld = showOld; }
     const items = currentItems();
     renderList(items);
     renderMarkers(items);
@@ -758,13 +807,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   }
   window.addEventListener("scroll", hideTip, true);
 
-  function daysListed(h) {
-    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(h.on_market_date || "");
-    if (!m) return null;
-    const now = new Date();
-    const days = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(+m[1], +m[2] - 1, +m[3])) / 86400000);
-    return days >= 0 ? days : null;
-  }
+  const daysListed = (h) => daysSince(h.on_market_date);
   const mean = (a) => a.reduce((t, x) => t + x, 0) / a.length;
   function median(a) { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
 
@@ -824,6 +867,24 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
       tiles.appendChild(tile);
       domRows.push({ g, days });
     });
+    /* sold against list: every closed house the other filters keep, old ones included */
+    const closed = currentItems({ anyStatus: true }).filter(soldVsList);
+    const soldTile = el("div", { class: "tile wide" });
+    const soldLabel = el("div", { class: "label" });
+    const soldSw = el("i"); soldSw.style.background = statusColor.byVar("--sold");
+    soldLabel.append(soldSw, document.createTextNode("Sold price compared with list price"));
+    soldTile.appendChild(soldLabel);
+    if (closed.length) {
+      const pcts = closed.map((h) => soldVsList(h).pct);
+      const value = el("div", { class: "value" }, signedPct(median(pcts), 0));
+      value.appendChild(el("small", {}, closed.length > 1 ? " median" : ""));
+      const lo = Math.min(...pcts), hi = Math.max(...pcts);
+      soldTile.append(value, el("div", { class: "more" }, `${plural(closed.length, "closed house")}` + (closed.length > 1 ? ` · from ${signedPct(lo, 0)} to ${signedPct(hi, 0)}` : "") + " · older ones included"));
+    } else {
+      soldTile.appendChild(el("div", { class: "more" }, "No closed house with a sold price yet."));
+    }
+    tiles.appendChild(soldTile);
+
     $("dom-note").textContent = "For a pending house this is time since it was listed, not time to an accepted offer: the sheet has no offer date."
       + (left ? ` ${plural(left, "house")} with no on-market date ${left === 1 ? "is" : "are"} left out.` : "");
 
@@ -848,6 +909,19 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
       t1.appendChild(tr);
     });
     box.appendChild(t1);
+    if (closed.length) {
+      const t3 = el("table");
+      t3.appendChild(el("caption", {}, "Closed houses: sold against list"));
+      const h3 = el("tr"); ["Address", "Closed", "List", "Sold", "Difference", "%"].forEach((x) => h3.appendChild(el("th", {}, x)));
+      t3.appendChild(h3);
+      [...closed].sort((a, b) => String(b.sold_date).localeCompare(String(a.sold_date))).forEach((h) => {
+        const v = soldVsList(h);
+        const tr = el("tr");
+        [h.address, h.sold_date || "—", money(h.price), money(h.sold_price), signedMoney(v.diff), signedPct(v.pct)].forEach((x) => tr.appendChild(el("td", {}, String(x))));
+        t3.appendChild(tr);
+      });
+      box.appendChild(t3);
+    }
     const bins = priceBins(items, groups);
     if (bins.length) {
       const t2 = el("table");
@@ -944,14 +1018,21 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   }).observe($("hist"));
   $("snapshot").addEventListener("toggle", () => { store.set("snapshot-open", $("snapshot").open); if ($("snapshot").open && ALL.length) renderSnapshot(snapItems); });
 
+  // Chips count the houses the retirement rule leaves in view, so a chip never promises more than it shows.
   function buildStatusChips() {
     const counts = {};
-    ALL.forEach((h) => { const s = h.mls_status || ""; counts[s] = (counts[s] || 0) + 1; });
+    const showOld = $("f-old").checked;
+    ALL.forEach((h) => { if (!showOld && isOld(h)) return; const s = h.mls_status || ""; counts[s] = (counts[s] || 0) + 1; });
+    [...pickedStatuses].forEach((s) => { if (!counts[s]) pickedStatuses.delete(s); });
+    const old = ALL.filter(isOld).length;
+    $("old-row").hidden = !old;
+    $("old-label").textContent = `Show ${old} older closed or off-market ${old === 1 ? "house" : "houses"} (closed over ${CLOSED_DAYS} days ago, off market over ${OFF_MARKET_DAYS})`;
     const box = $("f-status");
+    box.innerHTML = "";
     Object.keys(counts).sort((a, b) => statusRank(a) - statusRank(b) || a.localeCompare(b)).forEach((s) => {
       const b = document.createElement("button");
       b.type = "button"; b.className = "chip";
-      b.setAttribute("aria-pressed", "false");
+      b.setAttribute("aria-pressed", String(pickedStatuses.has(s)));
       b.innerHTML = `<i style="background:${statusColor(s)}"></i>${esc(statusLabel(s) || "No status")}<span class="n">${counts[s]}</span>`;
       b.addEventListener("click", () => {
         if (pickedStatuses.has(s)) pickedStatuses.delete(s); else pickedStatuses.add(s);
@@ -972,11 +1053,12 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     });
   }
 
-  ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link", "f-sort"].forEach((id) =>
+  ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link", "f-sort", "f-old"].forEach((id) =>
     $(id).addEventListener("input", applyFilters)
   );
   $("reset").addEventListener("click", () => {
     ["f-search", "f-price", "f-beds", "f-commute", "f-rated", "f-muni", "f-south", "f-link"].forEach((id) => { $(id).value = ""; });
+    $("f-old").checked = false;
     pickedStatuses.clear();
     document.querySelectorAll("#f-status .chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
     applyFilters();
@@ -1001,7 +1083,6 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     .then((payload) => {
       ALL = payload.houses.map((h, i) => ({ ...h, _idx: i, id: h.id || `${h.address}|${h.zip}` }));
       $("header-meta").textContent = `${payload.count} shortlisted · data refreshed ${new Date(payload.generated_at).toLocaleString()}`;
-      buildStatusChips();
       buildMunicipalities();
       applyFilters();
       return loadRatings();

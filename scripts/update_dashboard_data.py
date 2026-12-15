@@ -7,7 +7,8 @@ The Shortlist tab decides which houses appear. Each shortlisted row is joined
 to the Listings tab (by address + zip) to pick up what the Shortlist does not
 carry: coordinates (from the Map column), every source that reported the
 listing, lot size, year built, style, basement, central air, heat, school
-district and the county report link.
+district and the county report link. The MLS check tab adds the day each house
+entered its current status, and the sold date and price where Listings has none.
 
 Coordinates come from the sheet. The Census geocoder is only a fallback for a
 shortlisted row with no match or no coordinates in Listings, and its answers
@@ -20,6 +21,7 @@ Env vars:
   SHEET_ID                     - required. Spreadsheet ID.
   SHORTLIST_RANGE              - optional. Default "Shortlist!A1:T".
   LISTINGS_RANGE               - optional. Default "Listings!A1:AZ".
+  MLS_RANGE                    - optional. Default "'MLS check'!A1:L".
   OUTPUT_PATH                  - optional. Default "assets/data/houses.json".
   GEOCODE_CACHE_PATH           - optional. Default "assets/data/geocode-cache.json".
 """
@@ -250,6 +252,71 @@ def build_houses(shortlist_rows, listings_rows, geocache=None, geocode=None):
     return houses, unmatched, no_coords
 
 
+MLS_FIELDS = {
+    "Listing ID": "id",
+    "Address (as in Listings)": "address",
+    "Zip": "zip",
+    "Checked on": "checked_on",
+    "Close date (MLS)": "close_date",
+    "Close price (MLS)": "close_price",
+    "Status history": "history",
+}
+ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}")
+ENDED = re.compile(r"closed|sold|off market", re.I)
+
+
+def iso_date(text) -> str:
+    m = ISO_DATE.match((text or "").strip())
+    return m.group(0) if m else ""
+
+
+def add_status_dates(houses, mls_rows=None, previous=None) -> None:
+    """Adds "status_since" to each house, and fills a missing sold date and
+    price from the MLS check tab.
+
+    status_since is the day the house entered its current status: the last
+    entry for that status in the tab's "Status history" (written as
+    "YYYY-MM-DD: Status; ..."). A closed or off-market house with no history
+    falls back to its "Checked on" date. The page hides old closed and
+    off-market houses by this date, so once a date is known it is kept: if the
+    previous data file had the house in the same status with an earlier date,
+    that date stays. `previous` maps house id to the house from that file.
+    """
+    previous = previous or {}
+    by_key, by_id = {}, {}
+    for rec in table(mls_rows or [], MLS_FIELDS):
+        if rec["address"]:
+            by_key[(norm(rec["address"]), rec["zip"])] = rec
+        if rec["id"]:
+            by_id[rec["id"]] = rec
+    for house in houses:
+        row = by_key.get((norm(house["address"]), house["zip"])) or by_id.get(house["id"]) or {}
+        status = house.get("mls_status") or ""
+        if not house.get("sold_date"):
+            house["sold_date"] = iso_date(row.get("close_date"))
+        if house.get("sold_price") is None:
+            house["sold_price"] = to_number(row.get("close_price"))
+        since = ""
+        for entry in (row.get("history") or "").split(";"):
+            day, _, what = entry.strip().partition(":")
+            if iso_date(day) and norm(what) == norm(status):
+                since = iso_date(day)
+        if not since and ENDED.search(status):
+            since = iso_date(row.get("checked_on"))
+        before = previous.get(house["id"]) or {}
+        kept = before.get("status_since") or ""
+        if kept and before.get("mls_status") == status and (not since or kept < since):
+            since = kept
+        house["status_since"] = since
+
+
+def load_previous(output_path: Path) -> dict:
+    try:
+        return {h.get("id"): h for h in json.loads(output_path.read_text())["houses"]}
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
 def write_output(houses, output_path: Path) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(
@@ -291,7 +358,10 @@ def main() -> None:
     output_path = Path(os.environ.get("OUTPUT_PATH", "assets/data/houses.json"))
     cache_path = Path(os.environ.get("GEOCODE_CACHE_PATH", "assets/data/geocode-cache.json"))
 
-    shortlist_rows, listings_rows = fetch_ranges(sheet_id, [shortlist_range, listings_range])
+    mls_range = os.environ.get("MLS_RANGE", "'MLS check'!A1:L")
+    shortlist_rows, listings_rows, mls_rows = fetch_ranges(
+        sheet_id, [shortlist_range, listings_range, mls_range]
+    )
     print(f"Shortlist rows: {len(shortlist_rows) - 1}, Listings rows: {len(listings_rows) - 1}")
 
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
@@ -303,6 +373,7 @@ def main() -> None:
 
     if not houses:
         sys.exit("Shortlist came back empty; leaving the existing data file alone.")
+    add_status_dates(houses, mls_rows, load_previous(output_path))
     write_output(houses, output_path)
     print(f"Wrote {len(houses)} houses to {output_path}")
     if unmatched:
