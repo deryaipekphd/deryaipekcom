@@ -15,7 +15,7 @@
 :root {
   --paper: #f5f7f4; --surface: #ffffff; --ink: #18241e; --muted: #5b6a62; --line: #d5dcd6; --line-strong: #9aa8a0;
   --brand: #0b5a43; --brand-soft: #dcebe4;
-  --active: #0b5a43; --pending: #8a6400; --sold: #5b6a62; --other: #2b6cb0; --on-status: #ffffff; --star: #b7791f;
+  --active: #257de0; --pending: #f47230; --other: #00b894; --sold: #6b7570; --on-status: #ffffff; --warn-text: #8a6400; --star: #b7791f;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --font-node: "IBM Plex Sans Condensed", "IBM Plex Sans", "Arial Narrow", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -25,14 +25,14 @@
     color-scheme: dark;
     --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
     --brand: #6fd0ac; --brand-soft: #1f3a30;
-    --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815; --star: #f0c24a;
+    --active: #338ced; --pending: #e76624; --other: #00a888; --sold: #7d8a83; --on-status: #ffffff; --warn-text: #e6bd45; --star: #f0c24a;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #111815; --surface: #1a2420; --ink: #e7eeea; --muted: #9db0a6; --line: #2e3c35; --line-strong: #5d7067;
   --brand: #6fd0ac; --brand-soft: #1f3a30;
-  --active: #6fd0ac; --pending: #e6bd45; --sold: #9db0a6; --other: #6fa8e6; --on-status: #111815; --star: #f0c24a;
+  --active: #338ced; --pending: #e76624; --other: #00a888; --sold: #7d8a83; --on-status: #ffffff; --warn-text: #e6bd45; --star: #f0c24a;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -72,7 +72,8 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 #list .addr { font-weight: 600; font-size: 13.5px; }
 #list .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
-.badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; color: var(--on-status); font-family: var(--font-mono); }
+.badge { display: inline-block; padding: 0 7px 0 6px; border-radius: 10px; border: 1px solid var(--line); font-size: 11px; font-weight: 600; color: var(--ink); font-family: var(--font-mono); white-space: nowrap; }
+.badge i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
 .panel-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .panel-table td { padding: 3px 4px; vertical-align: top; }
 .panel-table td.k { color: var(--muted); width: 46%; font-family: var(--font-mono); font-size: 11.5px; }
@@ -81,6 +82,48 @@ header .meta { margin-top: 6px; font-family: var(--font-mono); font-size: 12px; 
 .leaflet-popup-tip { background: var(--surface); }
 .listing-link { display: inline-block; margin-top: 6px; font-weight: 600; color: var(--brand); }
 
+/* Market snapshot: three figures over the houses currently shown. */
+.snapshot { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.snapshot > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; font-size: 14px; }
+.snapshot > summary .line { font-weight: 400; color: var(--muted); font-size: 12.5px; margin-left: 8px; }
+.snap-body { padding: 0 14px 12px; }
+.snap-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 22px; }
+.snap-grid figure { margin: 0; min-width: 0; }
+.snap-grid figcaption { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.snap-grid .sub { font-size: 11.5px; color: var(--muted); margin: 0 0 10px; }
+.segbar { display: flex; gap: 2px; height: 28px; }
+.seg-part { min-width: 3px; border-radius: 4px; display: flex; align-items: center; overflow: visible; padding: 0; border: 0; cursor: default; font: inherit; }
+.seg-part span { padding: 0 6px; font-size: 12.5px; font-weight: 600; color: var(--on-status); white-space: nowrap; }
+.seg-part:hover, .seg-part:focus-visible { filter: brightness(1.12); }
+.seg-part:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.legend { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 12px; color: var(--muted); }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+#hist svg { display: block; width: 100%; overflow: visible; }
+#hist text { font-family: var(--font-body); font-size: 11px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+#hist .grid { stroke: var(--line); stroke-width: 1; }
+#hist .axis { stroke: var(--line-strong); stroke-width: 1; }
+#hist .hist-hit { fill: transparent; cursor: default; outline: none; }
+#hist g.col:hover rect.seg, #hist g.col:focus-within rect.seg { filter: brightness(1.12); }
+#hist g.col:focus-within .hist-hit { stroke: var(--ink); stroke-width: 1.5; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: end; }
+.tile .label { font-size: 12px; color: var(--muted); }
+.tile .label i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+.tile .value { font-size: 26px; font-weight: 600; line-height: 1.2; }
+.tile .value small { font-size: 13px; font-weight: 400; color: var(--muted); }
+.tile .more { font-size: 11.5px; color: var(--muted); }
+.snap-note { font-size: 11.5px; color: var(--muted); margin: 8px 0 0; }
+.snap-table { margin-top: 10px; }
+.snap-table > summary { cursor: pointer; font-size: 12px; color: var(--muted); }
+.snap-table .tables { display: flex; flex-wrap: wrap; gap: 8px 32px; overflow-x: auto; }
+.snap-table table { border-collapse: collapse; font-size: 12px; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.snap-table th, .snap-table td { text-align: right; padding: 2px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.snap-table th:first-child, .snap-table td:first-child { text-align: left; padding-left: 0; }
+.snap-table th { font-weight: 600; color: var(--muted); }
+.snap-table caption { text-align: left; font-weight: 600; padding-bottom: 2px; }
+#tip { position: fixed; z-index: 2000; pointer-events: none; background: var(--ink); color: var(--paper); border-radius: 6px; padding: 6px 9px; font-size: 12px; line-height: 1.45; max-width: 260px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+#tip b { font-size: 13px; }
+#tip .k { display: inline-block; width: 10px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+@media (max-width: 980px) { .snap-grid { grid-template-columns: 1fr; gap: 18px; } }
 @media (max-width: 760px) {
   .board { grid-template-columns: 1fr; grid-template-rows: 62vh auto; height: auto; }
   #map { grid-row: 1; height: 62vh; }
@@ -105,7 +148,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button[aria-pressed="true"] { background: var(--brand); color: var(--surface); font-weight: 600; }
 .rating-box .note { font-size: 11.5px; color: var(--muted); margin: 6px 0 0; }
-.rating-box .note.bad { color: var(--pending); }
+.rating-box .note.bad { color: var(--warn-text); }
 .unlock { display: flex; gap: 6px; margin-top: 8px; }
 .unlock[hidden] { display: none; }
 .unlock input { flex: 1; min-width: 0; padding: 5px 8px; font: inherit; font-size: 13px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; }
@@ -132,6 +175,35 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     <p>Shortlisted houses from the House Research tracker, mapped with filterable price, commute and attribute data. Commute figures are shown as minutes only — no home or workplace locations are plotted.</p>
     <div class="meta" id="header-meta"></div>
   </header>
+
+  <details class="snapshot" id="snapshot" open>
+    <summary>Market snapshot<span class="line" id="snap-line"></span></summary>
+    <div class="snap-body">
+      <div class="snap-grid">
+        <figure>
+          <figcaption>Status</figcaption>
+          <p class="sub" id="snap-sub"></p>
+          <div class="segbar" id="segbar" role="group" aria-label="Share of houses by status"></div>
+          <ul class="legend" id="seg-legend"></ul>
+        </figure>
+        <figure>
+          <figcaption>List price</figcaption>
+          <p class="sub">Houses per $10,000 of list price, stacked by status</p>
+          <div id="hist"></div>
+        </figure>
+        <figure>
+          <figcaption>Days since listing</figcaption>
+          <p class="sub">Average, from the MLS on-market date to today</p>
+          <div class="tiles" id="tiles"></div>
+          <p class="snap-note" id="dom-note"></p>
+        </figure>
+      </div>
+      <details class="snap-table">
+        <summary>Show these numbers as tables</summary>
+        <div class="tables" id="snap-tables"></div>
+      </details>
+    </div>
+  </details>
 
   <div class="board">
     <aside class="sidebar">
@@ -224,6 +296,8 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   </div>
 </div>
 
+<div id="tip" role="tooltip" hidden></div>
+
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
         crossorigin="anonymous"></script>
@@ -264,6 +338,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     if (!colorCache[name]) colorCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
     return colorCache[name];
   }
+  statusColor.byVar = (name) => { if (!colorCache[name]) colorCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim(); return colorCache[name]; };
   function statusLabel(s) { return /^closed$/i.test(s) ? "Closed (sold)" : s; }
   const STATUS_ORDER = ["active", "active under contract", "pending", "closed", "off market"];
   function statusRank(s) { const i = STATUS_ORDER.indexOf(s.toLowerCase()); return i < 0 ? STATUS_ORDER.length : i; }
@@ -524,7 +599,7 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
         <div class="addr">${esc(h.address)}</div>
         <div class="sub">
           ${money(h.price)} &middot;
-          <span class="badge" style="background:${statusColor(h.mls_status)}">${esc(statusLabel(h.mls_status || "?"))}</span>
+          <span class="badge"><i style="background:${statusColor(h.mls_status)}"></i>${esc(statusLabel(h.mls_status || "?"))}</span>
           &middot; ${val(h.commute_total_min)} min combined
         </div>${rateLine(h)}`;
       li.addEventListener("click", () => {
@@ -621,8 +696,253 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
     const items = currentItems();
     renderList(items);
     renderMarkers(items);
+    renderSnapshot(items);
     $("reset").hidden = !filtersActive();
   }
+
+  /* ---------- market snapshot ---------- */
+  // Four status groups, in stacking order. Colours are the same ones the pins use.
+  const GROUPS = [
+    { key: "--active", name: "Active" },
+    { key: "--pending", name: "Pending or under contract" },
+    { key: "--other", name: "Status unknown" },
+    { key: "--sold", name: "Closed or off market" },
+  ];
+  const BIN = 10000;
+  let snapItems = [];
+
+  function el(tag, attrs, text) {
+    const node = document.createElement(tag);
+    Object.entries(attrs || {}).forEach(([k, v]) => node.setAttribute(k, v));
+    if (text != null) node.textContent = text;
+    return node;
+  }
+  function svg(tag, attrs) {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    Object.entries(attrs || {}).forEach(([k, v]) => node.setAttribute(k, v));
+    return node;
+  }
+  const pct = (n, total) => (total ? Math.round((100 * n) / total) : 0) + "%";
+  const kPrice = (n) => "$" + Math.round(n / 1000) + "K";
+  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+  // One tooltip for every figure. rows: [{ color, label, value }]
+  function showTip(target, title, rows) {
+    const tip = $("tip");
+    tip.innerHTML = "";
+    tip.appendChild(el("b", {}, title));
+    (rows || []).forEach((r) => {
+      const line = el("div");
+      if (r.color) { const k = el("span", { class: "k" }); k.style.background = r.color; line.appendChild(k); }
+      line.appendChild(el("b", {}, r.value));
+      line.appendChild(document.createTextNode(" " + r.label));
+      tip.appendChild(line);
+    });
+    tip.hidden = false;
+    const box = target.getBoundingClientRect(), t = tip.getBoundingClientRect();
+    let left = box.left + box.width / 2 - t.width / 2;
+    left = Math.max(6, Math.min(left, window.innerWidth - t.width - 6));
+    let top = box.top - t.height - 8;
+    if (top < 6) top = box.bottom + 8;
+    tip.style.left = left + "px";
+    tip.style.top = top + "px";
+  }
+  function hideTip() { $("tip").hidden = true; }
+  function tipOn(node, title, rows) {
+    const show = () => showTip(node, title, rows());
+    node.addEventListener("pointerenter", show);
+    node.addEventListener("focus", show);
+    node.addEventListener("click", show);
+    node.addEventListener("pointerleave", hideTip);
+    node.addEventListener("blur", hideTip);
+  }
+  window.addEventListener("scroll", hideTip, true);
+
+  function daysListed(h) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(h.on_market_date || "");
+    if (!m) return null;
+    const now = new Date();
+    const days = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(+m[1], +m[2] - 1, +m[3])) / 86400000);
+    return days >= 0 ? days : null;
+  }
+  const mean = (a) => a.reduce((t, x) => t + x, 0) / a.length;
+  function median(a) { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
+
+  function legendInto(list, groups) {
+    list.innerHTML = "";
+    groups.forEach((g) => {
+      const li = el("li");
+      const sw = el("i"); sw.style.background = g.color;
+      li.append(sw, document.createTextNode(g.name));
+      list.appendChild(li);
+    });
+  }
+
+  function renderSnapshot(items) {
+    snapItems = items;
+    const total = items.length;
+    const groups = GROUPS.map((g) => ({ ...g, color: statusColor.byVar(g.key), houses: items.filter((h) => statusVar(h.mls_status) === g.key) }));
+    const shown = groups.filter((g) => g.houses.length);
+    $("snap-sub").textContent = total === ALL.length ? `Share of all ${plural(total, "house")}` : `Share of the ${total} of ${ALL.length} houses shown`;
+
+    /* status: one whole split into parts */
+    const bar = $("segbar");
+    bar.innerHTML = "";
+    shown.forEach((g) => {
+      const part = el("button", { type: "button", class: "seg-part", "aria-label": `${g.name}: ${plural(g.houses.length, "house")}, ${pct(g.houses.length, total)}` });
+      part.style.background = g.color;
+      part.style.flex = `${g.houses.length} 1 0`;
+      part.appendChild(el("span", {}, pct(g.houses.length, total)));
+      const byStatus = {};
+      g.houses.forEach((h) => { const s = statusLabel(h.mls_status || "No status"); byStatus[s] = (byStatus[s] || 0) + 1; });
+      tipOn(part, `${pct(g.houses.length, total)} ${g.name.toLowerCase()}`, () => Object.keys(byStatus).sort((a, b) => byStatus[b] - byStatus[a]).map((s) => ({ color: g.color, value: String(byStatus[s]), label: s })));
+      bar.appendChild(part);
+    });
+    // A share is printed only where it fits inside its block.
+    bar.querySelectorAll(".seg-part").forEach((part) => { const label = part.firstChild; label.hidden = label.offsetWidth > part.clientWidth; });
+    legendInto($("seg-legend"), shown);
+    if (!total) bar.appendChild(el("span", { class: "sub" }, "No houses match the filters."));
+
+    drawHistogram(items, groups);
+
+    /* days since listing: headline numbers, not a chart */
+    const tiles = $("tiles");
+    tiles.innerHTML = "";
+    let left = 0;
+    const domRows = [];
+    groups.slice(0, 2).forEach((g) => {
+      const days = g.houses.map(daysListed).filter((d) => d != null);
+      left += g.houses.length - days.length;
+      const tile = el("div", { class: "tile" });
+      const label = el("div", { class: "label" });
+      const sw = el("i"); sw.style.background = g.color;
+      label.append(sw, document.createTextNode(g.name));
+      const value = el("div", { class: "value" }, days.length ? String(Math.round(mean(days))) : "—");
+      if (days.length) value.appendChild(el("small", {}, " days"));
+      const more = el("div", { class: "more" }, days.length ? `median ${Math.round(median(days))} · ${plural(days.length, "house")}` : "no dated houses");
+      tile.append(label, value, more);
+      tiles.appendChild(tile);
+      domRows.push({ g, days });
+    });
+    $("dom-note").textContent = "For a pending house this is time since it was listed, not time to an accepted offer: the sheet has no offer date."
+      + (left ? ` ${plural(left, "house")} with no on-market date ${left === 1 ? "is" : "are"} left out.` : "");
+
+    /* summary line, visible while the section is folded */
+    const share = (i) => pct(groups[i].houses.length, total);
+    const activeDays = domRows[0].days;
+    $("snap-line").textContent = total
+      ? `${share(0)} active · ${share(1)} pending or under contract` + (activeDays.length ? ` · active houses listed ${Math.round(mean(activeDays))} days on average` : "")
+      : "no houses match the filters";
+
+    /* the same numbers as tables */
+    const box = $("snap-tables");
+    box.innerHTML = "";
+    const t1 = el("table");
+    t1.appendChild(el("caption", {}, "Status"));
+    const h1 = el("tr"); ["Status", "Houses", "Share", "Avg days listed", "Median"].forEach((x) => h1.appendChild(el("th", {}, x)));
+    t1.appendChild(h1);
+    groups.forEach((g) => {
+      const days = g.houses.map(daysListed).filter((d) => d != null);
+      const tr = el("tr");
+      [g.name, g.houses.length, pct(g.houses.length, total), days.length ? Math.round(mean(days)) : "—", days.length ? Math.round(median(days)) : "—"].forEach((x) => tr.appendChild(el("td", {}, String(x))));
+      t1.appendChild(tr);
+    });
+    box.appendChild(t1);
+    const bins = priceBins(items, groups);
+    if (bins.length) {
+      const t2 = el("table");
+      t2.appendChild(el("caption", {}, "List price"));
+      const h2 = el("tr"); ["Price", ...groups.map((g) => g.name), "All"].forEach((x) => h2.appendChild(el("th", {}, x)));
+      t2.appendChild(h2);
+      bins.forEach((b) => {
+        const tr = el("tr");
+        [`${kPrice(b.from)}–${kPrice(b.from + BIN)}`, ...b.counts, b.total].forEach((x) => tr.appendChild(el("td", {}, String(x))));
+        t2.appendChild(tr);
+      });
+      box.appendChild(t2);
+    }
+  }
+
+  function priceBins(items, groups) {
+    const priced = items.filter((h) => h.price != null);
+    if (!priced.length) return [];
+    const lo = Math.floor(Math.min(...priced.map((h) => h.price)) / BIN) * BIN;
+    const top = Math.max(...priced.map((h) => h.price));
+    const n = Math.max(1, Math.ceil((top - lo) / BIN));   // a price on the top edge joins the last bin
+    const bins = Array.from({ length: n }, (_, i) => ({ from: lo + i * BIN, counts: groups.map(() => 0), total: 0 }));
+    priced.forEach((h) => {
+      const b = bins[Math.min(n - 1, Math.floor((h.price - lo) / BIN))];
+      b.counts[groups.findIndex((g) => g.key === statusVar(h.mls_status))]++;
+      b.total++;
+    });
+    return bins;
+  }
+
+  function drawHistogram(items, groups) {
+    const host = $("hist");
+    host.innerHTML = "";
+    const bins = priceBins(items, groups);
+    if (!bins.length) { host.appendChild(el("p", { class: "sub" }, "No priced houses to show.")); return; }
+    const W = Math.max(240, host.clientWidth), H = 170;
+    const m = { top: 8, right: 6, bottom: 22, left: 26 };
+    const pw = W - m.left - m.right, ph = H - m.top - m.bottom;
+    const max = Math.max(...bins.map((b) => b.total));
+    const step = [1, 2, 5, 10, 20, 25, 50, 100, 200].find((s) => max / s <= 4) || 500;
+    const yMax = Math.ceil(max / step) * step;
+    const y = (v) => m.top + ph - (v / yMax) * ph;
+    const slot = pw / bins.length;
+    const bw = Math.max(3, Math.min(24, slot - 2));       // capped width, 2px of surface between neighbours
+    const root = svg("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Histogram of list prices, stacked by status. The same numbers are in the table below." });
+
+    for (let v = 0; v <= yMax; v += step) {
+      root.appendChild(svg("line", { class: v ? "grid" : "axis", x1: m.left, x2: W - m.right, y1: y(v), y2: y(v) }));
+      const t = svg("text", { x: m.left - 6, y: y(v) + 3.5, "text-anchor": "end" }); t.textContent = v; root.appendChild(t);
+    }
+    // price ticks on bin edges, thinned so the labels never touch
+    const every = Math.max(1, Math.ceil(48 / slot));
+    const edgeStep = [1, 5, 10, 20, 50].find((s) => s >= every) || 100;   // $10K, $50K, $100K... apart
+    for (let i = 0; i <= bins.length; i++) {
+      const edge = bins[0].from + i * BIN;
+      if ((edge / BIN) % edgeStep) continue;
+      const t = svg("text", { x: m.left + i * slot, y: H - 6, "text-anchor": i === 0 ? "start" : i === bins.length ? "end" : "middle" });
+      t.textContent = kPrice(edge); root.appendChild(t);
+    }
+
+    bins.forEach((b, i) => {
+      const col = svg("g", { class: "col" });
+      const x = m.left + i * slot + (slot - bw) / 2;
+      let base = 0;
+      const last = b.counts.reduce((acc, c, k) => (c ? k : acc), -1);
+      b.counts.forEach((c, k) => {
+        if (!c) return;
+        const y0 = y(base), y1 = y(base + c);
+        const gap = base ? 2 : 0;                           // surface gap above the segment below
+        const h = Math.max(1, y0 - y1 - gap);
+        const r = k === last ? Math.min(4, bw / 2, h) : 0;  // only the data end is rounded
+        const top = y0 - gap - h;
+        const d = `M${x},${top + h}V${top + r}Q${x},${top} ${x + r},${top}H${x + bw - r}Q${x + bw},${top} ${x + bw},${top + r}V${top + h}Z`;
+        const seg = svg("path", { class: "seg", d });
+        seg.style.fill = groups[k].color;
+        col.appendChild(seg);
+        base += c;
+      });
+      const range = `${kPrice(b.from)}–${kPrice(b.from + BIN)}`;
+      const hit = svg("rect", { class: "hist-hit", x: m.left + i * slot, y: m.top, width: slot, height: ph, tabindex: 0, role: "img",
+        "aria-label": `${range}: ${plural(b.total, "house")}` + groups.map((g, k) => (b.counts[k] ? `, ${b.counts[k]} ${g.name.toLowerCase()}` : "")).join("") });
+      tipOn(hit, `${range}: ${plural(b.total, "house")}`, () => groups.map((g, k) => ({ color: g.color, value: String(b.counts[k]), label: g.name })).filter((r) => r.value !== "0"));
+      col.appendChild(hit);
+      root.appendChild(col);
+    });
+    host.appendChild(root);
+  }
+
+  // The histogram is drawn to its container's width, so redraw when that changes.
+  let snapWidth = 0;
+  new ResizeObserver(() => {
+    const w = $("hist").clientWidth;
+    if (w && w !== snapWidth && ALL.length) { snapWidth = w; renderSnapshot(snapItems); }
+  }).observe($("hist"));
+  $("snapshot").addEventListener("toggle", () => { store.set("snapshot-open", $("snapshot").open); if ($("snapshot").open && ALL.length) renderSnapshot(snapItems); });
 
   function buildStatusChips() {
     const counts = {};
@@ -673,6 +993,8 @@ details.filters > summary { font-size: 13.5px; color: var(--ink); }
   /* ---------- start ---------- */
   // On a phone the list sits under the filters, so start with them folded away.
   if (window.matchMedia("(max-width: 760px)").matches) $("filters").open = false;
+  // The snapshot starts folded on a phone, where it would push the map off the screen; either way the choice is remembered.
+  $("snapshot").open = store.get("snapshot-open", !window.matchMedia("(max-width: 760px)").matches);
   renderRater();
   fetch(DATA_URL, { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
