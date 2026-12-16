@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:22:50Z",
+ "generated_at": "2026-12-16T13:59:55Z",
  "count": 197,
  "houses": [
   {
@@ -1617,7 +1617,8 @@
    "on_market_date": "",
    "id": "90e3a43c",
    "sources": [
-    "Keller Williams"
+    "Keller Williams",
+    "HUNT"
    ],
    "lot_acres": 0.05,
    "year_built": 1987,
@@ -2317,7 +2318,10 @@
    "sources": [
     "Keller Williams",
     "Homes.com",
-    "Redfin"
+    "Redfin",
+    "Howard Hanna",
+    "Zillow",
+    "HUNT"
    ],
    "lot_acres": 0.11,
    "year_built": 1833,
@@ -2949,7 +2953,7 @@
    "address": "104 Crouch St",
    "town": "Rochester",
    "zip": "14609",
-   "price": 169900,
+   "price": 284900,
    "beds": 2,
    "baths": 2,
    "sqft": 1265,
@@ -2971,7 +2975,8 @@
     "Homes.com",
     "Keller Williams",
     "Realtor.com",
-    "Redfin"
+    "Redfin",
+    "HUNT"
    ],
    "lot_acres": 0.09,
    "year_built": 1920,
@@ -7263,7 +7268,7 @@
    "address": "150 Angelus Dr",
    "town": "Rochester",
    "zip": "14622",
-   "price": 199000,
+   "price": 284900,
    "beds": 3,
    "baths": 3,
    "sqft": 1433,
@@ -7284,7 +7289,10 @@
    "sources": [
     "Zillow",
     "HUNT",
-    "Howard Hanna"
+    "Howard Hanna",
+    "homesearchupdate.com",
+    "Keller Williams",
+    "Realtor.com"
    ],
    "lot_acres": 0.25,
    "year_built": 1956,
