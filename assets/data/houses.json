@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:59:58Z",
+ "generated_at": "2026-12-18T13:59:52Z",
  "count": 203,
  "houses": [
   {
@@ -146,7 +146,7 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-08",
    "url": "https://www.kw.com/property/2189066168601078",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-08",
    "id": "db59fc84",
    "sources": [
@@ -168,7 +168,7 @@
    "sold_price": null,
    "lat": 43.200221869198,
    "lon": -77.934455378143,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "39 Culver Road",
@@ -679,7 +679,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-13",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-11-13",
    "id": "3921527a",
    "sources": [
@@ -699,7 +699,7 @@
    "sold_price": null,
    "lat": 43.152968676574,
    "lon": -77.552741544708,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "1 Denning Street",
@@ -1006,7 +1006,7 @@
    "first_seen": "2026-11-30",
    "url": "https://www.realtor.com/realestateandhomes-detail/1058-Clinton-Ave-S_Rochester_NY_14620_M33367-71042",
    "mls_status": "Active",
-   "on_market_date": "",
+   "on_market_date": "2026-11-30",
    "id": "14276482",
    "sources": [
     "Realtor.com"
@@ -1103,6 +1103,47 @@
    "sold_price": null,
    "lat": 43.14822377437,
    "lon": -77.566288316902,
+   "status_since": ""
+  },
+  {
+   "address": "2389 Spencerport Road",
+   "town": "Ogden",
+   "zip": "14559",
+   "price": 199900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1236,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 21,
+   "commute_eli_min": 28,
+   "commute_total_min": 49,
+   "south_facing": "Back",
+   "env_risk_score": 0,
+   "municipality": "Ogden (Town)",
+   "crime_rate_per_1000": 6.3,
+   "first_seen": "2026-12-17",
+   "url": "",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "bdc984ab",
+   "sources": [
+    "HUNT",
+    "Keller Williams",
+    "Realtor.com"
+   ],
+   "lot_acres": 0.37,
+   "year_built": 1955,
+   "style": "Ranch",
+   "basement": "Full",
+   "central_air": "No",
+   "heat": "Hot air",
+   "school_district": "Spencerport Central",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263889-10202000020290000000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.179587540307,
+   "lon": -77.757888937706,
    "status_since": ""
   },
   {
@@ -1406,7 +1447,7 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-11-09",
    "url": "https://matthewtole.howardhanna.com/property/327-kimberly-drive-rochester-ny-14610-360003235657?mlsname=RochesterNY&mlsnumber=R1727617",
-   "mls_status": "Active",
+   "mls_status": "Off market",
    "on_market_date": "2026-11-09",
    "id": "a172e58a",
    "sources": [
@@ -1427,7 +1468,7 @@
    "sold_price": null,
    "lat": 43.136011186146,
    "lon": -77.550400303092,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "144 Cornhill Place",
@@ -1613,8 +1654,8 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-14",
    "url": "https://www.kw.com/property/2191333874731506",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-14",
    "id": "90e3a43c",
    "sources": [
     "Keller Williams",
@@ -1632,7 +1673,7 @@
    "sold_price": null,
    "lat": 43.145585200671,
    "lon": -77.614321192919,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "105 Floverton Street",
@@ -2312,8 +2353,8 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-14",
    "url": "https://www.kw.com/property/2191407560546798",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-15",
    "id": "a8c88c49",
    "sources": [
     "Keller Williams",
@@ -2335,7 +2376,7 @@
    "sold_price": null,
    "lat": 43.160590155833,
    "lon": -77.557807730239,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "1 Avenue",
@@ -2356,11 +2397,12 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-12-16",
    "url": "https://www.kw.com/property/2191906552114366",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-16",
    "id": "10dc8a43",
    "sources": [
-    "Keller Williams"
+    "Keller Williams",
+    "Howard Hanna"
    ],
    "lot_acres": 0.44,
    "year_built": 1917,
@@ -2374,7 +2416,7 @@
    "sold_price": null,
    "lat": 43.1347549,
    "lon": -77.5769304,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "145 Macbeth Street",
@@ -2967,7 +3009,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-09",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Unresolved",
    "on_market_date": "2026-12-09",
    "id": "e3c9e435",
    "sources": [
@@ -2986,13 +3028,13 @@
    "sold_price": null,
    "lat": 43.155848244734,
    "lon": -77.559378601328,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "104 Crouch St",
    "town": "Rochester",
    "zip": "14609",
-   "price": 284900,
+   "price": 249900,
    "beds": 2,
    "baths": 2,
    "sqft": 1265,
@@ -3007,8 +3049,8 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-14",
    "url": "https://click.email.homes.com/?qs=ABp7ImQiOjUwOTAsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMa1rBUM2cJuUp4sbXNfCYrSwMZpmvNRfdsg0690-AghEToYn-Od7BQftndW3su24ropMSsr-iqYF7Z3a4DBm64QFEBkvrykmuiX7uAKo_XNQ3r",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-13",
    "id": "794bf8a0",
    "sources": [
     "Homes.com",
@@ -3029,7 +3071,7 @@
    "sold_price": null,
    "lat": 43.157626974944,
    "lon": -77.572670224911,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "519 Parsells Avenue",
@@ -3665,7 +3707,7 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-12-09",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-09",
    "id": "2ac74a6b",
    "sources": [
@@ -3687,7 +3729,7 @@
    "sold_price": null,
    "lat": 43.129160329255,
    "lon": -77.573688221297,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "79 Markie Drive E",
@@ -3751,8 +3793,8 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-12-15",
    "url": "https://matthewtole.howardhanna.com/property/2-silver-oak-drive-rochester-ny-14624-360004301331?mlsname=RochesterNY&mlsnumber=R1732641",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-14",
    "id": "46f3cca0",
    "sources": [
     "Howard Hanna",
@@ -3774,7 +3816,7 @@
    "sold_price": null,
    "lat": 43.152037813524,
    "lon": -77.71146414869,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "344 Ellison Street",
@@ -3795,13 +3837,14 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-16",
    "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-16",
    "id": "3a61981e",
    "sources": [
     "HUNT",
     "Keller Williams",
-    "Realtor.com"
+    "Realtor.com",
+    "Howard Hanna"
    ],
    "lot_acres": 0.11,
    "year_built": 1920,
@@ -3815,6 +3858,84 @@
    "sold_price": null,
    "lat": 43.175072075819,
    "lon": -77.571922175703,
+   "status_since": "2026-12-17"
+  },
+  {
+   "address": "27 Winter",
+   "town": "Ogden",
+   "zip": "14559",
+   "price": 269900,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1154,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 21,
+   "commute_eli_min": 32,
+   "commute_total_min": 53,
+   "south_facing": "Back",
+   "env_risk_score": 0,
+   "municipality": "Ogden (Town)",
+   "crime_rate_per_1000": 6.3,
+   "first_seen": "2026-12-17",
+   "url": "",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "56431116",
+   "sources": [
+    "HUNT"
+   ],
+   "lot_acres": 0,
+   "year_built": 1890,
+   "style": "Old style",
+   "basement": "Full",
+   "central_air": "No",
+   "heat": "Hot air",
+   "school_district": "Rochester",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10737000010270000000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.187206086928,
+   "lon": -77.780214212715,
+   "status_since": ""
+  },
+  {
+   "address": "27 Winter Rdg Spencerport,",
+   "town": "",
+   "zip": "14559",
+   "price": 269900,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1154,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 21,
+   "commute_eli_min": 32,
+   "commute_total_min": 53,
+   "south_facing": "Back",
+   "env_risk_score": 0,
+   "municipality": "Ogden (Town)",
+   "crime_rate_per_1000": 6.3,
+   "first_seen": "2026-12-17",
+   "url": "https://www.realtor.com/realestateandhomes-detail/27-Winter-Rdg_Spencerport_NY_14559_M34506-65302",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "5512bf09",
+   "sources": [
+    "Realtor.com"
+   ],
+   "lot_acres": null,
+   "year_built": null,
+   "style": "",
+   "basement": "",
+   "central_air": "",
+   "heat": "",
+   "school_district": "",
+   "county_report_url": "",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.187206086928,
+   "lon": -77.780214212715,
    "status_since": ""
   },
   {
@@ -4107,45 +4228,6 @@
    "sold_price": null,
    "lat": 43.229542101842,
    "lon": -77.923130130388,
-   "status_since": ""
-  },
-  {
-   "address": "774 Grand Ave",
-   "town": "Rochester",
-   "zip": "14609",
-   "price": 219000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1516,
-   "garage": "unverified",
-   "hoa": "unverified",
-   "commute_ipek_min": 41,
-   "commute_eli_min": 13,
-   "commute_total_min": 54,
-   "south_facing": "Front (corner lot)",
-   "env_risk_score": 1,
-   "municipality": "Rochester (City)",
-   "crime_rate_per_1000": 41.9,
-   "first_seen": "2026-11-04",
-   "url": "",
-   "mls_status": "Pending",
-   "on_market_date": "2026-10-22",
-   "id": "9f0cae5c",
-   "sources": [
-    "HUNT"
-   ],
-   "lot_acres": 0,
-   "year_built": 1920,
-   "style": "Old style",
-   "basement": "Full",
-   "central_air": "No",
-   "heat": "Hot air",
-   "school_district": "Rochester",
-   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10764000010640000000",
-   "sold_date": "",
-   "sold_price": null,
-   "lat": 43.164482068197,
-   "lon": -77.559599468603,
    "status_since": ""
   },
   {
@@ -4536,8 +4618,8 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-12-16",
    "url": "https://www.kw.com/property/2191985170777352",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-16",
    "id": "c8ef339f",
    "sources": [
     "Keller Williams",
@@ -4557,7 +4639,7 @@
    "sold_price": null,
    "lat": 43.139224309782,
    "lon": -77.734825516016,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "667 Laurelton Road",
@@ -4617,7 +4699,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-30",
    "url": "https://email.homesearchupdate.com/c/eJxMj7mO2zAQhp-G6mjwJrdgsYAjIE2KNVKkEobkyCKsKyTlJG8fKHGx3XyDf44v-aSZ4rJDz-2blM5aJrvJMz4mN44M0BjOFFPRvQXJg2Y2WcNEl70BVBiDCRrEwLlOhjmnA1HsgSv9tZUHFmpNiCrZEEb6EFG1ywJ57mY_tbZXIt-J6Ino6wRlW39e4rachFDiREQ_59ryeiei__7tx8eXrzci-g9uhdaWn-UWJ6wNCxE914ze9nJEpO9PXA88F8t-RkjDceRE5DUJE53WkjprFVXMSQqSIZXMOYxp1NIGIszRliHCskO-r0Rea06_B9j3Ia-1wdpeiQVTPhYir3gKvZp1O0rET0Nd8QvAJUCAP_P2RKLY_cyfol3z_747GctJ_23rkPIda-uaf53snl78DQAA__9paoc8",
-   "mls_status": "Active",
+   "mls_status": "Unresolved",
    "on_market_date": "2026-10-30",
    "id": "15aad514",
    "sources": [
@@ -4637,7 +4719,7 @@
    "sold_price": null,
    "lat": 43.128297728692,
    "lon": -77.641464452475,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "99 Morncrest Drive",
@@ -5356,8 +5438,8 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-16",
    "url": "https://www.kw.com/property/2191943352678902",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-16",
    "id": "89b13de4",
    "sources": [
     "Keller Williams",
@@ -5376,7 +5458,7 @@
    "sold_price": null,
    "lat": 43.228376391438,
    "lon": -77.927032405994,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "59 Burning Brush Drive",
@@ -5397,8 +5479,8 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-12-16",
    "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-16",
    "id": "7ca4368e",
    "sources": [
     "HUNT",
@@ -5417,7 +5499,7 @@
    "sold_price": null,
    "lat": 43.161687421767,
    "lon": -77.718581152984,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "444 Waring Road",
@@ -6569,6 +6651,48 @@
    "status_since": ""
   },
   {
+   "address": "437 Falstaff Road",
+   "town": "Irondequoit",
+   "zip": "14609",
+   "price": 219900,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1755,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 44,
+   "commute_eli_min": 13,
+   "commute_total_min": 57,
+   "south_facing": "Back",
+   "env_risk_score": 0,
+   "municipality": "Irondequoit (Town)",
+   "crime_rate_per_1000": 19.2,
+   "first_seen": "2026-12-18",
+   "url": "https://matthewtole.howardhanna.com/property/437-falstaff-road-rochester-ny-14609-360001701787?mlsname=RochesterNY&mlsnumber=R1733521",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "29e9e274",
+   "sources": [
+    "Howard Hanna",
+    "HUNT",
+    "Keller Williams",
+    "Realtor.com"
+   ],
+   "lot_acres": 0.13,
+   "year_built": 1946,
+   "style": "Cape cod",
+   "basement": "Full",
+   "central_air": "Yes",
+   "heat": "Hot air",
+   "school_district": "E Irondequoit Cent 1",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-10711000070270000000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.170201074971,
+   "lon": -77.546967648916,
+   "status_since": ""
+  },
+  {
    "address": "54 Oak Hill Ter Terrace",
    "town": "Perinton",
    "zip": "14526",
@@ -6998,7 +7122,7 @@
    "crime_rate_per_1000": 19.2,
    "first_seen": "2026-12-07",
    "url": "https://matthewtole.howardhanna.com/property/117-willowen-drive-irondequoit-ny-14609-551_r1731291?mlsname=RochesterNY&mlsnumber=R1731291",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-06",
    "id": "502cd205",
    "sources": [
@@ -7020,7 +7144,7 @@
    "sold_price": null,
    "lat": 43.181650780565,
    "lon": -77.537462014606,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "3284 Culver Road",
@@ -7184,46 +7308,6 @@
    "lat": 43.196381293425,
    "lon": -77.698753271795,
    "status_since": "2026-12-14"
-  },
-  {
-   "address": "333 Knapp Avenue",
-   "town": "Irondequoit",
-   "zip": "14609",
-   "price": 150000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1236,
-   "garage": "unverified",
-   "hoa": "unverified",
-   "commute_ipek_min": 42,
-   "commute_eli_min": 17,
-   "commute_total_min": 59,
-   "south_facing": "Side",
-   "env_risk_score": 0,
-   "municipality": "Irondequoit (Town)",
-   "crime_rate_per_1000": 19.2,
-   "first_seen": "2026-11-04",
-   "url": "",
-   "mls_status": "Pending",
-   "on_market_date": "2026-10-07",
-   "id": "b1404eda",
-   "sources": [
-    "HUNT",
-    "Keller Williams"
-   ],
-   "lot_acres": 0.07,
-   "year_built": 1992,
-   "style": "Colonial",
-   "basement": "Full",
-   "central_air": "No",
-   "heat": "Hot air",
-   "school_district": "E Irondequoit Cent 1",
-   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09237000020250000000",
-   "sold_date": "",
-   "sold_price": null,
-   "lat": 43.194439982482,
-   "lon": -77.573907649398,
-   "status_since": ""
   },
   {
    "address": "58 Flower Dale Cir",
@@ -7490,7 +7574,7 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-07",
    "url": "https://email.homesearchupdate.com/c/eJxMj7uu3CAQhp8Gd6yAwYALiigbS2lOcY5SpLK4DDZa34LxJnn7yMkWKb_RPzP_F21smeTQoOW6U0oxzk0zWS9bCF5ByzSIlDrmEkSthA-OoehSk63yXEXfMa6MgYFzo1NSxnQcjFREsgeu9OdWHlioVj7IqL1PdG91mm-Ly3Mz26nW_SDwiYieiP6YXNnWH7ewLRehK2Eiop_zUfM6EtF_e_v-_uXrBxH9O9fAtDRE9G9bqRP9POU5E9F39GN2Fem95CdeZ6Gf0cXhPHMkcI9CBdO2QI3WkkpmgDpgSIEZgyGmFrQnQp11GYJbdpfHlcD9yPHX4PZ9yOtR3VpfiQVjPhcCd7x0XsNjO0vA_5aaYhfnbt5593venkgkG6_8pdlU-7fdxVgu-ud6DDGPeNSm2tfL5mnFnwAAAP__XFmHoQ",
-   "mls_status": "Active",
+   "mls_status": "Unresolved",
    "on_market_date": "2026-11-28",
    "id": "c3a74df4",
    "sources": [
@@ -7513,7 +7597,7 @@
    "sold_price": null,
    "lat": 43.12287914301,
    "lon": -77.807379756657,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "1175 Weiland Road",
@@ -7534,7 +7618,7 @@
    "crime_rate_per_1000": 21.1,
    "first_seen": "2026-12-09",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-09",
    "id": "b84ea81c",
    "sources": [
@@ -7553,7 +7637,7 @@
    "sold_price": null,
    "lat": 43.194215871283,
    "lon": -77.694592686374,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "162 Simpson Road",
@@ -7593,47 +7677,6 @@
    "sold_price": null,
    "lat": 43.200052183699,
    "lon": -77.613694622923,
-   "status_since": ""
-  },
-  {
-   "address": "157 Orland Road",
-   "town": "Irondequoit",
-   "zip": "14622",
-   "price": 214900,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 1206,
-   "garage": "unverified",
-   "hoa": "unverified",
-   "commute_ipek_min": 44,
-   "commute_eli_min": 16,
-   "commute_total_min": 60,
-   "south_facing": "Back",
-   "env_risk_score": 0,
-   "municipality": "Irondequoit (Town)",
-   "crime_rate_per_1000": 19.2,
-   "first_seen": "2026-10-29",
-   "url": "",
-   "mls_status": "Pending",
-   "on_market_date": "2026-10-29",
-   "id": "61551a8a",
-   "sources": [
-    "HUNT",
-    "Realtor.com",
-    "Keller Williams"
-   ],
-   "lot_acres": 0.37,
-   "year_built": 1955,
-   "style": "Ranch",
-   "basement": "Full",
-   "central_air": "Yes",
-   "heat": "Hot air",
-   "school_district": "E Irondequoit Cent 1",
-   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-07714000040760000000",
-   "sold_date": "",
-   "sold_price": null,
-   "lat": 43.208375552148,
-   "lon": -77.557535211892,
    "status_since": ""
   },
   {
@@ -8192,7 +8235,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-11",
    "url": "https://matthewtole.howardhanna.com/property/35-burling-road-rochester-ny-14616-551_r1732405?mlsname=RochesterNY&mlsnumber=R1732405",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-10",
    "id": "cf5054e4",
    "sources": [
@@ -8213,7 +8256,7 @@
    "sold_price": null,
    "lat": 43.216379815836,
    "lon": -77.64192252338,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "152 Chesterton Road",
@@ -8234,7 +8277,7 @@
    "crime_rate_per_1000": 21.1,
    "first_seen": "2026-12-10",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Active Under Contract",
    "on_market_date": "2026-12-10",
    "id": "0f540ded",
    "sources": [
@@ -8257,46 +8300,7 @@
    "sold_price": null,
    "lat": 43.213912663434,
    "lon": -77.681863165212,
-   "status_since": ""
-  },
-  {
-   "address": "127 Willow Pond",
-   "town": "Penfield",
-   "zip": "14526",
-   "price": 299000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1682,
-   "garage": "unverified",
-   "hoa": "unverified",
-   "commute_ipek_min": 51,
-   "commute_eli_min": 9,
-   "commute_total_min": 60,
-   "south_facing": "Side",
-   "env_risk_score": 0,
-   "municipality": "Penfield (Town)",
-   "crime_rate_per_1000": 11,
-   "first_seen": "2026-12-16",
-   "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
-   "id": "652ef0d4",
-   "sources": [
-    "HUNT"
-   ],
-   "lot_acres": 0.26,
-   "year_built": 1980,
-   "style": "Cape cod",
-   "basement": "Full",
-   "central_air": "No",
-   "heat": "Hot air",
-   "school_district": "Penfield Central 1",
-   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=264200-13911000040140000000",
-   "sold_date": "",
-   "sold_price": null,
-   "lat": 43.126744561918,
-   "lon": -77.456716338775,
-   "status_since": ""
+   "status_since": "2026-12-17"
   },
   {
    "address": "127 Willow Pond Way",
@@ -8317,11 +8321,12 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-16",
    "url": "https://www.realtor.com/realestateandhomes-detail/127-Willow-Pond-Way_Penfield_NY_14526_M39561-34463",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-16",
    "id": "a88eebb1",
    "sources": [
-    "Realtor.com"
+    "Realtor.com",
+    "HUNT"
    ],
    "lot_acres": 0.26,
    "year_built": 1980,
@@ -8335,7 +8340,7 @@
    "sold_price": null,
    "lat": 43.126744561918,
    "lon": -77.456716338775,
-   "status_since": ""
+   "status_since": "2026-12-17"
   }
  ]
 }
