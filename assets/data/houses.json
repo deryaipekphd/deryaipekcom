@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:59:57Z",
+ "generated_at": "2026-12-20T13:59:44Z",
  "count": 202,
  "houses": [
   {
@@ -3073,7 +3073,7 @@
    "address": "104 Crouch St",
    "town": "Rochester",
    "zip": "14609",
-   "price": 249900,
+   "price": 219900,
    "beds": 2,
    "baths": 2,
    "sqft": 1265,
