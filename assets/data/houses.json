@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:59:42Z",
+ "generated_at": "2026-12-23T13:59:46Z",
  "count": 200,
  "houses": [
   {
@@ -21,7 +21,7 @@
    "crime_rate_per_1000": 4.5,
    "first_seen": "2026-12-08",
    "url": "https://matthewtole.howardhanna.com/property/40-centennial-avenue-sweden-ny-14420-551_r1731754?mlsname=RochesterNY&mlsnumber=R1731754",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-07",
    "id": "861af462",
    "sources": [
@@ -44,7 +44,7 @@
    "sold_price": null,
    "lat": 43.206923120921,
    "lon": -77.943090788169,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "39 Fair Street",
@@ -1125,8 +1125,8 @@
    "crime_rate_per_1000": 6.3,
    "first_seen": "2026-12-17",
    "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Pending",
+   "on_market_date": "2026-12-16",
    "id": "bdc984ab",
    "sources": [
     "HUNT",
@@ -1145,7 +1145,7 @@
    "sold_price": null,
    "lat": 43.179587540307,
    "lon": -77.757888937706,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "9 Citrus Drive",
@@ -1695,8 +1695,8 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-12-22",
    "url": "https://matthewtole.howardhanna.com/property/127-valley-road-rochester-ny-14618-360004270016?mlsname=RochesterNY&mlsnumber=R1733813",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-21",
    "id": "45213fca",
    "sources": [
     "Howard Hanna",
@@ -1716,7 +1716,7 @@
    "sold_price": null,
    "lat": 43.126347831951,
    "lon": -77.552374540885,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "127 Valley Road",
@@ -1737,8 +1737,8 @@
    "crime_rate_per_1000": 23.2,
    "first_seen": "2026-12-21",
    "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-21",
    "id": "86f91eb1",
    "sources": [
     "HUNT"
@@ -1755,7 +1755,7 @@
    "sold_price": null,
    "lat": 43.126347831951,
    "lon": -77.552374540885,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "105 Floverton Street",
@@ -2269,7 +2269,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-09",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-12-09",
    "id": "b9fde6db",
    "sources": [
@@ -2290,7 +2290,7 @@
    "sold_price": null,
    "lat": 43.167872128528,
    "lon": -77.652302436454,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "143 Floverton Street",
@@ -2481,7 +2481,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-10-28",
    "url": "",
-   "mls_status": "Active Under Contract",
+   "mls_status": "Active",
    "on_market_date": "2026-09-18",
    "id": "92f8b0bd",
    "sources": [
@@ -2500,7 +2500,7 @@
    "sold_price": null,
    "lat": 43.13978250705,
    "lon": -77.657994080341,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "145 Macbeth Street",
@@ -2565,7 +2565,7 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-10-29",
    "url": "",
-   "mls_status": "Pending",
+   "mls_status": "Closed",
    "on_market_date": "2026-09-08",
    "id": "6a03f6a7",
    "sources": [
@@ -2580,11 +2580,11 @@
    "heat": "Hot air",
    "school_district": "Gates Chili Centl 1",
    "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-10417000040110000000",
-   "sold_date": "",
-   "sold_price": null,
+   "sold_date": "2026-12-15",
+   "sold_price": 250000,
    "lat": 43.163133123533,
    "lon": -77.701889314523,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "60 Rockingham Street",
@@ -3015,7 +3015,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-29",
    "url": "https://matthewtole.howardhanna.com/property/443-arnett-boulevard-rochester-ny-14619-360004274008?mlsname=RochesterNY&mlsnumber=R1729760",
-   "mls_status": "Active Under Contract",
+   "mls_status": "Pending",
    "on_market_date": "2026-11-18",
    "id": "0d952a33",
    "sources": [
@@ -3033,7 +3033,7 @@
    "sold_price": null,
    "lat": 43.14216732547,
    "lon": -77.645357853306,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "604 Grant Street",
@@ -3118,7 +3118,7 @@
    "address": "104 Crouch St",
    "town": "Rochester",
    "zip": "14609",
-   "price": 219900,
+   "price": 275000,
    "beds": 2,
    "baths": 2,
    "sqft": 1265,
@@ -3585,7 +3585,7 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-11-14",
    "url": "https://matthewtole.howardhanna.com/property/81-landstone-terrace-rochester-ny-14606-360003216428?mlsname=RochesterNY&mlsnumber=R1728819",
-   "mls_status": "Active",
+   "mls_status": "Pending",
    "on_market_date": "2026-11-13",
    "id": "523be411",
    "sources": [
@@ -3607,7 +3607,7 @@
    "sold_price": null,
    "lat": 43.168354506841,
    "lon": -77.729896303488,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "182 McKinley Street",
@@ -3755,7 +3755,7 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-12-12",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Off market",
    "on_market_date": "2026-09-11",
    "id": "1feab84d",
    "sources": [
@@ -3777,7 +3777,7 @@
    "sold_price": null,
    "lat": 43.169333971585,
    "lon": -77.719738377505,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "2 Silver Oak Drive",
@@ -3884,8 +3884,8 @@
    "crime_rate_per_1000": 6.3,
    "first_seen": "2026-12-17",
    "url": "",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-15",
    "id": "56431116",
    "sources": [
     "HUNT"
@@ -3902,7 +3902,7 @@
    "sold_price": null,
    "lat": 43.187206086928,
    "lon": -77.780214212715,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "27 Winter Rdg Spencerport,",
@@ -3923,8 +3923,8 @@
    "crime_rate_per_1000": 6.3,
    "first_seen": "2026-12-17",
    "url": "https://www.realtor.com/realestateandhomes-detail/27-Winter-Rdg_Spencerport_NY_14559_M34506-65302",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-15",
    "id": "5512bf09",
    "sources": [
     "Realtor.com"
@@ -3941,6 +3941,45 @@
    "sold_price": null,
    "lat": 43.187206086928,
    "lon": -77.780214212715,
+   "status_since": "2026-12-22"
+  },
+  {
+   "address": "249 Parkway",
+   "town": "Rochester",
+   "zip": "14608",
+   "price": 159900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1286,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 34,
+   "commute_eli_min": 19,
+   "commute_total_min": 53,
+   "south_facing": "Side",
+   "env_risk_score": 3,
+   "municipality": "Rochester (City)",
+   "crime_rate_per_1000": 41.9,
+   "first_seen": "2026-12-23",
+   "url": "https://matthewtole.howardhanna.com/property/249-parkway-rochester-ny-14608-360003224949?mlsname=RochesterNY&mlsnumber=R1721458",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "300e8ff5",
+   "sources": [
+    "Howard Hanna"
+   ],
+   "lot_acres": 0,
+   "year_built": 1925,
+   "style": "Old style",
+   "basement": "Full",
+   "central_air": "No",
+   "heat": "Hot air",
+   "school_district": "Rochester",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-10559000010020000000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.168865282045,
+   "lon": -77.634113537529,
    "status_since": ""
   },
   {
@@ -4296,7 +4335,7 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-11-11",
    "url": "",
-   "mls_status": "Active Under Contract",
+   "mls_status": "Pending",
    "on_market_date": "2026-11-11",
    "id": "84ef8df3",
    "sources": [
@@ -4317,7 +4356,7 @@
    "sold_price": null,
    "lat": 43.152644646713,
    "lon": -77.695512453214,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "7 Cyrus Way",
@@ -4420,7 +4459,7 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-11-17",
    "url": "",
-   "mls_status": "Active",
+   "mls_status": "Unresolved",
    "on_market_date": "2026-11-17",
    "id": "d466144d",
    "sources": [
@@ -4439,7 +4478,7 @@
    "sold_price": null,
    "lat": 43.133500938032,
    "lon": -77.634227617266,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "59 Westview Terrace",
@@ -4919,7 +4958,7 @@
    "crime_rate_per_1000": 31.8,
    "first_seen": "2026-11-04",
    "url": "",
-   "mls_status": "Active Under Contract",
+   "mls_status": "Pending",
    "on_market_date": "2026-11-04",
    "id": "9b032891",
    "sources": [
@@ -4939,7 +4978,7 @@
    "sold_price": null,
    "lat": 43.140906416708,
    "lon": -77.720873819028,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "3 Ingram Drive",
@@ -6021,7 +6060,7 @@
    "crime_rate_per_1000": 21.1,
    "first_seen": "2026-11-18",
    "url": "https://email.homesearchupdate.com/c/eJxMjz2P3CAQhn8N7lgBg8EuKCLtWUqT4k4pUlnAjNfo_BXAl8u_j5xskW6e0TsfDzpshZbQkJO2b4XqQUIzOwiope6MgmlC4bWSnsBiC2LCPljVJGf8hFMP0fYU1Chli0YYYydkWrzTxn_t-Z0ytyZEjTaEiR9zFz9vq09Ls7i51qMw-MLUwNRQZp_37ect7utF5HOcmRqWVGraHkwN37_9eH35-sbU8Cqt6qE3V7nHmUqlzNTQS_6yrI_TZ-RvNRPVazMMC3kczzMhgzsqE7u2Bd5Zq7kWHXAPgjiIrqOIUws2MGXOuo7Rr4dPj43BvST8HP1xjGkr1W_1mVgJ07kyuNNl9GyW_cyR_htqslu9vwUf_O9l_yCmxePKX6ZNdX-_u5jyRf90y4jpQaU21T1PNh9O_QkAAP__H7CJMw",
-   "mls_status": "Active",
+   "mls_status": "Unresolved",
    "on_market_date": "2026-11-18",
    "id": "7475ef4d",
    "sources": [
@@ -6041,7 +6080,7 @@
    "sold_price": null,
    "lat": 43.203109604989,
    "lon": -77.664079897544,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "122 Burben",
@@ -6303,8 +6342,8 @@
    "crime_rate_per_1000": 41.9,
    "first_seen": "2026-12-22",
    "url": "https://matthewtole.howardhanna.com/property/60-norran-drive-rochester-ny-14609-360003234510?mlsname=BuffaloNY&mlsnumber=B1733388",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-21",
    "id": "8c501ac1",
    "sources": [
     "Howard Hanna",
@@ -6324,7 +6363,7 @@
    "sold_price": null,
    "lat": 43.183358753011,
    "lon": -77.577896661609,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "163 Vinton Road",
@@ -6449,49 +6488,6 @@
    "status_since": ""
   },
   {
-   "address": "210 Seymour Road",
-   "town": "Irondequoit",
-   "zip": "14609",
-   "price": 249900,
-   "beds": 3,
-   "baths": 1.5,
-   "sqft": 1530,
-   "garage": "unverified",
-   "hoa": "unverified",
-   "commute_ipek_min": 43,
-   "commute_eli_min": 14,
-   "commute_total_min": 57,
-   "south_facing": "Front",
-   "env_risk_score": 0,
-   "municipality": "Irondequoit (Town)",
-   "crime_rate_per_1000": 19.2,
-   "first_seen": "2026-11-10",
-   "url": "https://matthewtole.howardhanna.com/property/210-seymour-road-rochester-ny-14609-360001698974?mlsname=RochesterNY&mlsnumber=R1727852",
-   "mls_status": "Pending",
-   "on_market_date": "2026-11-10",
-   "id": "4777ef88",
-   "sources": [
-    "Howard Hanna",
-    "Keller Williams",
-    "HUNT",
-    "Zillow",
-    "homesearchupdate.com"
-   ],
-   "lot_acres": 0.23,
-   "year_built": 1929,
-   "style": "Old style",
-   "basement": "Full",
-   "central_air": "No",
-   "heat": "Hot wtr/stm",
-   "school_district": "E Irondequoit Cent 1",
-   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=263400-09219000010731000000",
-   "sold_date": "",
-   "sold_price": null,
-   "lat": 43.181787464109,
-   "lon": -77.554671818856,
-   "status_since": ""
-  },
-  {
    "address": "378 Cascade Place",
    "town": "Irondequoit",
    "zip": "14609",
@@ -6595,8 +6591,8 @@
    "crime_rate_per_1000": 19.2,
    "first_seen": "2026-12-18",
    "url": "https://matthewtole.howardhanna.com/property/437-falstaff-road-rochester-ny-14609-360001701787?mlsname=RochesterNY&mlsnumber=R1733521",
-   "mls_status": "not checked yet",
-   "on_market_date": "",
+   "mls_status": "Active",
+   "on_market_date": "2026-12-17",
    "id": "29e9e274",
    "sources": [
     "Howard Hanna",
@@ -6616,7 +6612,7 @@
    "sold_price": null,
    "lat": 43.170201074971,
    "lon": -77.546967648916,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "54 Oak Hill Ter Terrace",
@@ -6964,7 +6960,7 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-12-05",
    "url": "https://matthewtole.howardhanna.com/property/16-brasser-drive-chili-ny-14624-551_r1730969?mlsname=RochesterNY&mlsnumber=R1730969",
-   "mls_status": "Active",
+   "mls_status": "Off market",
    "on_market_date": "2026-12-04",
    "id": "ae54a58e",
    "sources": [
@@ -6988,7 +6984,7 @@
    "sold_price": null,
    "lat": 43.114972504751,
    "lon": -77.746489444425,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "117 Willowen Drive",
@@ -7626,7 +7622,7 @@
    "crime_rate_per_1000": 11,
    "first_seen": "2026-11-03",
    "url": "https://matthewtole.howardhanna.com/property/147-south-main-street-pittsford-ny-14534-360000763603?mlsname=RochesterNY&mlsnumber=R1724835",
-   "mls_status": "Active Under Contract",
+   "mls_status": "Pending",
    "on_market_date": "2026-11-02",
    "id": "a487ed6c",
    "sources": [
@@ -7648,7 +7644,7 @@
    "sold_price": null,
    "lat": 43.080325645831,
    "lon": -77.52137807802,
-   "status_since": ""
+   "status_since": "2026-12-22"
   },
   {
    "address": "62 Larkwood Dr",
