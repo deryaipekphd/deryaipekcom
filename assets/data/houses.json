@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:59:46Z",
+ "generated_at": "2026-12-24T13:59:49Z",
  "count": 200,
  "houses": [
   {
@@ -360,7 +360,8 @@
    "on_market_date": "2026-10-08",
    "id": "f0d57e27",
    "sources": [
-    "HUNT"
+    "HUNT",
+    "Howard Hanna"
    ],
    "lot_acres": 0,
    "year_built": 1930,
@@ -3983,6 +3984,45 @@
    "status_since": ""
   },
   {
+   "address": "542 Thurston Road",
+   "town": "Rochester",
+   "zip": "14619",
+   "price": 225000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1286,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 33,
+   "commute_eli_min": 20,
+   "commute_total_min": 53,
+   "south_facing": "Back",
+   "env_risk_score": 1.5,
+   "municipality": "Rochester (City)",
+   "crime_rate_per_1000": 41.9,
+   "first_seen": "2026-12-24",
+   "url": "https://matthewtole.howardhanna.com/property/542-thurston-road-rochester-ny-14619-360004278155?mlsname=RochesterNY&mlsnumber=R1721805",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "f60d5965",
+   "sources": [
+    "Howard Hanna"
+   ],
+   "lot_acres": 0,
+   "year_built": 1933,
+   "style": "",
+   "basement": "",
+   "central_air": "",
+   "heat": "",
+   "school_district": "Rochester",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=261400-13524000020100000000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.134160177041,
+   "lon": -77.650869211317,
+   "status_since": ""
+  },
+  {
    "address": "45 Brighton Park Park",
    "town": "Rochester",
    "zip": "14620",
@@ -5491,7 +5531,8 @@
    "sources": [
     "HUNT",
     "Keller Williams",
-    "Realtor.com"
+    "Realtor.com",
+    "homesearchupdate.com"
    ],
    "lot_acres": 0.24,
    "year_built": 1969,
@@ -5532,7 +5573,8 @@
    "sources": [
     "HUNT",
     "Keller Williams",
-    "homesearchupdate.com"
+    "homesearchupdate.com",
+    "Zillow"
    ],
    "lot_acres": 0.12,
    "year_built": 1959,
@@ -7193,46 +7235,6 @@
    "status_since": "2026-12-14"
   },
   {
-   "address": "58 Flower Dale Cir",
-   "town": "Rochester",
-   "zip": "14626",
-   "price": 189900,
-   "beds": 2,
-   "baths": 2,
-   "sqft": 944,
-   "garage": "unverified",
-   "hoa": "unverified",
-   "commute_ipek_min": 29,
-   "commute_eli_min": 30,
-   "commute_total_min": 59,
-   "south_facing": "Side",
-   "env_risk_score": 0,
-   "municipality": "Greece (Town)",
-   "crime_rate_per_1000": 21.1,
-   "first_seen": "2026-11-04",
-   "url": "https://click.mail.zillow.com/f/a/Que_rf_w-KaUseDaTSUkCA~~/AAAAARA~/QolO3UeNaV7Lj5NJCb2dlgD9GwmQ4oTo1NCPBn8nNSz6n5AY7pEwo2nWCwE6GbVlIKwdlAVFu-7QufXvphVllEWiFtS7eHbYEUELDAyRxIo9RKr2fYrBexZ6uhoz-hNvHsPFPzx6XDHWdRnTtYznjA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F30947821_zpid%2FX1-SShdhg4j12sd4i1000000000_a6mei_sse%2F%3Fz%26rtoken%3D0e237f54-bf0e-4316-adb0-98fb2b64525a%257EX1-ZUp8gvrew8b1mx_5w3v0%26utm_campaign%3Demo-instantsearchdigest%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261105-a41bcf99-0ee6-4c6b-bb13-a02fde533b4a%26utm_medium%3Demail%26utm_content%3Dforsaleaddress",
-   "mls_status": "Pending",
-   "on_market_date": "2026-11-04",
-   "id": "1c862b25",
-   "sources": [
-    "Zillow",
-    "HUNT"
-   ],
-   "lot_acres": 0,
-   "year_built": 1986,
-   "style": "Townhouse",
-   "basement": "Full",
-   "central_air": "Yes",
-   "heat": "Hot air",
-   "school_district": "Greece Central",
-   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07413000040230000000",
-   "sold_date": "",
-   "sold_price": null,
-   "lat": 43.214856202631,
-   "lon": -77.71083563984,
-   "status_since": ""
-  },
-  {
    "address": "40 Flower Dale Circle",
    "town": "Rochester",
    "zip": "14626",
@@ -7466,7 +7468,8 @@
     "Zillow",
     "Keller Williams",
     "Realtor.com",
-    "Redfin"
+    "Redfin",
+    "Howard Hanna"
    ],
    "lot_acres": 0.29,
    "year_built": 1985,
