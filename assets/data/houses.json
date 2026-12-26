@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T13:59:52Z",
- "count": 199,
+ "generated_at": "2026-12-26T13:59:50Z",
+ "count": 200,
  "houses": [
   {
    "address": "40 Centennial Avenue",
@@ -7024,6 +7024,45 @@
    "lat": 43.181650780565,
    "lon": -77.537462014606,
    "status_since": "2026-12-17"
+  },
+  {
+   "address": "460 Upper Valley",
+   "town": "Road Gates",
+   "zip": "14624",
+   "price": 229900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1102,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 30,
+   "commute_eli_min": 28,
+   "commute_total_min": 58,
+   "south_facing": "Front",
+   "env_risk_score": 6,
+   "municipality": "Gates (Town)",
+   "crime_rate_per_1000": 31.8,
+   "first_seen": "2026-12-26",
+   "url": "https://matthewtole.howardhanna.com/property/460-upper-valley-road-rochester-ny-14624-360004303674?mlsname=RochesterNY&mlsnumber=R1720240",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "966ee3d4",
+   "sources": [
+    "Howard Hanna"
+   ],
+   "lot_acres": 0.09,
+   "year_built": 1978,
+   "style": "Townhouse",
+   "basement": "Full",
+   "central_air": "Yes",
+   "heat": "Hot air",
+   "school_district": "Gates Chili Centl 1",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262600-13308000020014600000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.135373653028,
+   "lon": -77.711811088678,
+   "status_since": ""
   },
   {
    "address": "3284 Culver Road",
