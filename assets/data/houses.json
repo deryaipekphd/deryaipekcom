@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:59:50Z",
+ "generated_at": "2026-12-27T13:59:55Z",
  "count": 200,
  "houses": [
   {
@@ -5981,7 +5981,8 @@
     "HUNT",
     "Realtor.com",
     "Keller Williams",
-    "Zillow"
+    "Zillow",
+    "homesearchupdate.com"
    ],
    "lot_acres": 0.11,
    "year_built": 1915,
