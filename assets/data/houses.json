@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T13:59:55Z",
- "count": 200,
+ "generated_at": "2026-12-28T13:59:55Z",
+ "count": 201,
  "houses": [
   {
    "address": "40 Centennial Avenue",
@@ -7063,6 +7063,45 @@
    "sold_price": null,
    "lat": 43.135373653028,
    "lon": -77.711811088678,
+   "status_since": ""
+  },
+  {
+   "address": "64 Flower Dale Drive",
+   "town": "Greece",
+   "zip": "14626",
+   "price": 189900,
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 1846,
+   "garage": "unverified",
+   "hoa": "unverified",
+   "commute_ipek_min": 29,
+   "commute_eli_min": 29,
+   "commute_total_min": 58,
+   "south_facing": "Back",
+   "env_risk_score": 0,
+   "municipality": "Greece (Town)",
+   "crime_rate_per_1000": 21.1,
+   "first_seen": "2026-12-28",
+   "url": "https://matthewtole.howardhanna.com/property/64-flower-dale-drive-rochester-ny-14626-360004315516?mlsname=RochesterNY&mlsnumber=R1719897",
+   "mls_status": "not checked yet",
+   "on_market_date": "",
+   "id": "cb9e44a9",
+   "sources": [
+    "Howard Hanna"
+   ],
+   "lot_acres": 0,
+   "year_built": 1986,
+   "style": "Townhouse",
+   "basement": "Full",
+   "central_air": "Yes",
+   "heat": "Hot air",
+   "school_district": "Greece Central",
+   "county_report_url": "https://www.monroecounty.gov/etc/rp/report.php?a=262800-07409000080310000000",
+   "sold_date": "",
+   "sold_price": null,
+   "lat": 43.212684694911,
+   "lon": -77.709297324487,
    "status_since": ""
   },
   {
